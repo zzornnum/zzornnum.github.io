@@ -1,0 +1,348 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:53+09:00",
+  "items": [
+    {
+      "id": "w70",
+      "region": "미국",
+      "title": "AI 충격에 미국 로펌, 사모펀드 거래 연기",
+      "summary": "AI로 인한 변화 때문에 미국 로펌들이 사모펀드(PE) 거래를 미루고 있다. 투자자들은 로펌들이 새로운 청구 방식을 도입해 기술 변화에 적응할 것이라는 확신을 원한다.",
+      "original": "AI disruption prompts US law firms to delay private equity deals",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "published": "2026-11-29T14:01+09:00"
+    },
+    {
+      "id": "w52",
+      "region": "미국",
+      "title": "앤스로픽 IPO로 창업자 억만장자…AI 부의 불평등 논란",
+      "summary": "앤스로픽의 기업공개(IPO)로 다리오 아모데이와 공동창업자 6명이 막대한 부를 얻었고, 각자의 몫은 200억 달러를 조금 넘는 규모로 전해졌다. 블룸버그 집계로는 아모데이보다 더 부유한 억만장자가 100명 넘게 있다. 칼럼은 AI가 소수 자본가에게 부를 몰아줄지, 아니면 중소기업의 생산성 향상으로 고르게 돌아갈지를 묻는다.",
+      "original": "Who will reap the riches of the AI Gilded Age?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "published": "2026-11-29T20:00+09:00"
+    },
+    {
+      "id": "w65",
+      "region": "미국",
+      "title": "미국 고용지표가 금리 인상론을 누그러뜨릴까",
+      "summary": "FT 주간 전망 ‘시장 질문’은 이번 주 발표될 미국 고용지표가 금리 인상을 요구하는 목소리를 잠재울 수 있을지 묻는다. 시장의 핵심 변수가 고용지표라는 점을 보여준다.",
+      "original": "Will US jobs data ease calls for higher interest rates?",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
+      "published": "2026-11-29T21:00+09:00"
+    },
+    {
+      "id": "w59",
+      "region": "미국",
+      "title": "민주당, 기술 억만장자들의 세금 허점 겨냥",
+      "summary": "민주당은 젠슨 황, 일론 머스크, 사티아 나델라, 리사 수 등이 활용해 온 ‘그랜터 보유 연금신탁(GRAT)’ 세금 제도를 겨냥하고 있다. 이 제도는 폐지될 수 있다는 전망이다.",
+      "original": "Democrats to target tax loophole beloved by US tech billionaires",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+      "published": "2026-11-29T21:01+09:00"
+    },
+    {
+      "id": "w48",
+      "region": "미국",
+      "title": "세일즈포스 실적, AI 충격 속 소프트웨어주 점검대",
+      "summary": "이번 세일즈포스 실적은 AI 충격 속에서 소프트웨어 주식들이 어떻게 버티고 있는지를 보여주는 중간 점검이 될 전망이다. 애널리스트는 어도비와 세일즈포스가 좋은 분기 실적을 낸다면 기술 섹터가 AI 이상의 동력을 갖고 있다는 신호가 될 수 있다고 봤다.",
+      "original": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "published": "2026-11-29T21:26+09:00"
+    },
+    {
+      "id": "w36",
+      "region": "미국",
+      "title": "증시 바닥 형성 가능성…다만 연준이 변수",
+      "summary": "증시가 바닥을 다지고 있을 가능성이 제기됐지만 연준(Fed)이 변수로 남아 있다는 분석이다. 과거에는 연준이 금리를 올리는 시기에 나온 증시 반등이 더 낮은 저점으로 되돌아간 경우가 많았다. 투자자들은 연준의 금리 방향과 반등의 지속성을 함께 살펴봐야 한다.",
+      "original": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "published": "2026-11-29T23:00+09:00"
+    },
+    {
+      "id": "w58",
+      "region": "미국",
+      "title": "75년 무해고 기업, AI 때문에 깨질까",
+      "summary": "세인트루이스의 제조업체 Gund Company는 75년 넘게 단 한 명도 해고하지 않았다고 알려졌다. 칼럼니스트는 AI가 Gund 같은 기업에도 감원을 강요할 것이라는 예상이 나오지만, 기술은 사람이 아니라 일자리를 대체할 뿐이라고 주장한다. 올해 실업수당 청구 건수도 1969년 이후 이렇게 낮았던 적이 없다고 전했다.",
+      "original": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "published": "2026-11-30T00:00+09:00"
+    },
+    {
+      "id": "w39",
+      "region": "미국",
+      "title": "미 옥수수 농가, 연중 E15 판매 허용 촉구…정유사 반발",
+      "summary": "미국 옥수수 농가들은 연중 E15(에탄올 혼합 연료) 판매를 허용해 달라고 의회에 촉구하고 있다. 농가들은 농자재 비용을 감당하기 어려운 상황에서 에탄올 수요 확대를 ‘생명줄’로 여긴다. 그러나 정유사들은 이 정책이 자신들의 이익을 침해한다며 반발하고 있다.",
+      "original": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
+      "published": "2026-11-30T01:00+09:00"
+    },
+    {
+      "id": "w30",
+      "region": "미국",
+      "title": "젠슨 황 엔비디아 CEO, 워싱턴 청문회 출석…지배구조 논란",
+      "summary": "엔비디아 CEO 젠슨 황이 워싱턴에서 상원 청문회에 출석하면서 회사의 지배구조가 다시 주목받고 있다. 황 CEO는 중국 관련 의회 조사를 받게 되며, 중국 정보요원으로 의심받는 앨리스 황(Alice Huang)과의 관계가 쟁점이다. 이에 앞서 트럼프 대통령이 이사회에 압박을 가해 황 CEO를 복귀시켰고, 그 과정에서 엔비디아 시가총액은 33% 급등했다. 윤리 감시단체 Democracy Defenders Fund는 이로 인해 트럼프 대통령의 개인 재산이 1,500만 달러 늘었다고 추산했다. 최첨단 칩이 중국에 흘러갔을 수 있다는 우려가 커지면서 AI 반도체 업계의 규제 리스크도 함께 거론된다.",
+      "original": "Nvidia’s governance back in spotlight as Huang heads to Washington",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
+      "published": "2026-11-30T03:15+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+          "original": "Democrats to question Jensen Huang on what information he gave Alice Huang"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+          "original": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns"
+        }
+      ]
+    },
+    {
+      "id": "w73",
+      "region": "유럽",
+      "title": "EU, 코로나 회복기금 부채 상환 연기 검토…예산 합의 포석",
+      "summary": "브뤼셀은 예산 합의를 이루기 위해 코로나19 회복기금으로 진 부채의 상환을 미루는 방안을 검토하고 있다. 이 부채는 EU의 대규모 재정 회복 계획에서 발생한 것이다.",
+      "original": "EU weighs rollover of pandemic-era debt to secure budget deal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+      "published": "2026-11-29T14:00+09:00"
+    },
+    {
+      "id": "w76",
+      "region": "유럽",
+      "title": "지리 자동차, 영국 판매 두 배로…무역장벽 위협에도 확장",
+      "summary": "중국 복합기업 지리(Geely)는 영국 판매를 두 배 이상 늘리려 하고 있다. 2027년 중반까지 영국 내 전시장을 140곳으로 늘리고 신차를 순차 출시할 계획이다. 영국이 무역장벽을 세울 수 있다는 위협에도 확장에 나서는 것이다.",
+      "original": "Geely aims to more than double UK sales despite trade barrier threat",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
+      "published": "2026-11-29T14:00+09:00"
+    },
+    {
+      "id": "w71",
+      "region": "유럽",
+      "title": "청년 취업·교육 지원이 인구 감소 충격 줄일 수 있어",
+      "summary": "앨런 밀번(Alan Milburn)의 NEET(교육·고용·훈련 어디에도 속하지 않는 청년) 대책이 인구 감소 우려를 완화하는 데 도움이 될 수 있다는 전문가 의견이 나왔다. 영국의 합계출산율은 인구 유지에 필요한 2.1명을 밑돌고 있다. 청년을 훈련·교육·취업으로 이끌면 노동 인구 감소와 연금 재원 부담을 줄일 수 있다는 분석이다.",
+      "original": "Help Neets into work or education to limit impact of shrinking population, experts say",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+      "published": "2026-11-29T15:00+09:00"
+    },
+    {
+      "id": "w45",
+      "region": "유럽",
+      "title": "영국 교원연금 지급 중단 사태…민간 위탁사 전환 혼란",
+      "summary": "영국 교원연금(Teachers’ Pensions)은 11월 1일 2년간의 이관 작업을 거쳐 인도 IT 기업 타타컨설턴시서비스(TCS)로 운영사가 바뀌었다. 이후 생존 확인이 안 됐다는 이유로 일부 은퇴 교사의 연금 지급이 중단되는 사례가 나왔다. 이번 계약은 2억 3,300만 파운드 규모로, 이전 운영사 캐피타(Capita)의 실패를 바로잡기 위한 것이었다. 회원 200만 명이 넘는 제도의 혼란은 정부 위탁 사업의 실행력에 대한 의문을 키우고 있다.",
+      "original": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+      "published": "2026-11-29T16:00+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "유럽",
+      "title": "겨울 한파·이란 전쟁 여파로 유럽 에너지 가격 더 오를 수도",
+      "summary": "국제에너지기구(IEA)의 파티 비롤(Fatih Birol) 사무총장은 유럽에 혹한의 겨울이 오면 에너지 가격이 “더 높아질” 수 있다고 경고했다. 그는 이란 전쟁 이후 에너지 체계가 전쟁 전 상태로 돌아가는 것은 “불가능하다”고 말했다. 영국에서는 가스 가격 급등으로 2027년 1월 가정용 에너지 요금이 26% 오르며 수백만 가구의 부담이 커진다. 비롤은 이번 분쟁을 “역사상 최대의 에너지 안보 위협”이라고 부르며, 해결되지 않으면 도매 가격이 더 뛸 수 있다고 덧붙였다. 에너지 가격 상승은 연료비와 각종 생산비를 거쳐 경제 전반으로 번지므로 물가 경로를 함께 살펴볼 필요가 있다.",
+      "original": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T17:54+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "유럽",
+      "title": "영국 노동시장 ‘꽁꽁 얼어붙을’ 위험…불안한 노동자들",
+      "summary": "영국 에너지 요금 상한이 내년 1월 26% 오르는 데다 주택담보대출 금리까지 오를 전망이어서 가계의 불안이 커지고 있다. 존 힐리의 100파운드 환급이 있지만 소비자들의 부담은 여전하다. 조지프 라운트리 재단(JRF)의 연구들은 재정적 불안이 노동자의 생산성을 떨어뜨린다고 결론 내렸다. 이런 불안이 경제 전반으로 번지면 노동시장이 ‘꽁꽁 얼어붙는’ 상태에 이를 수 있다는 것이 헤더 스튜어트 칼럼의 경고다.",
+      "original": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+      "published": "2026-11-29T20:26+09:00"
+    },
+    {
+      "id": "w57",
+      "region": "유럽",
+      "title": "ECB 새 경영진, 곧 시험대에…안주할 틈 없다",
+      "summary": "Pablo Hernández de Cos 등 새 ECB 경영진은 안일해질 여유가 없다는 분석이다. 새 체제가 곧 시험대에 오를 수 있다는 진단이다.",
+      "original": "The new ECB team could quickly be tested",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+      "published": "2026-11-29T21:11+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "유럽",
+      "title": "영국·EU 관계 재설정 경제효과, 정부 추정의 절반 수준",
+      "summary": "도이체방크 분석에 따르면 버넘 총리의 EU 관계 재설정 합의 중 두 요소가 2040년까지 GDP를 0.16% 끌어올릴 것으로 보인다. 이는 영국 정부가 주장한 0.34%의 절반 수준이다. 정부는 이번 합의로 기업 비용이 줄고 가계 물가가 안정되며 청년 기회가 연간 최대 170억 파운드(£17bn)만큼 생긴다고 밝혔다. 도이체방크 이코노미스트들은 합의 효과가 긍정적이긴 하지만 정부 추정보다 훨씬 작을 것이라고 고객 메모에 적었다. 대EU 무역 규정 완화가 실제 성장으로 이어질지 평가할 때 참고할 만한 수치다.",
+      "original": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+      "published": "2026-11-29T22:16+09:00"
+    },
+    {
+      "id": "w15",
+      "region": "유럽",
+      "title": "영국 제조업계 “전기요금 빅뱅 개혁” 촉구",
+      "summary": "영국 제조업계 로비단체 Make UK는 전기요금 구조를 크게 바꾸는 ‘빅뱅’ 개혁이 필요하다고 주장했다. 전력망 비용 등 정책 비용을 요금에서 빼 일반 세금으로 돌리면 평균 가구 요금이 350파운드 줄고, 중견 제조기업은 연 50만 파운드를 아낄 수 있다는 분석이다. 이 방안의 재무부 초기 부담은 연평균 70억 파운드로 추산됐다. 제조업계는 에너지 비용이 낮아지지 않으면 ‘재산업화’ 구상이 실현되기 어렵다고 본다. 버넘 총리의 10년 계획에서 이 주제가 어떻게 다뤄질지 주목된다.",
+      "original": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+      "published": "2026-11-29T23:00+09:00"
+    },
+    {
+      "id": "w51",
+      "region": "유럽",
+      "title": "스위스 국민, 무기 수출 규제 완화에 찬성…54% 넘어",
+      "summary": "스위스 유권자 54% 넘게가 엄격한 무기 수출 규제를 완화하는 안에 찬성했다. 무기를 어느 나라에 팔 수 있는지, 구매자가 무기를 어떻게 쓸 수 있는지에 대한 규정이 풀리게 된다. 방산 수출 규제의 변화는 유럽 방산 공급망과 수출 시장에 영향을 줄 수 있다.",
+      "original": "Switzerland votes to ease strict arms export laws",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+      "published": "2026-11-29T23:57+09:00"
+    },
+    {
+      "id": "w33",
+      "region": "유럽",
+      "title": "영국 유권자 대다수 “아동 빈곤 대책 더 강화해야”",
+      "summary": "아동빈곤대책단체 CPAG가 2,000명 이상을 상대로 한 여론조사에 따르면, 대다수 영국 유권자가 노동당 정부가 아동 빈곤 대응을 더 강화해야 한다고 답했다. 약 80%는 크리스마스 전 발표될 버넘 총리의 10년 계획에 아동 빈곤 문제가 포함돼야 한다고 응답했다. 59%는 다른 정책 예산을 줄이더라도 가장 가난한 아동을 지원해야 한다고 답했다. 이런 지지는 녹색당 지지자 87%, 개혁당(Reform UK) 지지자 74% 등 정당을 가리지 않고 나타났다. 노동당은 지난해 예산에서 세 자녀 이상 가정에 대한 ‘두 자녀 상한’ 폐지를 발표했지만 추가 대책 요구가 이어지고 있다.",
+      "original": "Labour must go further in tackling child poverty, UK voters say",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+      "published": "2026-11-30T00:16+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "유럽",
+      "title": "템스 워터 채권단, 영국 정부에 ‘황금주’ 내걸고 구제안",
+      "summary": "영국 최대 상수도 기업 템스 워터(Thames Water)의 채권단이 영국 정부에 ‘황금주(golden share)’를 주는 내용의 구제안을 준비하고 있다. 채권단 컨소시엄 London & Valley Water(L&VW)는 이르면 월요일 “최종” 조건의 개선된 인수안을 제출할 예정이다. 이 제안에는 추가 채무 탕감과 과거 오염 문제 대응을 위한 현금 지원이 포함된다. 버넘 총리는 채권단의 인수를 허용할지 결정하는 중이며, 국유화 등 다른 형태의 국가 통제도 검토하고 있다. 부실 기업의 채권 재조정과 지배구조 변화를 가늠할 수 있는 사례다.",
+      "original": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+      "published": "2026-11-30T02:18+09:00"
+    },
+    {
+      "id": "w60",
+      "region": "유럽",
+      "title": "영국 약국 문 닫기 행렬…‘이웃 보건’ 계획 흔들",
+      "summary": "영국에서는 2017년 이후 약 1,200곳의 지역 약국이 문을 닫아 10% 줄었다. 한 조사에서는 약국의 14%만 흑자를 내고 있는 것으로 나타났다. 약국은 NHS 수입의 90%를 차지하지만 2016년 이후 실질 기준 40% 삭감을 떠안았다. 사설은 정부의 ‘이웃 보건 서비스’ 계획이 약국 폐업으로 성공하기 어려워졌다고 지적했다.",
+      "original": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+      "published": "2026-11-30T02:30+09:00"
+    },
+    {
+      "id": "w4",
+      "region": "중국",
+      "title": "중국 뷰티 브랜드, 내수 경쟁 심화에 유럽 진출 눈길",
+      "summary": "중국 라이브 방송 스타 Li Jiaqi가 출연한 예능형 스트리밍 프로그램은 시청률보다 중국 뷰티 브랜드의 유럽 매장 진출 가능성을 살피는 데 초점을 맞췄다고 보도됐다. 프로그램은 매장 오픈 과정을 다루며 유럽 시장을 탐색하는 역할을 했다. 중국 내수 시장의 경쟁이 치열해지면서 브랜드들이 해외로 눈을 돌리는 흐름이 뚜렷해지고 있다. 국내 화장품 업계로서는 중국 브랜드의 유럽 공세가 현지 경쟁 구도를 바꿀 수 있다는 점에서 참고할 만하다.",
+      "original": "Chinese beauty brands set sights on Europe as domestic competition intensifies",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376091/chinese-beauty-brands-set-sights-europe-domestic-competition-intensifies",
+      "published": "2026-11-29T18:00+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "아시아",
+      "title": "일본 지방은행, 금리 상승에 흔들…30년 만의 격변",
+      "summary": "30년 전 일본에는 지방은행이 124곳 있었지만 현재는 95곳으로 줄었다. 일부 투자자들은 이 수가 결국 20곳까지 줄어들 수 있다고 본다. 금리가 오르면서 그동안 잠잠했던 지방은행 업계가 다시 흔들리고 있다는 것이 기사의 핵심이다. 금리 인상기에 지방은행의 수익 구조와 재편 가능성은 국내 은행 업종에서도 참고할 만한 변화다.",
+      "original": "Japan's regional banks roiled by rising rates after three-decade lull",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-regional-banks-roiled-by-rising-rates-after-three-decade-lull",
+      "published": null
+    },
+    {
+      "id": "w17",
+      "region": "아시아",
+      "title": "일본의 대중 수입, 올해 처음 3조 엔 넘어설 듯",
+      "summary": "일본의 중국산 상품 수입이 늘고 있으며, 2026년 연간 수입액이 처음으로 3조 엔(1,880억 달러)을 넘어설 전망이다. 무역 통계에서 수입을 이끄는 품목은 전자제품과 자동차다. 일본의 대중 수입 의존도가 여전히 높다는 것을 보여주는 지표다. 중국산 부품과 완제품의 가격 및 공급 흐름을 가늠하는 데 참고할 만하다.",
+      "original": "Japan's China imports to top $188bn in 2026, led by electronics and autos",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/japan-s-china-imports-to-top-188bn-in-2026-led-by-electronics-and-autos",
+      "published": null
+    },
+    {
+      "id": "w38",
+      "region": "아시아",
+      "title": "일본 관광 붐, 도쿄·오사카·홋카이도 등에 편중",
+      "summary": "일본은 전례 없는 관광 붐을 겪고 있지만 혜택은 도쿄, 오사카, 홋카이도 등 일부 지역에 집중되고 있다. 전국 47개 도도부현 중 34곳은 이 붐에서 소외돼 있다는 분석이다. 관광 수요를 지방으로 분산하는 것이 지역 경제 활성화의 과제로 떠올랐다.",
+      "original": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+      "published": null
+    },
+    {
+      "id": "w42",
+      "region": "아시아",
+      "title": "일본 전기차 보조금 소진…판매점·운전자 진퇴양난",
+      "summary": "일본의 전기차 보조금 프로그램이 예산을 모두 소진해 신청 접수를 중단했다. 프로그램은 빨라야 내년 1월에나 재개될 전망이다. 운전자, 자동차 업체, 판매점 모두 불확실성 속에 놓였다.",
+      "original": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch",
+      "published": null
+    },
+    {
+      "id": "w16",
+      "region": "아시아",
+      "title": "K-뷰티 ETF 등장…미국 투자자들, 성장 지속성 점검",
+      "summary": "미국 운용사 Guinness Atkinson이 11월 미국 최초의 K-뷰티 상장지수펀드(ETF) ‘KBTY’를 내놓았다. 이 펀드는 APR, 코스맥스, 콜마코리아, 아모레퍼시픽 등 한국 뷰티 생태계의 기업 25곳을 담는다. 미국 국제무역위원회에 따르면 한국은 2025년 미국의 화장품 수출 1위국으로 프랑스를 앞질렀다. 닐슨IQ 보고서에 따르면 K-뷰티의 대미 수출은 2020~2024년 사이 197% 급증했고, 전 세계 매출도 전년 대비 53% 늘었다. 성장세가 이어질지 투자자들이 검증하는 단계에 들어섰다.",
+      "original": "K-beauty’s global boom draws investors — but can the growth last?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "published": "2026-11-29T15:00+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "아시아",
+      "title": "일본 기업 사이버 공격 급증…인구 대비 발생률 미국 앞질러",
+      "summary": "AI를 활용한 데이터 유출 사고가 수백 건 발생하면서 인기 앱과 웹사이트가 한동안 접속이 끊기고 있다. FT에 따르면 인구 대비 발생률이 미국을 앞질렀다. 일본 기업들의 보안 투자와 대응 체계 강화 필요성이 커지고 있다. 국내 기업에도 사이버 보안 투자가 경영 리스크 관리의 과제가 될 수 있다.",
+      "original": "Japanese companies hit by surge in cyber attacks",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
+      "published": "2026-11-30T06:00+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "글로벌",
+      "title": "AI, 의료진 근무표 짜기에 투입…행정 부담 줄인다",
+      "summary": "응급의학 분야에서 일했던 Anas Nader 박사는 의료진 교대 근무표 짜기를 “테트리스 게임”에 비유했다. 그는 런던의 헬스테크 기업 Patchwork Health의 공동창업자다. 교대 근무는 보통 몇 주 전에 배정돼 의료진이 생활 계획을 세우기 어렵다. 헬스테크 기업과 병원들은 AI로 근무표를 짜고 의료진의 문서 작업 시간을 줄이는 중이다. 의료 AI의 기회가 영상 판독 같은 분야뿐 아니라 이런 행정 문제에도 있다는 평가가 나온다.",
+      "original": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "published": "2026-11-29T15:00+09:00"
+    },
+    {
+      "id": "w62",
+      "region": "글로벌",
+      "title": "순이민 수치보다 중요한 건 누가 드나드는지",
+      "summary": "FT는 순이민이라는 헤드라인 수치보다 누가 들어오고 나가는지, 그리고 국가가 이들을 흡수할 능력이 있는지가 더 중요하다고 짚었다. 인구 흐름은 노동 공급과 재정 부담을 함께 좌우하는 변수다.",
+      "original": "The trouble with net migration",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
+      "published": "2026-11-29T21:00+09:00"
+    },
+    {
+      "id": "w55",
+      "region": "글로벌",
+      "title": "유럽은 두려움 대신 ‘혁신의 욕심’을 택해야",
+      "summary": "FT 칼럼은 중국과 미국이 산업과 기술에서 새로운 길을 개척하는 모습을 보여준다고 평가했다. 유럽도 신기술과 산업 투자에서 과감한 선택을 해야 한다는 주장이다. 두려움보다 기회를 택해야 유럽 경제가 살아날 수 있다고 강조한다.",
+      "original": "Europe needs to learn to choose greed over fear",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+      "published": "2026-11-29T22:00+09:00"
+    },
+    {
+      "id": "w35",
+      "region": "글로벌",
+      "title": "무급 인턴제 폐지해야…청년 진입 장벽이라는 주장",
+      "summary": "FT 사설은 무급 인턴제가 청년들의 노동시장 진입을 가로막는 장벽이 된다며 금지를 주장했다. 버넘 총리가 청년 기회 확대를 진지하게 원한다면 모든 청년이 급여를 받도록 정부가 보장해야 한다는 것이다. 청년 고용 정책을 논의할 때 참고할 만한 쟁점이다.",
+      "original": "Unpaid internships erect barriers for the young. Ban them",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1",
+      "published": "2026-11-30T01:00+09:00"
+    }
+  ]
+}

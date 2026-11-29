@@ -11,8 +11,9 @@
       "headlines": [
         {
           "title": "'차이나 스피드' 올라탄 K바이오…신약 개발 판 키운다",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "머니투데이",
+          "date": "2026-11-29",
+          "url": "https://n.news.naver.com/mnews/article/008/0005447883"
         },
         {
           "title": "JW, '엠파가드' 곧 정식 발매...의료진 대상 심포지엄",
@@ -36,18 +37,21 @@
       "headlines": [
         {
           "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "연합뉴스",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yWkluTzYxUHNDaHdJNkJCeU54VmxOX0YwazFQZ1R1VFlqQzFvdEp3QXpoS1BMZEFmSHBuU3A3Qk5OaE1wRXRHZldHSWdmbWNWU1B4WHAtRVVmR2fSAWBBVV95cUxQTFBaUW55ZGJpaTBNcER4VGxzOFJPUDFTd0JRNEljNVY5VldOY2hPSGU2M3RWUzh2ZjJNWUU0LXJNWE5fYWhhNWF5c0Z0WWJsUkdmT1RSVkoyejY0QnItLUQ?oc=5"
         },
         {
           "title": "李대통령, 김용범 조만간 면담 추진…“권위도 더 부여해드려야”",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "헤럴드경제",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90eFNCak1HTkxWcVJCRC16NklpV2QtNVlLWjdXQm9uRkhwUFYtS19fY1JySXlpZ1BkcWRRVUV0aG1ieGVRM0lkcm9vZFBhMnE5aHRvT1ZB?oc=5"
         },
         {
           "title": "원매자 등장한 홈플러스…1.4조 쥔 메리츠의 셈법은",
-          "source": "KIS 뉴스",
-          "date": "2026-11-28"
+          "source": "이데일리",
+          "date": "2026-11-28",
+          "url": "https://n.news.naver.com/mnews/article/018/0006416818"
         }
       ]
     },
@@ -59,23 +63,27 @@
       "headlines": [
         {
           "title": "[주간수급리포트] 개미·외인·기관 모두가 외면…SK하이닉스 1.9조 순매도",
-          "source": "KIS 뉴스",
-          "date": "2026-11-30"
+          "source": "이투데이",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbGVGN2kzVjlqSTBQY1dLbXR6V3REai1hOE1ydS13dGhrLU15TnF3VmVLdG5jeG5sMWpmTk5Ga0VJXzZ2ZF9Jd0lLTEpRanF3d2xmZw?oc=5"
         },
         {
           "title": "AI 인프라 투자 확대에…메모리 시장 1조弗 눈앞",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "서울경제",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBamI3U3VQRmxZVXVHUXM0VjdkbTR4aElvMzcydHkzR0V3YlZIMHFHTEJrNjh5WU1IeGxZczdQVUJidUNlcDNhTk93TktjYUcyMVHSAVNBVV95cUxNVjR0SldaZWhLeVhkQVNPUHNkVWlUYmZSdnllQUR0LVdQMkd4T3NkRlNEeGpNdFVGaHFvVEoxZS1FVEhOQkp1WDgzbW1BSE1sSHFKOA?oc=5"
         },
         {
           "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "지디넷코리아",
+          "date": "2026-11-29",
+          "url": "https://n.news.naver.com/mnews/article/092/0002447401"
         },
         {
           "title": "증안펀드 20조도 ‘반등 보증수표’ 아니다···\"하방 방어\" vs \"추세전환 역부족\"",
-          "source": "KIS 뉴스",
-          "date": "2026-11-30"
+          "source": "이투데이",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1POGJRc2E5SFh1UG9mRkx1Vkp1Vy01dXVTbUdXV1RnMGpnZWlKVWpDMWpyN3FtcGZ6THUwamdOT3ZIUmQydkc0eGhucFhvV0tHRkFiVg?oc=5"
         }
       ]
     },
@@ -88,12 +96,14 @@
         {
           "title": "세방전지(주) 기업가치 제고 계획(자율공시)",
           "source": "DART 공시",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]세방전지, '외생 변수에 꺾인 3분기, 이제 회복과 ESS 기여 앞둬' Not Rated - 하나증권",
           "source": "뉴스",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         }
       ]
     },
@@ -106,7 +116,8 @@
         {
           "title": "[장중수급포착] 한솔아이원스, 외국인 9일 연속 순매수행진... 주가 +5.19%",
           "source": "뉴스",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         }
       ]
     },
@@ -118,13 +129,15 @@
       "headlines": [
         {
           "title": "DL 회장, 밤중 400명 소집해 실적부진 질타 ′논란′",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "뉴스핌",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UU0k0ZktCMllHVndFd0hqSmJHMVhqQW8waGNQU0lEc3ZDcGFyYXFsdGZJdFZZNTFaRS1ZMUJLLTBGQU94WFJLYkR3c1BhYnhiVUFmdU8zRVNqeW9V?oc=5"
         },
         {
           "title": "이해욱 DL그룹 회장, 심야에 직원 400여명 소집",
-          "source": "KIS 뉴스",
-          "date": "2026-11-28"
+          "source": "연합인포맥스",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkeUpLM1MzR3NaOXdnZi1tdVg4YzBpWnNEWGwtRU5MN050cGw2WlliNG5tNE9rLUZtbHhqN2JzOEF0RU5sUmJQUzlzU3lFcTJ4UkFiY0xKMVJCRnhtN2twTFE3NnBkRzVFYWV4QWVkWmg?oc=5"
         }
       ]
     },
@@ -136,13 +149,15 @@
       "headlines": [
         {
           "title": "GS, 동해에 15조 투자… \"AI 시대 글로벌 허브 만들자\"",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "파이낸셜뉴스",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ka3g4ZFNrR0Q1eFRqZHJ1MVJfYmZLaUZYVk1YSUd6bXMyTUhMVVloWGNxZWJWT3NzM0hobFhXU0lrRzg2RnZkSzFJTFNMTTF6cFRLUzd4NlZjdw?oc=5"
         },
         {
           "title": "주유소 기름값 28주 연속 하락…휘발유 1854원·경유 1841원",
-          "source": "KIS 뉴스",
-          "date": "2026-11-29"
+          "source": "뉴스핌",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0walJaek9zQmVsaF90RlZlcFBDMm9RY1RMWWI1LTdtSklFbzhXdlEycDVHa0RyRG5rLVVUa1F5TTc4QUltQW1yVmY4UG5MZGpTVW1GWTFQRUhXZS05?oc=5"
         }
       ]
     },
@@ -189,7 +204,8 @@
         {
           "title": "[리포트 브리핑]휴젤, '2027년, 미국 직판 효과를 숫자로 증명할 때\\n' 목표가 290,000원 - KB증권",
           "source": "KIS 뉴스",
-          "date": "2026-11-24"
+          "date": "2026-11-24",
+          "urlChecked": true
         },
         {
           "title": "K뷰티 열풍에 美 톡신·필러 수출 호조…해외 매출 다변화 시동",

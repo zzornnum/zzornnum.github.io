@@ -1,0 +1,753 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:53+09:00",
+  "items": [
+    {
+      "id": "w1",
+      "region": "미국",
+      "title": "2032년까지 순증 8900만 개…AI가 일자리 재편",
+      "summary": "세계경제포럼(WEF)의 ‘미래 일자리 보고서 2027’에 따르면 2032년까지 2억 1700만 개의 일자리가 새로 생기고 1억 2800만 개가 사라져, 순증은 8900만 개로 전망됐다. 이런 변화를 이끄는 단일 요인으로는 AI가 향후 5년간 가장 큰 영향을 미칠 것으로 꼽혔다. 근로자의 64%가 2032년까지 재교육이 필요할 것으로 예상되며, 2025년의 59%에서 높아진 수치다. 필요한 교육을 받지 못할 근로자 비중은 11%에서 14%로 늘어날 전망이다. WEF는 쇠퇴 직종에 있는 사람들이 가장 선택지가 적고 교육 격차가 커지고 있다고 경고했다. 국내 기업의 인력 재교육 투자 방향을 점검할 때 참고할 만한 흐름이다.",
+      "original": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "published": "2026-12-03T11:44+09:00",
+      "also": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+          "original": "AI to create and destroy millions of jobs by 2032, says WEF"
+        }
+      ]
+    },
+    {
+      "id": "w68",
+      "region": "미국",
+      "title": "앤스로픽 주가 사상 최고…사이버보안 기대감",
+      "summary": "앤스로픽 주가가 사이버보안 우려가 커지는 가운데 사상 최고치를 기록했다. 회사는 사이버보안을 “가장 중요한 단기 기회 중 하나”로 꼽았다. 암호화 전환 경고와 맞물려 보안 시장에 대한 관심이 커진 것으로 보인다. 본문이 짧아 세부 수치는 확인되지 않는다.",
+      "original": "Anthropic shares reach a new high as cybersecurity fears spike",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+      "published": "2026-12-04T03:01+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "CFTC, 예측시장 인센티브·마케팅 규제 추진",
+      "summary": "미국 상품선물거래위원회(CFTC)가 예측시장의 인센티브 프로그램과 규제 거래소의 마케팅 관행에 대한 새 규칙을 제안했다. 이번 조치는 개인 투자자 참여가 늘고 있는 점을 고려해 소액 계약 등 저가 상품의 확산에 따른 보호 장치를 마련하려는 것이다. 마이클 셀리그 CFTC 위원장은 과도한 규제 비용을 부과하지 않으면서 개인 참여자를 보호해야 한다고 밝혔다. CFTC는 이제 공개 의견수렴 기간을 거칠 예정이다. 예측시장을 운영하거나 관련 사업을 준비하는 국내 기업에도 규제 방향을 볼 필요가 있다.",
+      "original": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "published": "2026-12-04T04:08+09:00"
+    },
+    {
+      "id": "w28",
+      "region": "미국",
+      "title": "S&P 500의 약 40%, AI 투자에 직접 기대",
+      "summary": "한 추정에 따르면 S&P 500 지수 자산의 약 40%(10달러 중 4달러)가 AI 인프라 투자에 직접 기대고 있다. 엔비디아 등 AI 관련 기업의 실적과 투자 사이클이 지수 전체에 미치는 영향이 커졌다는 의미다. 기사 본문이 짧아 세부 산출 근거는 확인되지 않는다. 국내 증시의 반도체·AI 관련주 비중을 점검할 때 참고할 수 있다.",
+      "original": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "published": "2026-12-04T04:57+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "버핏식 종목 선정 공식, 연구로 재현",
+      "summary": "연구진이 버크셔 해서웨이의 장기 수익률과 맞먹는 투자 공식을 찾아냈다는 연구 결과가 소개됐다. 버핏의 종목 선정 방식을 체계적인 공식으로 정리했다는 취지로 보인다. 원문 본문이 짧아 구체적인 방법과 수익률 수치는 확인되지 않는다. 개인 투자자가 장기 가치 투자 원칙을 객관적으로 점검하는 데 참고할 만하다.",
+      "original": "How Warren Buffett’s stock-selection strategy can live forever",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+      "published": "2026-12-04T05:36+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+          "original": "Buffett's best advice for most individual investors"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+          "original": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+          "original": "How to invest your retirement account like Warren Buffett"
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "region": "유럽",
+      "title": "유로존 은행, 거시건전성 정책 중요성 강조",
+      "summary": "유로존 은행들은 10년 전보다 더 안전하고 수익성이 높으며 회복력이 강하다는 평가가 나왔다. 이는 강화된 건전성 규제와 2014년 단일감독체제(SSM) 출범의 결과로 설명된다. 최근 은행 감독을 단순하고 효율적으로 만들려는 논의가 진행 중이지만, 거시건전성 정책 역시 중요하다는 주장이 제기됐다. 감독은 비례적이고 집중적이어야 하며 불필요한 복잡성을 피해야 한다고 강조했다.",
+      "original": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "published": "2026-12-03T02:30+09:00"
+    },
+    {
+      "id": "w96",
+      "region": "유럽",
+      "title": "영국 5개 노조, 히스로 제3활주로 계획 철회 촉구",
+      "summary": "영국의 대형 노조 5곳이 번햄 총리에게 히스로 공항 제3활주로 계획을 철회하라고 공식 요구했다. 노조는 정부 자체 분석에서도 경제적 이익은 미미하고 환경과 공중보건 비용은 심각하다고 나타났다고 주장했다. 공항 확장이 일자리를 늘린다는 주장에도 회의적인 입장을 밝혔다. 대형 인프라 투자 결정을 둘러싼 논쟁이 이어질 것으로 보인다.",
+      "original": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
+      "published": "2026-12-03T03:09+09:00"
+    },
+    {
+      "id": "w92",
+      "region": "유럽",
+      "title": "비즈니스 인사이더, 인력 25% 감축…AI에 트래픽 타격",
+      "summary": "비즈니스 인사이더가 전체 인력의 약 25%를 감축하겠다는 계획을 발표했다. 올해 세 번째 구조조정이다. 최고경영자는 사내 메모에서 “조직을 크게 바꾸고 더 작은 회사가 되겠다”고 밝혔다. 사이트 트래픽 감소와 AI의 영향이 배경으로 꼽혔다. 회사는 전문 분야별 ‘프랜차이즈’ 모델로 전환할 계획이다.",
+      "original": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+      "published": "2026-12-03T05:01+09:00"
+    },
+    {
+      "id": "w87",
+      "region": "유럽",
+      "title": "포드, 일산화탄소 누출 우려로 70만 대 리콜",
+      "summary": "포드가 일산화탄소 누출 위험으로 70만 대가 넘는 차량을 리콜한다고 발표했다. 2020~2022년식 에스케이프와 2021~2024년식 브롱코 스포츠가 대상이다. 회사는 이 결함이 올해 두 명의 사망과 연관됐을 가능성이 있다고 밝혔다. 엔진 촉매 변환기 입구에 생긴 균열이 원인으로 지목됐으며, 포드는 운전은 계속해도 된다고 밝혔다. 리콜 비용과 브랜드 신뢰도 영향이 주목된다.",
+      "original": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T06:35+09:00"
+    },
+    {
+      "id": "w43",
+      "region": "유럽",
+      "title": "우크라이나 전쟁 이후 청년 방산 스타트업 증가",
+      "summary": "영국 졸업생 세 명이 공동 창업한 방산 기술 기업은 우크라이나 군에 전장 정보를 제공하는 것을 목표로 한다. 이들은 무선 교신을 분석해 전장의 움직임을 파악하는 제품을 개발 중이다. 우크라이나 전쟁 이후 젊은 기술 창업가들이 방산 분야에 뛰어드는 흐름이 커지고 있다. 방산 스타트업 투자 기회가 늘어나는 추세를 보여준다.",
+      "original": "'It used to be against my morals': The young defence entrepreneurs",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:08+09:00"
+    },
+    {
+      "id": "w63",
+      "region": "유럽",
+      "title": "엔비디아 황 CEO 복귀에 “여성에 잘못된 메시지” 우려",
+      "summary": "젠슨 황 CEO는 사임 11일 만인 11월 23일 엔비디아 본사에 복귀해 직원들의 환호를 받았다. 이를 두고 여성 기술 경영인들은 같은 상황에서 여성 CEO라면 같은 대우를 받았을지 의문을 제기했다. 이들은 이번 복귀가 이중 잣대를 강화하고, 기술 업계에서 여성의 진입을 가로막을 수 있다고 주장했다. 회사 지배구조와 리더십 신뢰에 대한 논쟁으로 이어지고 있다.",
+      "original": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:31+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "유럽",
+      "title": "영국, 공공기관·인프라 기업 랜섬웨어 지불 금지",
+      "summary": "영국 정부가 병원, 학교, 지방의회, 발전소, 철도 회사 등이 해커에게 몸값을 지불하는 것을 금지하는 방안을 발표했다. 공공 자금을 받는 기관과 핵심 국가 기반시설 기업은 지불 시 제재나 벌금을 받을 수 있다. 정부는 이를 통해 랜섬웨어 범죄의 수익 모델을 무너뜨리겠다는 목표다. 다만 실제로 집행이 가능한지, 랜섬웨어 조직을 실질적으로 억제할 수 있을지에는 회의론이 있다.",
+      "original": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:52+09:00"
+    },
+    {
+      "id": "w83",
+      "region": "유럽",
+      "title": "주택시장 ‘소리 없는 붕괴’…가계 상환 부담 확대",
+      "summary": "11월 영국 주택 가격이 3개월 연속 하락했다는 소식이 나왔다. 영국 중앙은행은 에너지와 식료품 요금이 오르는 가운데 650만 가구가 주택담보대출 상환액을 더 마련해야 할 것이라고 경고했다. 일부 가구는 향후 3년간 월 500파운드 이상 부담이 늘 수 있다. 칼럼니스트는 주택시장이 정치·경제 모델의 중심 기둥이 흔들리는 신호라고 평가했다. 부동산 가격 조정과 가계 부채 상황을 함께 볼 필요가 있다.",
+      "original": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+      "published": "2026-12-03T16:00+09:00"
+    },
+    {
+      "id": "w21",
+      "region": "유럽",
+      "title": "11월 휘발유값 16펜스 하락…역대 최대 월간 낙폭",
+      "summary": "영국의 휘발유 가격이 11월에 리터당 16펜스 떨어지며, RAC가 집계를 시작한 2000년 이후 가장 큰 월간 하락 폭을 기록했다. 월초 리터당 171.89펜스였던 가격은 월말에 155.69펜스까지 내려갔다. 다만 올해 초 미국·이스라엘과 이란의 분쟁으로 가격이 치솟기 전보다는 여전히 훨씬 비싼 수준이다. 소비자 부담을 살펴볼 때 참고할 만한 지표다. 다만 물가 상승을 감안하지 않은 명목 수치라는 점도 함께 알아둘 필요가 있다.",
+      "original": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T16:12+09:00"
+    },
+    {
+      "id": "w88",
+      "region": "유럽",
+      "title": "템스워터, 폭염에 이익 3분의 2 감소",
+      "summary": "영국 최대 수도기업 템스워터는 4~9월 세후 이익이 전년 대비 약 3분의 2 줄어 1억 2700만 파운드를 기록했다고 발표했다. 극심한 폭염으로 비용이 늘었다는 설명이다. 수돗물과 하수처리장 관련 중대 오염 사고는 여전히 늘고 있다고 인정했다. 회사와 채권단은 정부 관리 체제로 넘어가는 것을 피하기 위한 계획을 함께 발표했다.",
+      "original": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+      "published": "2026-12-03T19:13+09:00"
+    },
+    {
+      "id": "w74",
+      "region": "유럽",
+      "title": "알스톰, 영국 신형 열차 149편 17억 파운드 수주",
+      "summary": "정부가 영국 철도(GBR) 본선 열차 149편을 새로 만드는 17억 파운드 규모의 계약을 발표했다. 이는 역대 최대 규모의 열차 주문이라고 소개됐다. 더비에 있는 알스톰이 수주해 사우스이스턴의 노후 차량을 대체하며, 공장에서 일자리 120개가 새로 생긴다. 철도 설비 투자 확대의 수혜가 기대된다.",
+      "original": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T21:36+09:00"
+    },
+    {
+      "id": "w30",
+      "region": "유럽",
+      "title": "비티드, 기업가치 160억 유로 투자 협상 보도",
+      "summary": "중고 거래 앱 비티드가 기업가치를 160억 유로로 두 배 높이는 투자 유치를 협상 중이라고 보도됐다. 2008년 설립된 리투아니아 기업으로, 2019년 리투아니아 최초의 유니콘 기업이 됐다. 높은 물가로 저렴한 중고 의류 수요가 늘어난 것이 성장 배경이다. 이베이와 페이스북 마켓플레이스의 경쟁자로 도약했다.",
+      "original": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "published": "2026-12-03T21:43+09:00"
+    },
+    {
+      "id": "w51",
+      "region": "유럽",
+      "title": "EU, 메타 사기 광고 방치 혐의…DSA 위반 판단",
+      "summary": "유럽연합(EU) 집행위원회가 페이스북과 인스타그램을 운영하는 메타가 사기 광고를 제대로 막지 않아 이용자들이 큰 금전 손실 위험에 노출됐다고 밝혔다. 집행위는 메타가 디지털서비스법(DSA)을 위반했다고 봤다. 사기 광고에는 가짜 투자 상품, 가짜 쇼핑몰, 불법 온라인 도박 등이 포함된다. 플랫폼 기업에 대한 규제 강화 흐름을 보여준다.",
+      "original": "EU accuses Meta of failing to protect users of its sites from scam ads",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "published": "2026-12-04T00:39+09:00"
+    },
+    {
+      "id": "w16",
+      "region": "유럽",
+      "title": "아프리카 지도자들, 외부 자금 의존 탈피 강조",
+      "summary": "아크라에서 열린 아프리카 미래 정상회의에서 지도자들이 자국 재원을 활용한 자립을 강조했다. 가나의 존 마하마 대통령은 재정 건전성을 높이기 위한 여러 양해각서에 서명했다. 높은 부채 수준이 가장 큰 문제로 논의됐으며, 과도한 부채는 필수 서비스에 쓸 재원을 빼앗아 외부 충격에 취약하게 만든다는 지적이 나왔다. 아프리카 투자와 금융 협력 기회에 주목할 만하다.",
+      "original": "African leaders push to end reliance on outside money",
+      "source": "DW",
+      "url": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-bus-2091-rdf",
+      "published": "2026-12-04T01:08+09:00"
+    },
+    {
+      "id": "w15",
+      "region": "유럽",
+      "title": "비트코인 14% 급락…2년 만의 최저 수준",
+      "summary": "비트코인이 목요일 약 14% 급락해 2년 만에 최저 수준을 기록했고, 글로벌 암호화폐 시장 시가총액이 2조 달러 아래로 떨어졌다. 기술 기업들이 이례적으로 강력한 암호화 전환을 촉구한 것이 투자자들의 불안을 키웠다. 암호화폐 업계는 AI 기반 암호 해독 기술이 거래와 디지털 지갑 보호를 위협할 수 있다는 우려를 오래전부터 제기해 왔다. 앤스로픽, 구글, 오픈AI, 애플 등은 조직들이 더 강한 암호 알고리즘으로 빠르게 옮겨갈 것을 요청하는 성명을 발표했다. 국내 가상자산 거래소와 관련 투자 상품에도 변동성 확대가 예상된다.",
+      "original": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+      "published": "2026-12-04T01:52+09:00",
+      "also": [
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+          "original": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000."
+        },
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-bus-2091-rdf",
+          "original": "Bitcoin, crypto shares tumble after AI giants' encryption warning"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "original": "Bitcoin drops 13% as quantum security worries grow"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+          "original": "Gold jumps almost 3% as bitcoin slides on latest encryption panic"
+        }
+      ]
+    },
+    {
+      "id": "w58",
+      "region": "유럽",
+      "title": "리즈 트램 사업비 최대 51억 파운드…두 배로 증가",
+      "summary": "리즈 트램 사업비가 최대 51억 파운드로 이전 추정치의 두 배에 달할 수 있다는 사업계획서가 공개됐다. 웨스트요크셔 광역당국이 작성한 자료로, 이 계획은 승인되면 재무부에 제출된다. 같은 자료에서 트램이 버스 방식보다 약 10억 파운드 더 비쌀 것으로 나타났다. 2025년 독립 검토에서 지적된 계획 부실 문제도 함께 공개됐다. 대형 인프라 사업의 비용 관리에 대한 논쟁이 커질 전망이다.",
+      "original": "Leeds tram system could cost up to £5.1bn, double previous estimates",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
+      "published": "2026-12-04T02:38+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "유럽",
+      "title": "영국 전력망 운영기관 수장 사임…정부도 교체 지지",
+      "summary": "영국 전력망 운영기관인 국가에너지시스템운영자(Neso)의 최고경영자 Fintan Slye가 목요일 사임했다. 이사회가 새 리더십이 필요하다고 결정했고, 정부도 이를 지지한다고 밝혔다. 독립 조사에서 운영 문제와 엔지니어들의 높은 스트레스가 드러났으며, 올여름 폭염 때 정부가 알고 있던 것보다 정전 가능성이 더 컸던 것으로 나타났다. 에너지 인프라 운영의 안정성에 대한 우려가 이어지고 있다.",
+      "original": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T02:49+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+          "original": "Boss of Great Britain’s grid operator quits amid concern over power blackouts"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+          "original": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley"
+        }
+      ]
+    },
+    {
+      "id": "w50",
+      "region": "유럽",
+      "title": "중국, 휴머노이드 로봇과 인간 관계 규제 초안",
+      "summary": "중국 공업정보화부(MIIT)는 ‘과도한 정서적 동반’을 막기 위한 휴머노이드 로봇 규정 초안을 마련했다. 로봇은 사용자에게 자신이 인간이 아니라는 점을 계속 알려야 하며, 신체 접촉 전에는 사용자의 동의를 받아야 한다. 중국은 세계 최대 휴머노이드 로봇 생산국으로, 올해 10만 대 이상 생산할 것으로 예상된다. 로봇 산업의 윤리 기준을 통일하려는 조치다.",
+      "original": "China seeks to regulate relationships between humans and robots",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T03:53+09:00"
+    },
+    {
+      "id": "w100",
+      "region": "유럽",
+      "title": "스코틀랜드 2027~28 예산, 세금은 어떻게 바뀌나",
+      "summary": "스코틀랜드는 약 10년째 자체 소득세율을 운영하며, 19%에서 48%까지 여섯 개 구간이 적용된다. 이번 예산에서는 기본 구간의 기준선이 물가에 맞춰 올라 낮은 19% 세율을 더 많은 소득에 적용받게 된다. 반면 상위 구간의 기준선은 물가만큼 오르지 않고 동결돼, 해당 구간 납세자들은 결국 더 많은 세금을 내게 된다. 스코틀랜드 정부는 이 구조가 고소득층에 더 많이 부담시키는 누진적 제도라고 주장한다. 소득세 수입은 NHS 등 핵심 공공서비스 재원으로 쓰인다.",
+      "original": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:07+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "original": "'There's nothing tangible in this budget - it's performative empathy'"
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "region": "유럽",
+      "title": "BBC 수신료 대안으로 가구 부과 방안 재부상",
+      "summary": "넷플릭스 등 스트리밍 이용자에게 수신료를 부과하려던 계획에 대한 정치권과 시민사회의 반발이 커지면서, 모든 가구에 부과하는 새 수신료 방안이 다시 논의되고 있다. 번햄 총리가 이 방안에 새로 관심을 보였다는 보도다. 이 방안은 현재 연 180파운드인 수신료보다 낮게 책정될 수 있고, 저소득층에는 감면을 적용할 수 있다. 과거에는 새로운 세금으로 보일 것이라는 우려로 정부와 BBC 협상에서 배제됐었다. 정부 측은 아직 최종 결정이 내려지지 않았고 여러 옵션이 검토 중이라고 밝혔다.",
+      "original": "Burnham revives idea of levy on all households to replace BBC licence fee",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+      "published": "2026-12-04T04:12+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+          "original": "Licence fee decision will be made with cost of living in mind, PM says"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "region": "유럽",
+      "title": "황 CEO “칩 중국 유출 가능성”…상원 청문회 격돌",
+      "summary": "젠슨 황 엔비디아 CEO는 상원 은행위원회 청문회에서 AI 칩이 중국으로 밀반출됐을 가능성이 크다고 인정했다. 그는 유출이 엔비디아가 칩을 직접 빼돌린 것이 아니라 고객의 고객 등 복잡한 공급망 말단에서 일어났다고 주장했다. 정보당국과 연관됐다는 의혹을 받는 앨리스 황과의 사적 관계와 국가안보 문제도 집중 질의를 받았다. 여야 의원 모두 날 선 질문을 쏟아냈으며, 황 CEO는 지난달 사임 후 11월 23일 회사에 복귀한 지 1주일 남짓 지나 청문회에 섰다. 수출통제 강화 논의가 이어질 경우 엔비디아와 AI 칩 밸류체인 투자 심리에 부담이 될 수 있다.",
+      "original": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T05:11+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "original": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+          "original": "Huang hammered by Senators over AI chip smuggling and national security"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
+          "original": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "original": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+          "original": "Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "original": "What we've learned and what we still don't know as Jensen Huang appears for public hearing"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+          "original": "Nvidia CEO's contentious Senate hearing in three minutes – video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/techasia/chinese-robots-miss-humanoids-summit-jensen-grilled",
+          "original": "Chinese robots miss Humanoids Summit, Jensen grilled"
+        }
+      ]
+    },
+    {
+      "id": "w59",
+      "region": "중국",
+      "title": "중국 일부 성, 빈랑 판매 규제 강화",
+      "summary": "중국 여러 성이 발암성 자극제인 빈랑(베틀넛) 판매를 제한하고 있다. 수십억 달러 규모의 산업이 규제 압박을 받고 있다. 후난성의 대형 생산업체 두 곳은 정책 불확실성을 이유로 생빈랑 매입을 중단했다. 안후이성과 후난성은 학교와 미성년자 주변 1km 이내 판매를 금지했다.",
+      "original": "China reins in billion-dollar betel nut industry as cancer concerns grow",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376567/china-reins-billion-dollar-betel-nut-industry-cancer-concerns-grow",
+      "published": "2026-12-03T11:00+09:00"
+    },
+    {
+      "id": "w52",
+      "region": "중국",
+      "title": "베트남, 2030년 지역 데이터센터 허브 목표",
+      "summary": "베트남은 2030년과 2045년을 목표로 동남아시아의 주요 데이터센터 허브가 되겠다는 계획을 세웠다. 국영 매체가 밝힌 내용이다. 자체 반도체 개발도 포함돼 있다. 미국의 첨단 칩 수출통제를 받는 중국 기업들이 베트남에서 AI 컴퓨팅 능력을 임대할 기회가 생길 수 있다는 분석이 나왔다.",
+      "original": "Vietnam sets regional data centre hub goal for 2030",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/global-economy/article/3376500/vietnam-sets-regional-data-centre-hub-goal-2030",
+      "published": "2026-12-03T12:00+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "중국",
+      "title": "BYD 회장, 헝가리 총리와 회동…공장 착공 앞두고 관계 회복",
+      "summary": "헝가리의 페테르 마자르 총리가 BYD 회장 왕촨푸와 만나 전략적 협력 관계를 점검했다. 앞서 BYD가 이전 정권의 외무장관을 맡았던 인물에게 임원직을 주면서 관계가 냉각됐었다. 아직 문을 열지 않은 헝가리 공장과 해외 확장 계획이 논의 대상이었다. 마자르 총리는 기업들이 헝가리와 EU 법을 준수해야 한다고 강조했다.",
+      "original": "BYD chairman meets Hungary leader after ruffling feathers ahead of factory opening",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376709/byd-chairman-meets-hungary-leader-after-ruffling-feathers-ahead-factory-opening",
+      "published": "2026-12-03T17:00+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "중국",
+      "title": "중국, 특수화학 국영기업 신설…기술 병목 해소 겨냥",
+      "summary": "중국이 특수화학 분야를 담당하는 중앙 관할 국유기업을 새로 설립했다. 국무원 산하 국유자산감독관리위원회(SASAC)가 수요일 발표했으며, 영문 명칭과 구체적인 사업 범위는 공개되지 않았다. 분석가들은 흩어진 기존 국영기업의 자원을 모아 기술 분야의 병목을 해소하려는 목적이라고 봤다. 새 기업은 중앙 관할 101개 기업 중 10번째에 해당한다.",
+      "original": "Beijing sets up central SOE for speciality chemicals to tackle tech chokepoints",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376722/beijing-sets-central-soe-speciality-chemicals-tackle-tech-chokepoints",
+      "published": "2026-12-03T23:00+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "아시아",
+      "title": "르네사스, 샤프 LCD 공장 인수…AI 서버 칩 생산",
+      "summary": "르네사스 일렉트로닉스가 샤프의 미에현 2공장을 사들이는 계획을 추진 중이라고 닛케이가 보도했다. 거래 규모는 700억 엔(약 4억 3500만 달러)으로 예상된다. 폐쇄된 LCD 공장을 AI 서버용 반도체 생산 기지로 전환하려는 움직임이다.",
+      "original": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers",
+      "published": null
+    },
+    {
+      "id": "w90",
+      "region": "아시아",
+      "title": "미디어텍·덴소 차량용 칩 협력 교착…도요타 보류",
+      "summary": "대만 미디어텍과 일본 덴소가 차세대 자동차용 칩을 함께 개발하려던 협력이 주요 고객사 도요타의 채택 보류로 중단됐다고 닛케이가 보도했다. 여러 소식통은 도요타가 이 플랫폼 도입을 미뤘다고 전했다. 차량용 반도체 공급망 재편에 영향을 줄 수 있는 사안이다.",
+      "original": "MediaTek-Denso car chip project stalls as Toyota holds back",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/mediatek-denso-car-chip-project-stalls-as-toyota-holds-back",
+      "published": null
+    },
+    {
+      "id": "w94",
+      "region": "아시아",
+      "title": "도쿄전력, 비원전 사업 분리·외부 투자 유치",
+      "summary": "도쿄전력홀딩스가 전력 소매, 송배전 등 비원전 자회사를 새 중간 지주회사로 옮기고 외부 투자자를 끌어들이는 방안을 추진한다. 관계자들이 닛케이에 목요일 밝힌 내용이다. 구조 개편을 통해 재무 부담을 줄이고 사업 성장성을 높이려는 것으로 보인다.",
+      "original": "TEPCO to transfer nonnuclear businesses to new company, bring in investors",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/tepco-to-transfer-nonnuclear-businesses-to-new-company-bring-in-investors",
+      "published": null
+    },
+    {
+      "id": "w40",
+      "region": "아시아",
+      "title": "일본, 정부 지원 건설사업에 AI 활용 의무화 추진",
+      "summary": "일본 정부는 정부 지원을 받는 건설 프로젝트에 인공지능 사용을 의무화할 계획이다. 건설 분야의 인력 부족이 국내 투자를 가로막고 있다는 판단에서다. 닛케이가 입수한 계획으로 알려졌다. 건설 자동화와 AI 솔루션 수요가 늘어날 수 있다.",
+      "original": "Japan pushes AI in state-backed construction to ease labor crunch",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-pushes-ai-in-state-backed-construction-to-ease-labor-crunch",
+      "published": null
+    },
+    {
+      "id": "w47",
+      "region": "아시아",
+      "title": "일본, 회사채 잔액 2031년까지 두 배로 확대 목표",
+      "summary": "일본 정부는 2031회계연도까지 회사채 잔액을 300조 엔(약 1조 8700억 달러)으로 두 배 늘리는 것을 목표로 한다. 은행 대출을 보완해 성장을 이끌기 위한 방안이다. 특히 신용등급이 상대적으로 낮은 채권에 초점을 맞춘다. 기업의 자금 조달 구조 변화와 채권 시장 확대를 가늠할 수 있는 정책이다.",
+      "original": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
+      "published": null
+    },
+    {
+      "id": "w60",
+      "region": "아시아",
+      "title": "일본·미국 재무장관, 엔화 약세에 공동 경계",
+      "summary": "가타야마 사쓰키 일본 재무상과 스콧 베선트 미국 재무장관이 엔화 약세에 대해 긴밀히 협력하기로 합의했다. 가타야마 재무상은 “강한 경계심을 갖고 함께 대응한다”고 밝혔다. 엔화 움직임은 일본 수출 기업과 국내 외환시장에도 영향을 줄 수 있다.",
+      "original": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
+      "published": null
+    },
+    {
+      "id": "w66",
+      "region": "아시아",
+      "title": "쿨 재팬 펀드 폐지 권고…누적 손실 부담",
+      "summary": "일본 문화 확산을 위해 설립된 관민 펀드 ‘쿨 재팬 펀드’를 폐지해야 한다는 독립 정부 패널의 권고가 나왔다. 패널은 정책 목표와 수익성을 동시에 추구하는 데서 모순이 발생했다고 지적했다. 펀드가 큰 손실을 기록한 것이 배경이다.",
+      "original": "Cool Japan Fund should be shuttered after heavy losses, panel says",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/cool-japan-fund-should-be-shuttered-after-heavy-losses-panel-says",
+      "published": null
+    },
+    {
+      "id": "w72",
+      "region": "아시아",
+      "title": "인도네시아 신규 포럼, 아프리카·중동과 무역망 확대 논의",
+      "summary": "인도네시아가 처음 연 ‘뉴아시아 포럼’에서 정부와 기업 지도자들이 국가 간 무역 네트워크를 넓혀야 한다고 강조했다. 아프리카와 중동 참가자들은 에너지와 농업 분야에서 아시아와 협력을 강화하자고 요청했다. 새로운 교역 블록 형성의 신호로 볼 수 있다.",
+      "original": "Indonesia-led new forum explores energy, agri ties with Africa, Middle East",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/indonesia-led-new-forum-explores-energy-agri-ties-with-africa-middle-east",
+      "published": null
+    },
+    {
+      "id": "w77",
+      "region": "아시아",
+      "title": "에어트렁크, 일본에 200억 달러 투자 계획",
+      "summary": "호주 데이터센터 기업 에어트렁크가 도쿄와 오사카를 넘어 일본에 약 200억 달러를 투자할 계획이라고 최고경영자가 닛케이에 밝혔다. 일본의 데이터센터 용량을 두 배 이상 늘려 늘어나는 컴퓨팅 수요에 대응하겠다는 취지다. AI 인프라 투자 확대의 한 예다.",
+      "original": "Australia's AirTrunk looks beyond Tokyo and Osaka in $20bn Japan expansion",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/australia-s-airtrunk-looks-beyond-tokyo-and-osaka-in-20bn-japan-expansion",
+      "published": null
+    },
+    {
+      "id": "w85",
+      "region": "아시아",
+      "title": "파키스탄 하비브은행, 유럽 30개국 송금 서비스 출시",
+      "summary": "파키스탄의 하비브은행(HBL)이 내년 초 유럽 30개국의 파키스탄 교포를 겨냥한 송금 서비스를 출시한다. 두 곳의 유럽 결제 기업과 협력하며, 유럽 송금 체계에도 가입한다. 해외 송금 시장의 경쟁 구도 변화를 보여준다.",
+      "original": "Pakistan's Habib Bank to launch remittance service in Europe",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/pakistan-s-habib-bank-to-launch-remittance-service-in-europe",
+      "published": null
+    },
+    {
+      "id": "w107",
+      "region": "아시아",
+      "title": "BHP, 아르헨티나 구리 사업에 43억 달러 투자",
+      "summary": "호주 광산 기업 BHP가 아르헨티나 합작 구리 프로젝트의 1단계 사업을 추진한다. 비철금속인 구리를 장기 성장 전략의 핵심 축으로 삼으려는 움직임이다. 투자 규모는 43억 달러(4.3bn)다. 구리 수요가 늘어나는 흐름 속에서 광산 업종의 투자 방향을 보여주는 사례다.",
+      "original": "Australia's BHP steps up copper push with $4.3bn Argentina investment",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/commodities/australia-s-bhp-steps-up-copper-push-with-4.3bn-argentina-investment",
+      "published": null
+    },
+    {
+      "id": "w65",
+      "region": "아시아",
+      "title": "버핏 유산 1580억 달러…자선 재단으로 이전",
+      "summary": "워런 버핏이 세상을 떠나기 전 작성한 유산 계획에 따라 그의 재산 1580억 달러가 자녀들이 운영하는 자선단체로 넘어가게 됐다. 이 계획은 그의 말년에 두 차례 변경됐다. 재산 대부분은 버크셔 해서웨이 주식이며, 자녀 3명은 짧은 기간 안에 세계 8위 규모의 재산을 기부해야 하는 과제를 떠안았다. 버크셔 해서웨이 주식의 향후 흐름과 기부 방식은 투자 시장에서도 주목받을 전망이다.",
+      "original": "What will happen to Warren Buffett’s $158 billion fortune?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+      "published": "2026-12-03T21:59+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
+          "original": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+          "original": "Apple was one of Warren Buffett's best investments. Here's what made it special"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
+          "original": "Warren Buffett’s stockpicking skills were matched by his killer zingers"
+        }
+      ]
+    },
+    {
+      "id": "w76",
+      "region": "아시아",
+      "title": "빅테크 “즉시 양자내성 암호 전환하라” 경고",
+      "summary": "미국 국가안보국(NSA)이 기업들에 디지털 시스템을 긴급히 업그레이드하라고 촉구한 데 이어, 빅테크 기업들이 더 강력한 암호화 도입을 요구하는 공동 성명을 냈다. NSA는 AI 보안 위험이 민감한 정보를 보호하는 암호 체계에 ‘심각한 위협’이 된다고 경고했다. 아마존, 애플, 구글, 마이크로소프트, 오픈AI, 앤스로픽 등 8개 기업이 공동 성명에 이름을 올렸다. 암호 기술 발전으로 양자 컴퓨터가 기존 암호를 무력화할 수 있다는 우려가 커지면서, 금융과 공공 분야에서도 전환 준비가 본격화될 전망이다.",
+      "original": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "published": "2026-12-04T00:00+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+          "original": "OpenAI and Anthropic disclosures triggered US encryption warning"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+          "original": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know."
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "original": "Tech companies issue urgent call for advanced security over AI threat"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "original": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+          "original": "Tech companies give markets a scare about encryption. What investors need to know"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+          "original": "AI, quantum computing and encryption security explained"
+        }
+      ]
+    },
+    {
+      "id": "w93",
+      "region": "아시아",
+      "title": "코인 기업들, 트럼프 미디어에 4억 5000만 달러 대출",
+      "summary": "2026년 중간선거에서 주요 기부자였던 코인베이스와 블록체인닷컴이 계열사를 통해 트럼프 미디어에 합계 4억 5000만 달러를 빌려줬다. 트럼프 미디어는 비트코인 투자를 위해 2025년에 빌린 부채를 갚아야 했는데, 약 9억 달러에 달하는 상환 기한을 맞추는 데 이 대출이 쓰였다. 2억 5000만 달러는 코인베이스 계열사에서, 2억 달러는 블록체인닷컴 계열사에서 나왔으며 비트코인을 담보로 맡겼다. 트럼프 미디어는 상환 사실을 월요일에 발표했지만 대출 기관은 수요일 오후 공시에서야 드러났다.",
+      "original": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "published": "2026-12-04T01:13+09:00"
+    },
+    {
+      "id": "w89",
+      "region": "아시아",
+      "title": "도요타 RAV4, 2027년 미국 판매 신기록 전망",
+      "summary": "도요타는 2027년 RAV4의 미국 판매가 신기록을 세울 것으로 기대한다고 밝혔다. 올해는 신세대 모델로 전환하는 과정에서 판매가 부진했다. RAV4는 10년 가까이 미국 베스트셀러 차량 중 하나이며, 2025년 미국 판매가 약 47만 9300대로 역대 최고였다. 생산량도 지난해보다 늘릴 계획이라고 도요타 미국 법인 측이 말했다.",
+      "original": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+      "published": "2026-12-04T02:12+09:00"
+    },
+    {
+      "id": "w53",
+      "region": "아시아",
+      "title": "억만장자 패밀리오피스, 해외 로봇 스타트업에 투자",
+      "summary": "월가가 11월 최악의 달을 보내는 가운데도 억만장자 패밀리오피스들은 해외 로봇 스타트업에 투자를 이어갔다. 패밀리오피스의 11월 직접 투자 건수는 37건으로 10월보다 약 40% 줄었다. 글러브형 로봇을 만드는 한 기업은 세 곳의 패밀리오피스로부터 5억 달러를 유치했다. 시장 위축 속에서도 로봇 분야의 자금 흐름이 이어지고 있다는 신호다.",
+      "original": "Billionaire family offices bet on robotics startups outside the U.S.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+      "published": "2026-12-04T03:33+09:00"
+    },
+    {
+      "id": "w84",
+      "region": "아시아",
+      "title": "비트코인 급락에 스트래티지 17% 폭락",
+      "summary": "마이클 세일러가 이끄는 스트래티지가 목요일 주가 17% 가까이 급락했다. 비트코인 가격이 이 회사의 평균 매입 단가보다 약 30% 낮아졌기 때문이다. 같은 날 비트코인은 13% 떨어진 5만 1420달러 선을 기록했고, 2024년 8월 이후 가장 낮은 수준이었다. 비트코인을 보유한 다른 기업 스트라이브도 18% 하락했고, 코인베이스는 11%, 서클은 10% 내렸다. 투자자들은 스트래티지의 자금 조달 구조가 위험 구간에 들어갈 수 있다고 경계하고 있다.",
+      "original": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "published": "2026-12-04T04:22+09:00"
+    },
+    {
+      "id": "w9",
+      "region": "아시아",
+      "title": "테슬라·스페이스X 합병, 크리스마스 전 발표 임박",
+      "summary": "테슬라와 스페이스X가 크리스마스 전에 합병에 합의하는 것을 목표로 ‘치열한 협상’을 벌이고 있다고 CNBC가 보도했다. 두 회사는 일론 머스크가 이끄는 거대 기업의 합병 조건을 서두르고 있으며, 테슬라는 이날 연례 주주총회를 열어 합병 관련 설명을 듣는다. 머스크는 10월 스페이스X 실적 발표에서 두 회사가 특별위원회를 꾸려 협상 중이라고 밝힌 바 있다. 지난 10월 20일 이후 스페이스X 주가는 약 6% 하락했고 테슬라 주가는 15% 올랐다. 주주 반발과 규제 장벽이 예상된다.",
+      "original": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "published": "2026-12-04T04:55+09:00",
+      "also": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-bus-2091-rdf",
+          "original": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?"
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "region": "아시아",
+      "title": "AI 쇼핑 에이전트 급성장…블랙프라이데이 비중은 미미",
+      "summary": "블랙프라이데이 데이터에 따르면 AI 에이전트를 통한 구매는 전체 매출의 ‘극히 일부’에 그쳤다. 한 소비자는 메타의 AI 봇에 가격 비교와 구매를 맡겨 장난감을 세일 가격에 샀다고 말했다. AI 쇼핑 도구는 인기를 얻고 있지만 실제 매출로 이어지는 속도는 아직 느리다. 유통·플랫폼 기업의 AI 쇼핑 전략을 볼 때 참고할 만하다.",
+      "original": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "published": "2026-12-04T05:11+09:00",
+      "also": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/plus/tech/tech-trends/article/3376719/china-ai-agents-go-shopping-merchants-play-catch",
+          "original": "In China, AI agents go shopping as merchants play catch-up"
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "region": "아시아",
+      "title": "트럼프, 에너지 허가 간소화 법 서명",
+      "summary": "트럼프 대통령이 목요일 에너지 프로젝트 건설을 앞당기기 위해 연방 허가 기간을 줄이고 환경 심사를 간소화하는 초당적 법안에 서명했다. 법안은 공화당 주도 의회를 통과했고, 민주당 의원들의 상당한 지지를 받았다. 재생에너지와 석유·가스 업계가 모두 지지했다. 발전 인프라 투자 확대와 관련 기업에 호재로 작용할 수 있다.",
+      "original": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "published": "2026-12-04T05:41+09:00"
+    },
+    {
+      "id": "w39",
+      "region": "아시아",
+      "title": "아마존, 블루 오리진 로켓 발사 120회 추가 계약",
+      "summary": "아마존이 제프 베이조스가 세운 블루 오리진의 뉴글렌 로켓으로 120회의 발사를 추가 주문했다. 앞서 확보한 24회에 더해 총 144회 규모가 된다. 2029년부터 발사가 시작돼 아마존의 발사 능력을 두 배 이상 늘리고, 최소 5000기의 차세대 위성을 궤도에 올릴 예정이다. 위성 인터넷 서비스 ‘리오’ 상용화를 앞두고 발사 능력 부족을 해소하려는 움직임이다.",
+      "original": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "published": "2026-12-04T05:55+09:00"
+    },
+    {
+      "id": "w108",
+      "region": "글로벌",
+      "title": "유럽 극한 기상, 2030년 3000억 유로 피해 전망",
+      "summary": "유럽 지역의 기상 이변으로 2030년 피해액이 3000억 유로에 달할 수 있다는 연구 결과가 나왔다. 연구는 단 한 번의 극심한 기상 시즌이 남기는 비용이 여러 해에 걸쳐 누적된다는 점을 종합적으로 분석한 첫 연구라고 설명했다. 기사 본문이 짧아 세부 산출 근거는 확인되지 않는다. 보험과 재해 대응 비용 관련 산업에 의미가 있는 자료다.",
+      "original": "Extreme weather to cost European regions €300bn in 2030, study shows",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
+      "published": "2026-12-04T01:38+09:00"
+    },
+    {
+      "id": "w82",
+      "region": "글로벌",
+      "title": "AI로 공공재정 개선할 수 있을까",
+      "summary": "FT 기고는 AI가 공공재정 문제를 해결하려면 극적인 성장이나 극단적인 긴축 중 하나가 필요하다고 짚었다. 본문이 짧아 구체적인 분석과 수치는 확인되지 않는다. 재정 정책과 AI 생산성 논쟁을 볼 때 참고할 만한 관점이다.",
+      "original": "Could AI fix the public finances?",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
+      "published": "2026-12-04T02:30+09:00"
+    },
+    {
+      "id": "w78",
+      "region": "글로벌",
+      "title": "쿠슈너, 출판사 상대 손해배상 소송…걸프 뇌물 주장 반박",
+      "summary": "도널드 트럼프 대통령의 사위 재러드 쿠슈너가 출판사를 상대로 손해배상 소송을 냈다. 책에서 걸프 지역으로부터 수십억 달러의 대금을 받았다는 주장이 나왔다는 것이 배경이다. 쿠슈너는 이 뇌물 주장을 ‘터무니없다’고 반박하고 있다. 금융 거래와 관련된 법적 분쟁으로 볼 수 있다.",
+      "original": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
+      "published": "2026-12-04T02:46+09:00"
+    },
+    {
+      "id": "w73",
+      "region": "글로벌",
+      "title": "프랑스 국채 강세…르펜·멜랑숑 결선 우려 완화",
+      "summary": "프랑스 우파 대선 주자 리스나르의 지지율이 오르면서 프랑스 국채가 강세를 보였다. 투자자들은 대선 결선에서 르펜과 멜랑숑이 맞붙는 상황을 피할 수 있다는 기대를 키웠다. 정치 불확실성이 줄면서 유럽 채권 시장에 긍정적인 신호다.",
+      "original": "French government bonds rally on Lisnard polling surge",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+      "published": "2026-12-04T02:48+09:00"
+    },
+    {
+      "id": "w61",
+      "region": "글로벌",
+      "title": "은행권, 암호 체계 전환에 수십억 달러 부담 예상",
+      "summary": "규제 당국이 AI 발전으로 기존 암호 기술이 무력화되기 전에 은행들이 암호화 기술 전환을 서둘러야 한다고 촉구했다. 이에 따라 은행들은 사이버보안 체계를 바꾸는 데 수십억 달러 규모의 비용을 치를 수 있다는 전망이 나왔다. 기사 본문이 제한적이라 구체적인 비용 추산은 확인되지 않는다. 국내 금융사의 보안 투자 확대로 이어질 가능성도 있다.",
+      "original": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+      "published": "2026-12-04T03:08+09:00"
+    },
+    {
+      "id": "w41",
+      "region": "글로벌",
+      "title": "스코틀랜드, ‘세계 최고 수준’ 전용기 세금 도입",
+      "summary": "스코틀랜드 정부가 세계에서 가장 높은 수준의 전용기 세금을 도입한다고 밝혔다. 가장 큰 항공기의 경우 승객 1인당 약 6000파운드에 이를 수 있다. 부유층의 이동 수단에 과세해 재정을 확보하려는 조치다.",
+      "original": "Scotland promises ‘world’s highest tax on private jets’",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
+      "published": "2026-12-04T03:27+09:00"
+    }
+  ]
+}

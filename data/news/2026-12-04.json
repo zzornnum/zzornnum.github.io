@@ -12,22 +12,26 @@
         {
           "title": "JW중외제약, '엠파가드' 곧 정식 발매...의료진 대상 심포지엄",
           "source": "뉴스(KIS)",
-          "date": "2026-11-26"
+          "date": "2026-11-26",
+          "urlChecked": true
         },
         {
           "title": "JW중외 리바로, 연매출 첫 2천억 돌파 눈앞…복합제의 힘",
           "source": "뉴스(KIS)",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "urlChecked": true
         },
         {
           "title": "JW중외제약, STAT6 표적 치료제 국가신약개발사업 비임상 과제 선정",
           "source": "뉴스(KIS)",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "urlChecked": true
         },
         {
           "title": "투자 직접 뛰고 신사업 이끈다…전통제약사 오너 3세 경영 전면에",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "조선비즈",
+          "date": "2026-12-03",
+          "url": "https://n.news.naver.com/mnews/article/366/0001209019"
         }
       ]
     },
@@ -39,18 +43,21 @@
       "headlines": [
         {
           "title": "李, '메리츠 김용범'에 개혁 원톱 맡긴 까닭…주주환원 코드 맞았다",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-02"
+          "source": "머니투데이",
+          "date": "2026-12-02",
+          "url": "https://n.news.naver.com/mnews/article/008/0005449779"
         },
         {
           "title": "민간 자본시장 개혁기구 출범…행동주의·주주환원 방점",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "한국경제",
+          "date": "2026-12-03",
+          "url": "https://n.news.naver.com/mnews/article/015/0005361617"
         },
         {
           "title": "증시 랠리 때 벌인 '고수익 장사'…연말 청구서에 증권사 진땀",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-04"
+          "source": "인베스트조선",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGJHdFI5WXV0NDJjc3E3THdiRFFNMVVXbEoyRS1ucFNhNHJiT0lEMTY4TzR0N2JYZmFZcGdrcWI5SkVaQnFLRGo2MDE3MGxNamlFLWNMMnN4WXN5Y011YmJCTWR6QzM1UmtSelAwMVJXUUExWjFoSFdhMUZINEhkVzNjZw?oc=5"
         }
       ]
     },
@@ -63,17 +70,20 @@
         {
           "title": "한화(000880) 상승폭 확대 +9.98%, 5거래일 연속 상승",
           "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]한화, '2027년 연간 전망' 목표가 110,000원 - 삼성증권",
           "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         },
         {
           "title": "(주)한화 [투자주의]소수계좌 거래집중 종목",
           "source": "DART 공시",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         }
       ]
     },
@@ -86,12 +96,14 @@
         {
           "title": "제이에스코퍼레이션, 최대주주등 소유주식수 45,439주 증가",
           "source": "DART 공시",
-          "date": "2026-12-02"
+          "date": "2026-12-02",
+          "urlChecked": true
         },
         {
           "title": "(주)제이에스코퍼레이션 타인에대한채무보증결정",
           "source": "DART 공시",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "urlChecked": true
         }
       ]
     },
@@ -103,18 +115,21 @@
       "headlines": [
         {
           "title": "아바코, 자사주 68만5135주 소각 결정",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-23"
+          "source": "뉴스핌",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fck9WUGFGVm5GNDlDTTBjUkZUUE9qbkV2MEJHSU56MVpoalBLQ0JoLWd0M3E4M3V0OTlSZUlwdm5YamkzeFhkNjBaMjZfbFZWZ3JLYmF0c0Jpd2FV?oc=5"
         },
         {
           "title": "(주)아바코 자기주식취득 신탁계약 해지 결정",
           "source": "DART 공시",
-          "date": "2026-11-23"
+          "date": "2026-11-23",
+          "urlChecked": true
         },
         {
           "title": "아바코, 3분기 영업손실 46억원…\"4분기 실적 개선 기대\"",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-06"
+          "source": "전자신문",
+          "date": "2026-11-06",
+          "url": "https://n.news.naver.com/mnews/article/030/0003483209"
         }
       ]
     },
@@ -126,18 +141,21 @@
       "headlines": [
         {
           "title": "김동선, 한화M&S 2차 공개매수 205만주 매수 '지분율 35%로'",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-02"
+          "source": "이투데이",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ydlV3VkxFNW5UNEh1RE5BQWpacFpKRVFxWHIwb0RseUxJRWNob2ZUMTY5bFMta0QyVGwyeVpCdmVYX240M3JVUGVhU0lVVDhoTkw3NQ?oc=5"
         },
         {
           "title": "한화머시너리앤서비스홀딩스, 최대주주등 소유주식수 2,050,964주 증가",
           "source": "DART 공시",
-          "date": "2026-12-02"
+          "date": "2026-12-02",
+          "urlChecked": true
         },
         {
           "title": "한화에어로 자금 소요에 커지는 경계감…투자 계획은 그대론데 수주는 차일피일",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-02"
+          "source": "인베스트조선",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNam5NLV82aDN6R1U3Z3MtUlBEOUN1d3IxVW40ZHZMV3M1SktKZU5FNVJvWFpxODhkTGVnY0dfSHpfZWdGcVlfcHZJeU1JbTg4cFFSeVlZUjNMNTRuSEdfNDEtaG5EMmduNVRzZ3ZQR2Fzbk1YSEg0S29fVFMzUWJJajUwbw?oc=5"
         }
       ]
     },
@@ -149,18 +167,21 @@
       "headlines": [
         {
           "title": "[장중수급포착] GS, 외국인/기관 동시 순매수… 주가 +6.67%",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "뉴스핌",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XendrN2RNVTl3a0NTZEE5T05wRHlGSmZqOTUyaVVnU3F4RWs5U0JyNlF4WEI4MXpvVTUzMVB4dG01cVM0UVl1SlNxSW50eUs2WmNuVFd2STR5Y2FN?oc=5"
         },
         {
           "title": "저PBR주 호재라더니…“주가누르기방지법, 자회사 저평가 우려”",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "이데일리",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcllGT0tRM2drWkZWRnpteEM2bURmNXhwYXdqRDFmRnVoYzAzNGFsVm42aHhKdGR1SElmOGdzMWRpUDRMQnotaFB1cUoyYzdCVzdHYVdJT1g3dGxLMVNlT2hNY2xuWVYwR1JodEVCMWZ0RkhiQ2J6cUxoUmh5cWdEZw?oc=5"
         },
         {
           "title": "오픈AI는 포항, 앤트로픽은 동해… 데이터센터 유치전, 계약은 ‘산 넘어 산’",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-04"
+          "source": "Chosunbiz",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYi1yS0V0R3NpSW0tcjR1ZC11VjBMTy05Q1pWRzZyTXc5T0E3SWNvQmYxRTBFYXpWb0lFclpzckRETm95WEtpZlB1ZkhoYU5MWGJDa1dJZS14WmNNMFZIazI2VWJfM3JPVHVFYU1GS29acWUwMmdEemtmYi1DcjlQcjVNOGhuZVNCVWfSAZ4BQVVfeXFMTlVRMzBUVnRONm43cTNTMWhubS1Gd0syV05jaFREdlFITlRjQU14UlU3ZC1UNE9uTmI5clhwWDVGb0R4R2Joa1NYU2M1QzMxdkdubS12bzFYSGxwUkRUS2Fka0swTWVPeDViMjctS3JQR1JfcVNpQTZLMmxnSXRMeU8xZTUxUHpsNkstZS1kcGwtMXk0UW1RN3d6N1NfY0E?oc=5"
         }
       ]
     },
@@ -173,12 +194,14 @@
         {
           "title": "[리포트 브리핑]에프엔에스테크, '3Q26 Review: 소재/부품 기업으로의 성공적인 전환 중' 목표가 19,500원 - 현대차증권",
           "source": "뉴스(KIS)",
-          "date": "2026-11-13"
+          "date": "2026-11-13",
+          "urlChecked": true
         },
         {
           "title": "에프엔에스테크, IT OLED 투자 지연에 목표가 22% 하향-SK",
-          "source": "뉴스(KIS)",
-          "date": "2026-10-29"
+          "source": "이데일리",
+          "date": "2026-10-29",
+          "url": "https://n.news.naver.com/mnews/article/018/0006398452"
         }
       ]
     },
@@ -190,8 +213,9 @@
       "headlines": [
         {
           "title": "원바이오젠, 할랄 인증 획득…글로벌 수출 시장 다변화 추진",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-25"
+          "source": "메디컬투데이",
+          "date": "2026-11-25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ea2M3S1Q0cUlHWTN1ZEFUUTJpREY0RDBIQzZEdEtkMEpjSmJHaWd5VjR1ZnJHWVRKWkp6TTdEZzlvVUxmSEI2eFU0cktUeXllaTVCYnlhem9la05tSXNvOHVCNDc3UU1Gb01HOA?oc=5"
         }
       ]
     },
@@ -203,13 +227,15 @@
       "headlines": [
         {
           "title": "E1, 12월 국내 LPG 공급가격 동결",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-30"
+          "source": "디지털데일리",
+          "date": "2026-11-30",
+          "url": "https://n.news.naver.com/mnews/article/138/0002250388"
         },
         {
           "title": "NH농협카드, E1 제휴카드 출시…수소·전기차 충전 최대 20% 할인",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-25"
+          "source": "뉴스핌",
+          "date": "2026-11-25",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnby1LcGprMjVrZndHNFBYRW5yQllWWVJqU1dWeEhXWGtYLUhLd2E5VkxqbTVzOUR4bmJYbENsLXpDczdmaUExaWFYaHIweG9aOEVMS1RfZHk1eDVQ?oc=5"
         }
       ]
     },
@@ -222,12 +248,14 @@
         {
           "title": "DN오토모티브(007340) 소폭 상승세 +3.19%",
           "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         },
         {
           "title": "(주)디엔오토모티브 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
           "source": "DART 공시",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "urlChecked": true
         }
       ]
     },
@@ -239,23 +267,27 @@
       "headlines": [
         {
           "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "한국경제",
+          "date": "2026-12-03",
+          "url": "https://n.news.naver.com/mnews/article/015/0005361725"
         },
         {
           "title": "“지금도 비싼데 더 오르겠네”…전자제품 초비상, 범용 D램값 8개월째 상승",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "매일경제",
+          "date": "2026-12-03",
+          "url": "https://n.news.naver.com/mnews/article/009/0005773132"
         },
         {
           "title": "SK하이닉스, 'AI 메모리 초격차' 굳히기 위한 조직개편 단행",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "메디컬투데이",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1TEpqWkhZbC1tZHFKRFYxTVRzdkNBUi15Yy0wY1M4WVFSY01VM2czbHA2VFZtZWF2UzBIeUlyUzN1M0M5cHdQQlY5ajdKc2t6R2ZHVVJNY01DY3R1TGFIVUtiSHZXTHJNeDU5Nw?oc=5"
         },
         {
           "title": "美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\"",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-04"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-04",
+          "url": "https://n.news.naver.com/mnews/article/014/0005614220"
         }
       ]
     },
@@ -267,8 +299,9 @@
       "headlines": [
         {
           "title": "서한 수주공시 - 대구 효목동 484-4 일원 공동주택 신축공사 1,386억원 (매출액대비 21.48 %)",
-          "source": "DART 공시",
-          "date": "2026-11-30"
+          "source": "ThinkPool",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnY2dhaEV3Ty0zdmoxb09kcHFOWl9QVnU4b0FVSEl1Z1RxZFhzSTc5NDNwNFlmcmZYOFhUSUNUcjRKT29MUGtXLWxZOFpIbEN5dkI1Qg?oc=5"
         }
       ]
     },
@@ -280,18 +313,21 @@
       "headlines": [
         {
           "title": "휴메딕스, 3일 중간배당락…기준가 2만4450원",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-02"
+          "source": "이데일리",
+          "date": "2026-12-02",
+          "url": "https://n.news.naver.com/mnews/article/018/0006419146"
         },
         {
           "title": "(주)휴메딕스 중간(분기)배당락",
           "source": "DART 공시",
-          "date": "2026-12-02"
+          "date": "2026-12-02",
+          "urlChecked": true
         },
         {
           "title": "휴메딕스(200670) 상승폭 확대 +6.04%, 4거래일 연속 상승",
           "source": "뉴스(KIS)",
-          "date": "2026-12-01"
+          "date": "2026-12-01",
+          "urlChecked": true
         }
       ]
     },
@@ -304,12 +340,14 @@
         {
           "title": "세방전지(주) 기업가치 제고 계획(자율공시)",
           "source": "DART 공시",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]세방전지, '외생 변수에 꺾인 3분기, 이제 회복과 ESS 기여 앞둬' Not Rated - 하나증권",
           "source": "뉴스(KIS)",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         }
       ]
     },
@@ -321,13 +359,15 @@
       "headlines": [
         {
           "title": "[장중수급포착] 한솔아이원스, 외국인/기관 동시 순매수… 주가 +9.14%",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "뉴스핌",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91Vk5DTTlnNkg5ejVWN2x5QkdOWmpsVUNoVzVGeEkxWmlObTJOUWx3LTNnem5jZV94VXdza1czU1dnSlU4Y2Jqbjg1SmdOZzlUQk4yTlRoNmZUSnZC?oc=5"
         },
         {
           "title": "[장중수급포착] 한솔아이원스, 외국인 13일 연속 순매수행진... 주가 +4.93%",
           "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         }
       ]
     },
@@ -339,13 +379,15 @@
       "headlines": [
         {
           "title": "와이엠씨, 3분기 누적 영업익 29.5%↑…\"실적 성장·수익성 개선\"",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-16"
+          "source": "아시아경제",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Z1dsNzVFTTFsZnZVQXhnTnh6dERlTHJhREt1QjEyLU5VOWRrdElsVFlWN185d0NSaThqMEM2enNlbi1ZMTNiSnQyVjBjNDV4ZVYwMmZRMTF4NVlDWVQtNg?oc=5"
         },
         {
           "title": "와이엠씨, 中 JDC와 반도체·디스플레이 소재 사업 전략적 협력 기본합의서 체결",
-          "source": "뉴스(KIS)",
-          "date": "2026-10-28"
+          "source": "아시아경제",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iOU9RUnJqdlctQ2lOdEdQUjVUMFpqZ05PMHNoNmw0dkpwWUtlMENxakJZYUhfT0tMaTg0Q2NzRnJZZWpSUjUzeXZrVlM0VkhLRnRyR1FRb1RSM2haRmdDYW9n?oc=5"
         }
       ]
     },
@@ -358,22 +400,26 @@
         {
           "title": "DL이앤씨 이사회 “회장 업무 지시, 대표이사를 통해서만”",
           "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "urlChecked": true
         },
         {
           "title": "경찰 DL그룹 회장 수사 속도…내일 고발인 조사",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "헤럴드경제",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15ZThxZy1tU09vYTVCQllpNndJQm9oRVZNWV9TbTZqNlE0YmhZUjhNRnM5R1pSZkFTMWx1cVV6T20wdGYtV3FmTGV0dk9MMm9TbHA0N0Fn?oc=5"
         },
         {
           "title": "'남의 지분' 받아 든 샤힌…DL이앤씨, 서둘렀다가 물렸다",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-04"
+          "source": "딜사이트",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUcXRuenh0TVo4VEU5dlVuQUVvWmdZVVpMaG82V1hlYkhPcE43eGRkMm9ad2x3OUZJN2VmeF9PSml2by01dXZZT2w4YTZ5NFE?oc=5"
         },
         {
           "title": "[장중수급포착] DL이앤씨, 외국인 11일 연속 순매수행진... 주가 +4.14%",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "뉴스핌",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HME9DSnVFaHVaUEcwT2RyUHVZMVI2ZUVpLUs0QXZ1UDU5UGVnRlVxaDIyaWlDQ01QdUlJSXR2SFRHN2laYWZqRkJydFNaVEdQWGxPUlc0NXFmRnZH?oc=5"
         }
       ]
     },
@@ -385,18 +431,21 @@
       "headlines": [
         {
           "title": "돌아온 20만전자·130만닉스…증권가서 포착한 '이 신호' [분석+]",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-04"
+          "source": "한국경제",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zOHNHUzltR1R1YWYwaFlsbl9QTkY4SzZuMG8tb0FBaUZlcEx2NnU3eXZSMTZhZEFFcFZ2dUZYc093S3AxNC1oQUxsdFExalZLWVZFcUM3bndkdw?oc=5"
         },
         {
           "title": "'삼성 D램 기술 CXMT 유출 혐의' 2명, 징역 10년7년 구형",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "지디넷코리아",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yUzMycm9JdVB3MzNtc0NDMGNEeHozQkFQRzlvTFQxbEtHdkcxX2J6NE9BbTBGTTl5VzRqbTlJYkNWWERpZG93eUppNkNCVm1VR09USVV3?oc=5"
         },
         {
           "title": "中 빅테크 ‘탈엔비디아’ 본격화…美 ‘규제의 역설’ 가속",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "헤럴드경제",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XajJ2aUFxdS13YXRMSHJuX1BhUEZsSTZVTG4yc082SENubWlqRUxvLWRhTHdNNWF2OHltTHc5Y0JrZzBHZE9FUGZrWU1LaVc4elZQN3VR?oc=5"
         }
       ]
     },
@@ -408,13 +457,15 @@
       "headlines": [
         {
           "title": "중국 한한령 완화 기대에…들썩이는 K미용·의료",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-01"
+          "source": "Chosunbiz",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkFGblhfRVBUbFN4Z256VWRYMnV3djZycUkybVFWeDA4XzB0YU9jYzVjLU9qQWJMWlF5MEtnOFRKMXlYSUJLRllLSndGa1Y2LXBKb3BWSWZzclJuaEtBLUhMUUVqeFNVZGI4aExiYThOdkRMVW91YURKQ04tTVRpUnNfNS1ubzjSAZsBQVVfeXFMTTlpNHBSOFNRbTMwdHhWMHJFclpuWGgtRjRrcmstNnc3bERFOXFueWZRcE95dUtrakM0SFUwRllGNlNORm1pNko4VnEwNU9LN1VIX3FUTkpKc3JNSllhUGxvTFRmTHF4TUJZTFl4MmtCRU1LTnBTUVdZU0N5bG5JSTU5U21zUEFWMk9keVBpLVpxVk9QTERnMDhHRUE?oc=5"
         },
         {
           "title": "수출 날개 단 K미용의료…직판·증설로 승부수",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-01"
+          "source": "서울경제",
+          "date": "2026-12-01",
+          "url": "https://n.news.naver.com/mnews/article/011/0004687894"
         }
       ]
     },
@@ -426,13 +477,15 @@
       "headlines": [
         {
           "title": "[장중수급포착] 뉴파워프라즈마, 외국인 7일 연속 순매수행진... 주가 +4.15%",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-03"
+          "source": "뉴스핌",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56MHdpeGJXVjVJeHkwNmpNdE9vM2xUMWg3M3Utd0cwczJrMmt0M0p5bmVYc2RURktmYmt4MFZzYzFuNVJGeHZDVkJkRW9rRldiOGtFaWotazlaNUdN?oc=5"
         },
         {
           "title": "[장중수급포착] 뉴파워프라즈마, 외국인 6일 연속 순매수행진... 주가 +7.37%",
-          "source": "뉴스(KIS)",
-          "date": "2026-12-02"
+          "source": "뉴스핌",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92ZHFwSUdMUEVIS1F6VmVVa3hyd2pEM1BlMEFlb25ZY1hzbDdqbVJ6Um0tN1hhdFUwWDRCNEJLZnd1NVNVMHM2MERyVWdmYlEwNTVEOEVPUUpGMmNl?oc=5"
         }
       ]
     },
@@ -444,13 +497,15 @@
       "headlines": [
         {
           "title": "[리포트 브리핑]바텍, '3Q26 Review: 영업이익 +25.5% YoY' 목표가 28,000원 - LS증권",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-12"
+          "source": "뉴스핌",
+          "date": "2026-11-12",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43UnM0M0ZoczNxT1piYVBKNThIU1EySVVjR2t1Vlk3Vjd5Sjd4a2F4bFBuU2VlZEtraG1SblJDRUJacnliVG9CY0NCaWpyM0pRdllBYkhhSFM1T1pL?oc=5"
         },
         {
           "title": "바텍, 3분기 영업익 156억…전년比 25.5%↑",
-          "source": "뉴스(KIS)",
-          "date": "2026-11-11"
+          "source": "이데일리",
+          "date": "2026-11-11",
+          "url": "https://n.news.naver.com/mnews/article/018/0006408348"
         }
       ]
     }

@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:55+09:00",
+  "items": [
+    {
+      "id": "w10",
+      "region": "미국",
+      "title": "TSMC, 애리조나 공장 5곳 동시 건설…투자 2,650억 달러",
+      "summary": "TSMC가 미국 애리조나에서 공장 다섯 곳을 동시에 건설하며 미국 내 확장을 가속하고 있다. 세계 최대 반도체 업체인 TSMC는 AI 수요 급증에 대응해 대만 밖에서 가장 큰 생산 단지를 서둘러 완공하려 한다. 금요일 기공식에서 추가 1,000억 달러 투자가 발표돼 해당 사업 투자 규모는 2,650억 달러로 늘었다. 트럼프 대통령과 러트닉 상무장관이 기공식에 참석했다. 미국 내 반도체 생산 확대는 공급망 재편과 장비·소재 수요에 영향을 줄 수 있어 국내 반도체 업계도 주목할 변수다.",
+      "original": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
+      "published": null,
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "original": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech"
+        }
+      ]
+    },
+    {
+      "id": "w81",
+      "region": "미국",
+      "title": "소비심리 역대 최저인데…사이버먼데이 온라인 매출 156억 달러",
+      "summary": "미시간대 소비자심리지수가 1960년대 조사 이래 최저 수준으로 떨어졌다. 특히 물가에 대한 불안이 크다. 휘발유 가격은 1년 전보다 0.5~1달러 높다. 그럼에도 연말 쇼핑은 활발해, 어도비 애널리틱스에 따르면 사이버먼데이 온라인 매출은 156억 달러로 온라인 쇼핑 사상 최대 하루 기록이 됐다. 블랙프라이데이 전체 지출은 486억 달러였고, 피크 저녁 시간에는 분당 1,750만 달러가 쓰였다. 심리와 실제 소비의 괴리는 소비재 기업 실적을 가늠할 때 참고할 만하다.",
+      "original": "Why unhappy US consumers are spending $17.5m every minute",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+      "published": "2026-12-04T20:00+09:00"
+    },
+    {
+      "id": "w106",
+      "region": "미국",
+      "title": "미 대형 유통업체, 플라스틱·유해화학물질 감축 약속 철회",
+      "summary": "미국 주요 유통업체들이 플라스틱과 유해화학물질 사용을 줄이겠다는 공약을 상당수 철회하고 있다는 분석이 나왔다. 비영리단체 Toxic Free Future가 검토한 결과, 2024년 대형 유통업체의 44%가 감축 계획을 공개했지만 2026년에는 10%로 떨어졌다. 대체 조치로는 플라스틱 감축, 비스페놀 없는 영수증 용지 사용, PVC 포장 중단, PFAS(영구화학물질) 퇴출 등이 있다. 공약 후퇴는 ESG 평가와 공급망 규제 대응에 부담이 될 수 있다.",
+      "original": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+      "published": "2026-12-04T22:00+09:00"
+    },
+    {
+      "id": "w40",
+      "region": "미국",
+      "title": "트럼프 “워시 연준 의장이 전화…금리는 내려야”",
+      "summary": "트럼프 대통령은 목요일 케빈 워시 연준 의장이 다음 회의를 앞두고 전화를 걸어왔다고 밝혔다. 워시 의장이 “이런 경제는 처음 본다”며 고용 수치와 제조 공장이 빠르게 늘어나는 점을 언급했다는 것이다. 트럼프는 워시가 “이제 금리를 올려야 한다”고 말할 것이라면서도 지금은 인하해야 한다고 주장했다. 워시 의장은 대화 내용에 대해 말을 아꼈다. 대통령과 연준 의장의 직접적인 소통이 이어지면서 금리 결정의 독립성 논란이 제기될 수 있다.",
+      "original": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "published": "2026-12-04T22:25+09:00"
+    },
+    {
+      "id": "w34",
+      "region": "미국",
+      "title": "미국 주요 증권거래소 24시간 거래 시대 개막",
+      "summary": "이번 주 일요일(12월 6일)부터 나스닥을 포함한 미국 증권거래소 5곳에서 사실상 24시간 주식 거래가 시작된다. 투자자는 주 5일, 하루 23시간 동안 대형 기업 주식을 살 수 있게 된다. NYSE의 린 마틴 사장은 국제 수요를 맞추고 유동성을 늘려 전반적인 변동성을 줄일 것이라고 말했다. 거래는 일요일 동부시간 21시에 시작해 금요일 20시까지 이어지며, 매일 한 시간씩 유지보수 휴식이 있다. 정규장 개장(09:30)과 마감(16:00)은 그대로 유지된다. 미국 야간 시간대 주문 환경이 바뀌므로 국내 투자자도 참고할 필요가 있다.",
+      "original": "Wall Street to launch all-night share trading",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T22:26+09:00"
+    },
+    {
+      "id": "w102",
+      "region": "미국",
+      "title": "비트코인 급락에 트럼프 미디어 2억 달러 대출 흔들",
+      "summary": "비트코인 급락으로 트럼프 미디어(Trump Media)의 신규 2억 달러 대출을 담보하는 비트코인의 가치가 불안해졌다. CNBC 분석에 따르면 비트코인이 특정 가격대로 떨어지면 대출 기관이 담보 비트코인을 매각할 수 있다. 트럼프 미디어 주가는 목요일 7.6% 하락해 4.34달러에 마감했다. 비트코인은 금요일 약 5만 18달러까지 떨어져 거의 3년 만의 최저 수준을 기록했다. SEC 제출 서류에 따르면 이 회사는 Blockchain.com 계열사에서 2억 달러, Coinbase 자회사에서 2억 5,000만 달러를 빌려 기존 부채를 갚았다.",
+      "original": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "published": "2026-12-05T00:02+09:00"
+    },
+    {
+      "id": "w12",
+      "region": "미국",
+      "title": "11월 고용 6,000명 감소…연준 금리 판단 복잡해져",
+      "summary": "미국 경제가 11월에 예상과 달리 6,000명의 일자리를 줄였다. 다우존스 컨센서스인 8만 6,000명 증가 전망을 크게 밑도는 수치다. 실업률은 4%로 오히려 소폭 하락했고, 10월 고용 증가분은 14만 4,000명으로 하향 수정됐다. 최근 3개월 평균 고용 증가는 4만 7,000명에 그쳐 노동시장 둔화 신호가 뚜렷해졌다. 연준이 금리 인상을 널리 예상하는 회의를 앞두고 나온 지표라 정책 판단에 혼선을 준다. 국내 투자자에게는 미국 금리 경로와 성장 기대 변화를 가늠하는 신호다.",
+      "original": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published": "2026-12-05T00:52+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "original": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+          "original": "The winners and losers of November’s job market, in 3 charts"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+          "original": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+          "original": "US economy unexpectedly loses 6,000 jobs in November"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+          "original": "The big November jobs report will be released Friday. Here's what to expect"
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "region": "미국",
+      "title": "CFTC, 예측시장 베팅 제한 기준 마련…“공익” 판단",
+      "summary": "미국 상품선물거래위원회(CFTC)가 칼시·폴리마켓 등 예측시장 플랫폼의 이벤트 계약을 평가하는 새 규칙을 발표했다. 계약이 “공익”에 어긋난다고 판단되면 개입할 근거를 마련하는 내용이다. 현재 예측시장에서는 게임, 전쟁, 범죄 등에 걸린 베팅이 가능해 수십억 달러 규모의 베팅이 이뤄지고 있다. 마이클 셀릭 CFTC 위원장은 이 규칙이 계약의 공익 부합성을 어떻게 판단할지 설명한다고 밝혔다. 주 게이밍 위원회가 아니라 CFTC가 예측시장을 감독한다는 점도 쟁점이다. 민주당은 대통령과 의원, 대법관의 예측시장 거래를 금지하는 법안도 추진 중이다.",
+      "original": "US regulator moves to limit prediction market bets contrary to ‘public interest’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/regulator-prediction-markets",
+      "published": "2026-12-05T03:11+09:00"
+    },
+    {
+      "id": "w13",
+      "region": "미국",
+      "title": "칼 아이칸 지주사 주가 20% 급락…채권단 대응 논의",
+      "summary": "행동주의 투자자 칼 아이칸의 지주회사 아이칸 엔터프라이지스 주가가 금요일 한때 30% 넘게 급락했고 마감 무렵에도 약 20% 하락했다. 블룸버그 보도에 따르면 채권단이 과도해진 부채 문제를 논의하기 위해 모이고 있으며, 법률사무소 Davis Polk & Wardwell과 금융자문사 Lazard의 조언을 구하고 있다. 채권자들은 공동 대응을 위한 협력 합의도 추진 중이다. 회사 채권 수익률은 최근 몇 주 사이 급등해 부실 수준에 도달했다. 고위험 채권 시장의 신용 스트레스가 개별 기업 차원으로 번지는 사례다.",
+      "original": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "published": "2026-12-05T04:28+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "사이버보안 ETF 옵션 거래 급증…기술주 매도 속 주목",
+      "summary": "기술주가 올해 최고 성과를 낸 종목을 추종하는데도 사이버보안 ETF의 옵션 거래는 그동안 거의 없었다. 엔비디아와 반도체 매도세가 이어지고 AI 기반 해킹 우려가 가상자산 관련주를 흔드는 가운데 이 흐름이 빠르게 바뀌고 있다. 주목받는 상품은 BUG, CIBR, HACK 등이다. 특히 HACK은 최근 3년간 약 150% 상승해 그룹을 이끌고 있다. 기술주 변동성 속에서 사이버보안 테마가 대안으로 떠오르는 신호로 볼 수 있다.",
+      "original": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
+      "published": "2026-12-05T05:13+09:00"
+    },
+    {
+      "id": "w56",
+      "region": "미국",
+      "title": "오픈AI 브록먼, 직원에 “상장사 압박 받아들여라” 메모",
+      "summary": "오픈AI 사장 그렉 브록먼이 상장기업이 되면 따르는 “증가하는 감시”에 대비하라는 메모를 직원들에게 보냈다. 그는 사람들이 돈을 내고 할 일을 돕는 모델 역량을 최적화하라고 주문했다. 메모에서 가장 중요한 사업 지표는 매출이라고 밝혔다. 오픈AI는 2027년으로 예상되는 대규모 기업공개(IPO)를 준비하고 있다. 상장 기대가 커진 만큼 매출 목표 달성 여부가 투자 심리에 직접 영향을 줄 전망이다.",
+      "original": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "published": "2026-12-05T05:51+09:00"
+    },
+    {
+      "id": "w4",
+      "region": "미국",
+      "title": "엔비디아 8% 급락·나스닥 2.4% 하락…AI 우려 재점화",
+      "summary": "AI 성장 지속 가능성에 대한 우려가 커지면서 나스닥 종합지수가 2.4% 하락 마감했고 S&P 500도 약 1.5% 내렸다. 엔비디아 주가는 장중 한때 9% 가까이 떨어진 뒤 약 8% 하락해 마감했다. 월스트리트저널(WSJ)이 보도한 OpenAI의 내부 매출 목표 미달 소식도 투자심리를 짓눌렀다. 엔비디아 하락은 젠슨 황 CEO가 목요일 상원 위원회에서 강도 높은 질의를 받은 직후에 나왔다. 기술주 조정이 AI 관련 종목 전반으로 번지는지가 국내 반도체주에도 주요 변수가 될 수 있다.",
+      "original": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:14+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+          "original": "Nvidia stock tumbles as new AI concerns spook investors"
+        }
+      ]
+    },
+    {
+      "id": "w90",
+      "region": "미국",
+      "title": "AI 붐이 흑인·라틴계 노동자를 소외시킬 수 있다는 경고",
+      "summary": "기업인들이 AI의 급속한 발전이 흑인, 라틴계, 노동계층 공동체에 불균형한 영향을 줄 수 있다고 경고했다. 애틀랜타에서 열린 2026 Hope Global Forum에서 General Catalyst 회장이자 전 아메리칸익스프레스 CEO인 Ken Chenault는 “기술과 AI를 지지하지만 우리가 직면한 과제에 우려한다”고 말했다. 이 포럼은 금융교육 단체 Operation Hope가 주최했다. 인적자본과 금융 포용 측면에서 AI 전환의 격차 문제가 부각되고 있다.",
+      "original": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "published": "2026-12-05T06:24+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "연준, First Bancorp 신청 승인",
+      "summary": "미국 연방준비제도 이사회(Fed)가 First Bancorp의 신청을 승인했다고 발표했다. 원문에서 확인되는 세부 내용은 공지문 수준에 그친다.",
+      "original": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "published": "2026-12-05T06:30+09:00"
+    },
+    {
+      "id": "w47",
+      "region": "미국",
+      "title": "Freedom Holding, SEC 사기 혐의에 주가 25% 급락",
+      "summary": "나스닥 상장사 Freedom Holding Corp.의 주가가 SEC의 사기 혐의 제기 소식에 25% 떨어졌다. SEC는 회사와 CEO가 사기에 연루됐다고 주장했다. 카자흐스탄 억만장자이자 체스 연맹 수장으로 알려진 인물과 관련된 사건이다. 기사 본문이 제한적이라 혐의의 세부 내용은 확인되지 않는다. 해외 기업의 지배구조와 상장사 투자 위험을 보여주는 사례다.",
+      "original": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "published": "2026-12-05T06:41+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "미국",
+      "title": "정크본드 수익률 18% 돌파…CCC 등급 신용 스트레스",
+      "summary": "투자등급 아래인 CCC 등급 이하 정크본드의 수익률이 18%를 넘어서며 신용 스트레스가 커지고 있다. 올해 CCC 등급 수익률은 약 12%에서 18% 안팎으로 급등했다. 상대적으로 품질이 나은 BB 등급 채권은 비교적 견조하다. ICE BofA 미국 하이일드 지수 수익률도 올해 약 6%에서 8%로 올랐다. 수익률과 가격은 반대로 움직여 가격 하락이 이자 수입을 넘어서면 총수익률이 마이너스가 될 수 있다. Vanguard의 Matthew Wrzesniewsky는 CCC 채권이 올해 하이일드 수익률을 약 0.5%포인트 끌어내렸다고 말했다.",
+      "original": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "published": "2026-12-05T06:42+09:00"
+    },
+    {
+      "id": "w41",
+      "region": "미국",
+      "title": "헬스케어·소형주 강세…펀드매니저가 꼽은 3개 종목",
+      "summary": "시장이 약세를 보이는 가운데 헬스케어와 소형주가 상대적으로 강한 흐름을 보이고 있다. MarketWatch는 두 분야에 모두 속하는 종목 3개를 한 펀드매니저가 유망하다고 꼽았다고 전했다. 원문 본문이 제한적이어서 종목명과 근거는 확인할 수 없다. 방어적 업종으로 자금이 이동하는 흐름을 보여주는 기사다.",
+      "original": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+      "published": "2026-12-05T06:45+09:00"
+    },
+    {
+      "id": "w85",
+      "region": "미국",
+      "title": "오픈AI 4분기 매출 목표 미달 보도…AI 관련주 급락",
+      "summary": "WSJ가 오픈AI의 4분기 내부 매출 목표가 미달이라고 보도하면서 금요일 신클라우드 업체와 반도체주가 급락했다. 오픈AI는 최신 모델 GPT-6.2의 데뷔가 기대에 못 미치면서 매출 성장에 어려움을 겪고 있다. 11월 말 연간 매출 환산액은 500억 달러로 두 달 전과 비슷한 수준이었다. 앤스로픽은 지난달 IPO를 마쳤고 완전희석 기준 기업가치는 약 1.5조 달러로 전해졌다. 오픈AI는 2027년 상장을 앞두고 기업가치를 정당화해야 하는 압박을 받고 있다.",
+      "original": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "published": "2026-12-05T07:04+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "original": "Fears over OpenAI missing revenue targets prompt tech sell-off"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+          "original": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances"
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "region": "미국",
+      "title": "황 CEO, 12월 10일 하원 정보위 비공개 청문회 출석",
+      "summary": "엔비디아 젠슨 황 CEO가 12월 10일 하원 정보위원회(House Intelligence Committee)의 비공개 청문회에 출석하기로 했다고 위원장이 금요일 밝혔다. 황 CEO는 이미 목요일 상원 은행위원회에서 공개 증언했고, 화요일에는 하원 외교위원회와 중국공산당 특별위원회 지도부에 비공개로 답변했다. 논란의 중심은 엔비디아 고객사 Megaspeed의 전 임원으로 중국 간첩 의혹을 받는 Alice Huang과의 관계다. 미 법무부는 Megaspeed가 엔비디아의 첨단 반도체를 중국으로 빼돌린 혐의를 조사 중이다. 하원은 이날 증언 기록을 공개할 계획이다. 예측시장에서는 황 CEO가 3월까지 물러날 확률이 약 3분의 1로 거래되고 있어 경영 공백 가능성도 변수로 남아 있다.",
+      "original": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "published": "2026-12-05T07:32+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "original": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+          "original": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next"
+        },
+        {
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+          "original": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "original": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "original": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+          "original": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China"
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "region": "미국",
+      "title": "엔비디아, 분기보고서 제출 지연…황 CEO 조사 착수",
+      "summary": "엔비디아는 금요일 공시를 통해 SEC에 분기 실적 보고서(10-Q)를 기한 내 제출하지 못한다고 밝혔다. 이사회는 11월 8일부터 젠슨 황 CEO가 전 Megaspeed 임원과의 관계가 미국 법이나 회사 정책을 위반했는지 조사하고 있다. 회사는 황 CEO와 직원 간, 그리고 전 부사장 Ajay Puri와 Super Micro Computer 전 영업 책임자 간 관계도 함께 조사 중이다. WSJ에 따르면 Puri는 올해 3월 Super Micro 임원이던 Cenly Chen과 결혼했다. 지배구조와 내부통제 리스크가 부각되면서 투자자 불안이 커지고 있다.",
+      "original": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "published": "2026-12-05T07:43+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+          "original": "Nvidia finds ‘material weakness’ in controls over financial reporting"
+        },
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+          "original": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
+        }
+      ]
+    },
+    {
+      "id": "w89",
+      "region": "유럽",
+      "title": "로즈뱅크 여부와 무관하게 영국은 산유국 꿈을 접어야",
+      "summary": "가디언 칼럼니스트 앤디 베킷은 영국 북해의 석유·가스 산업이 이미 끝으로 향하고 있다고 주장한다. 북해 자원은 아직 일자리와 에너지 안보에 중요하게 여겨지지만, 이 산업은 저물어 가는 단계라는 것이다. 그는 로즈뱅크 유전 개발 여부와 관계없이 석유 국가라는 꿈을 접을 때라고 말한다. 1960년대 북해에서 석유와 가스가 발견된 이후 영국 경제가 이 자원에 의존해 온 역사를 되짚었다. 에너지 전환 시대의 영국 석유 산업 투자 전망에 대한 논쟁으로 볼 수 있다.",
+      "original": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+      "published": "2026-12-04T15:00+09:00"
+    },
+    {
+      "id": "w66",
+      "region": "유럽",
+      "title": "영국 데이터센터 140곳 계획…전력 사용 절반 넘을 수도",
+      "summary": "영국에 계획된 데이터센터 140곳이 모두 들어서면 2025년 영국 전체 전력 사용량의 절반을 넘는 수준으로 전력을 쓸 수 있다는 분석이 나왔다. 가디언과 SourceMaterial이 가동 중이거나 계획된 시설 2,900곳의 문서를 분석한 결과다. 신규 데이터센터는 연간 153TWh를 쓸 것으로 예상되며, AI 붐이 최고조일 때는 165TWh로 영국 전체 사용량의 51%에 이를 수 있다. 유럽 최대 규모의 데이터센터 파이프라인이라 전력 인프라 투자와 요금 부담 논쟁으로 이어질 가능성이 있다.",
+      "original": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+      "published": "2026-12-04T16:00+09:00"
+    },
+    {
+      "id": "w107",
+      "region": "유럽",
+      "title": "AI 우려 속 FTSE 100 사상 최고…미국 증시보다 강세",
+      "summary": "FTSE 100 지수가 목요일 10,926.52포인트로 사상 최고 마감했다. AI 거래의 변동성을 피할 대안을 투자자들이 찾고 있기 때문이다. 금요일 영국 증시는 파운드 기준 0.26% 상승 출발했고, 미국 선물은 AI 우려로 하락 출발이 예상됐다. Polar Capital UK Value Opportunities Fund의 George Godber 펀드매니저는 영국 증시가 지난해에도 주요 선진국 시장을 웃돌았고 가치가 있다고 말했다. 올해 FTSE 100의 상대적 강세는 AI 쏠림에 따른 분산투자 수요를 보여준다.",
+      "original": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "published": "2026-12-04T18:07+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "유럽",
+      "title": "FTSE 100, 처음으로 11,000포인트 돌파",
+      "summary": "영국 FTSE 100 지수가 금요일 11,021포인트를 기록하며 처음으로 11,000포인트를 넘어섰다. 사상 최고가 행진이 이어지며 올해 들어 지수는 10% 이상 올랐다. 올가을 AI 관련주 매도세로 투자자들이 대안을 찾으면서 대형 기술주가 적은 런던 증시에 자금이 몰렸다. 같은 날 WSJ가 OpenAI의 4분기 내부 매출 목표 미달 소식을 보도하며 기술주 부담이 커졌다. AJ Bell의 Russ Mould 투자 디렉터는 AI 회복세가 “산산이 부서졌다”고 평가했다.",
+      "original": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
+      "published": "2026-12-04T20:19+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "유럽",
+      "title": "SSE 양수발전 사업 불투명…Ofgem 지원안에 불만",
+      "summary": "영국 에너지 규제기관 Ofgem이 금요일 16개 에너지 저장 사업을 국가 지원 대상으로 승인했다. 이 중 SSE의 스코틀랜드 하이랜드 Coire Glas 양수발전 사업은 30억 파운드 규모로, 40년 만에 영국에서 추진되는 첫 대형 수력발전 사업 중 하나다. SSE는 Ofgem 계획의 세부 내용에 실망했다며 다음 단계를 “신중하게 검토”하겠다고 밝혔다. 이 때문에 사업의 미래가 불투명해졌다. 정부가 에너지 비용을 낮추려는 노력의 일환으로 3개 양수발전 사업이 최종 승인을 받았다.",
+      "original": "Future of large hydroelectric power project in Scottish Highlands in doubt",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
+      "published": "2026-12-04T20:21+09:00"
+    },
+    {
+      "id": "w42",
+      "region": "유럽",
+      "title": "OECD, 영국 성장률 전망 상향…물가 위험은 여전",
+      "summary": "OECD는 영국 경제가 올해와 내년 예상보다 나은 성과를 낼 것으로 전망했다. 2027년 영국 성장률 전망은 9월의 1.0%에서 1.2%로 올라갔다. 다만 이는 2026년보다는 둔화된 수치다. 영국 물가 상승률은 G7 내 최상위권에 속할 것으로 예상됐다. OECD는 에너지 가격과 AI 붐의 지속 가능성을 주요 위험으로 꼽으며 글로벌 리스크가 “여전히 중대하다”고 경고했다.",
+      "original": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:17+09:00"
+    },
+    {
+      "id": "w7",
+      "region": "유럽",
+      "title": "필립 R. 레인, EU 경제거버넌스 향후 10년 짚어",
+      "summary": "ECB의 필립 R. 레인(Philip R. Lane)이 EU 경제 거버넌스 체계의 향후 10년과 독립재정기구(IFI)의 역할을 주제로 연설했다. 원문 본문이 수집되지 않아 세부 주장과 수치는 확인할 수 없다. 재정 규율과 거시경제 감독의 방향을 다룬 글이라 유로존 정책 흐름을 보는 참고 자료가 된다.",
+      "original": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "published": "2026-12-04T22:00+09:00"
+    },
+    {
+      "id": "w104",
+      "region": "유럽",
+      "title": "IAG, Avios 포인트 VAT 과세 두고 5억 파운드 세금 분쟁",
+      "summary": "영국 항공사 IAG(브리티시에어웨이 모회사)가 마일리지 포인트 Avios에 부가가치세(VAT)를 매기는 문제를 놓고 영국 세무당국 HMRC와 5억 파운드 규모의 분쟁을 벌이고 있다. 판결을 앞두고 있다는 소식이다. 원문 본문이 짧아 쟁점의 세부 내용은 확인되지 않는다. 항공사 로열티 프로그램의 세무 리스크를 보여주는 사례다.",
+      "original": "BA owner braced for ruling in £500mn Avios tax case",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+      "published": "2026-12-05T00:04+09:00"
+    },
+    {
+      "id": "w35",
+      "region": "유럽",
+      "title": "Vistry Group 부진의 배경…2023년 사업 초점 변화 논란",
+      "summary": "영국 대형 주택건설사 Vistry Group이 주택시장 악화를 실적 부진의 이유로 들고 있다. 그러나 애널리스트들은 2023년 무렵 사업 초점이 바뀐 것이 현재 재무 문제의 씨앗이 됐을 수 있다고 지적한다. 글로스터셔의 Great Oldbury 단지가 대표 사례로 언급됐다. 이 단지에는 1,350가구가 살고 600채가 추가로 계획돼 있으며, Vistry는 여기서 439채를 지었고 그중 132채가 저렴한 주택으로 분류됐다. 주택 공급 사업의 수익성 리스크를 보여주는 사례다.",
+      "original": "What has gone wrong at UK social housing specialist Vistry Group?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
+      "published": "2026-12-05T01:00+09:00"
+    },
+    {
+      "id": "w26",
+      "region": "유럽",
+      "title": "BBC 수신료, 스트리밍 가입자에게도…정부안에 반발",
+      "summary": "넷플릭스 등 스트리밍 서비스 가입자에게 BBC 수신료를 부과하자는 계획에 여당 내부에서도 반발이 커지고 있다. 일부 의원은 유권자들의 항의가 쏟아진다고 전했다. 연료비 지원 삭감 사태와 같은 위기가 재현될 수 있다는 경고도 나온다. 정부는 BBC의 미래 재원 방안을 다음 주쯤 발표할 예정이다. BBC의 매트 브리턴 사장은 현행 수신료 체계로는 현재 형태를 유지할 수 없다고 말했다. 수신료 가치가 줄고 납부를 거부하는 가구가 늘면서 BBC는 대규모 비용 절감을 진행 중이다.",
+      "original": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
+      "published": "2026-12-05T03:16+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "유럽",
+      "title": "라가르드, WEF 의장 내정…ECB 총재직 마무리",
+      "summary": "세계경제포럼(WEF)이 금요일 크리스틴 라가르드 ECB 총재를 차기 의장으로 선택했다. 이사회는 만장일치로 제안을 결정했다. 라가르드는 2월 ECB를 떠난 뒤 3월 하순부터 다보스 연차총회를 이끌 계획이며, 이는 ECB 윤리위원회의 승인을 거쳐야 한다. 그는 프랑스 장관과 IMF 총재를 거쳐 ECB 총재를 지낸 정책 베테랑이다. 연차총회 운영을 맡게 되면서 글로벌 정책 의제에 미치는 영향력도 커질 전망이다.",
+      "original": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "source": "DW",
+      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-bus-2091-rdf",
+      "published": "2026-12-05T05:03+09:00"
+    },
+    {
+      "id": "w60",
+      "region": "유럽",
+      "title": "영국 광부 연금에 12억 파운드 이전…주당 연금 인상",
+      "summary": "영국 재무장관이 광부 연금 제도에 12억 파운드를 이전하기로 확정했다. 민영화 이후 손해를 봤다고 주장해 온 전직 광부와 가족들의 오랜 요구가 반영된 조치다. 이에 따라 주당 연금이 약 18파운드 늘어 2027년 4월부터 적용되며, 추가 지급분은 2024년 11월로 소급된다. 해당 노조원들은 긴 캠페인의 결실이라고 평가했다. 공공 연금 재정과 정부 지출 측면에서 의미가 있는 결정이다.",
+      "original": "Chancellor confirms £1.2bn miners' pension cash move",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T05:51+09:00"
+    },
+    {
+      "id": "w29",
+      "region": "중국",
+      "title": "중국 AI 기업, 미국 규제 강화에 국산 칩 전환 가속",
+      "summary": "미국이 중국의 미국 기술 접근을 막는 조치를 강화하면서 중국 인공지능 기업들이 자국산 칩으로 옮겨 가고 있다. 원래 엔비디아 제품에 배정하려던 자금을 국내 칩 제조사로 돌리는 움직임이 나타났다. 광저우발 보도다. 중국 기업의 국산 칩 채택이 늘면 엔비디아의 중국 매출에는 압박이 될 수 있다.",
+      "original": "China AI companies scramble for domestic chips as US clamps down",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+      "published": null
+    },
+    {
+      "id": "w44",
+      "region": "중국",
+      "title": "중국 전기 대형 트럭, 10월 디젤 추월…보험료 부담은 여전",
+      "summary": "중국 신에너지 대형 트럭 판매가 10월 처음으로 디젤 모델을 넘어섰다. 교통부에 따르면 10월 전기 대형 트럭 침투율은 57%로, 올해 1~10월 누적치 39.8%를 크게 웃돌았다. 5년 전만 해도 사실상 0%였다. 그러나 이 생태계에서 수익을 얻는 쪽은 차량 제조사뿐이고, 운송사와 보험사는 재무 압박을 받고 있다는 분석이다. 보험료 상승이 주요 부담으로 꼽힌다. 중국 상용차 산업의 수익 구조와 보험 시장을 점검할 필요가 있다.",
+      "original": "How soaring insurance costs threaten China’s new-energy truck revolution",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376746/how-soaring-insurance-costs-threaten-chinas-new-energy-truck-revolution",
+      "published": "2026-12-04T13:19+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "중국",
+      "title": "보잉, 중국 광동체 항공기 주문 임박…동결 해소 후 기대",
+      "summary": "보잉이 중국에서 787 드림라이너를 포함한 광동체(widebody) 항공기 신규 주문을 확보할 가능성이 커졌다. 지난달 체결된 합의로 거의 10년간 이어진 미국 항공기 구매 동결이 끝났다. 중국 항공사들은 장거리 노선용 항공기 수요가 쌓여 있다는 평가다. 미중 관계가 안정되는 흐름이 이어지면 주문이 몇 주에서 몇 달 안에 이뤄질 수 있다는 전망도 나온다. 보잉의 실적 회복에 긍정적인 신호다.",
+      "original": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
+      "published": "2026-12-04T20:00+09:00"
+    },
+    {
+      "id": "w18",
+      "region": "중국",
+      "title": "중국 법원, 데이터 주권 근거로 미국 중재판정 집행 차단",
+      "summary": "상하이 제1중급인민법원이 10월 내린 판결에서 데이터 주권을 근거로 미국 기업의 7,000만 달러 규모 중재판정 집행을 막았다. 공개 보도된 사례 중 처음으로 알려진 판결이라 의미가 크다. 이 사건은 2020년 미국에서 영업비밀 소송을 당한 중국 AI 스타트업이 핵심 소스코드를 제3자에게 맡기기로 합의하면서 시작됐다. 합의는 미국법 적용과 미국중재협회 회부를 규정했다. 판결로 중국 스타트업은 배상금을 물지 않게 됐다. 국경을 넘는 기술 분쟁에서 데이터 규제가 변수로 떠올랐다는 신호다.",
+      "original": "In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
+      "published": "2026-12-04T21:00+09:00"
+    },
+    {
+      "id": "w20",
+      "region": "아시아",
+      "title": "일본 11월 전기차 신차 판매 비중 처음 5% 돌파",
+      "summary": "11월 일본 신차 판매에서 전기차(EV) 비중이 처음으로 5%를 넘었다. 자동차 딜러 단체가 금요일 발표한 자료에 따른 것이다. 정부 보조금 제도가 끝나기 전에 보조금을 확보하려는 수요가 몰리면서 판매가 늘었다. 보조금 종료 이후에도 전기차 수요가 유지될지가 관건이다. 일본 완성차 업체의 전동화 전략과 배터리 공급망에도 영향을 줄 수 있다.",
+      "original": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end",
+      "published": null
+    },
+    {
+      "id": "w46",
+      "region": "아시아",
+      "title": "일본, 광섬유로 잇는 자체 원자시계 네트워크 추진",
+      "summary": "일본이 광섬유 케이블로 연결된 원자시계 네트워크를 국내에 구축하려는 계획을 세우고 있다. 정밀 시각 인프라를 국내에서 통제해 경제안보를 강화하려는 목적이다. 원문 본문이 짧아 예산과 일정은 확인되지 않는다. 정밀한 시각 정보에 의존하는 금융과 통신 산업에 장기적으로 관련될 수 있다.",
+      "original": "Japan plans homegrown atomic-clock network for economic security",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security",
+      "published": null
+    },
+    {
+      "id": "w51",
+      "region": "아시아",
+      "title": "오사카 엑스포 조직위, 건설비 견적 문서 보관 실패",
+      "summary": "2025년 오사카 세계박람회 조직위원회가 행사장 건설비 견적과 관련된 문서를 제대로 보관하지 못했다고 일본 감사원이 금요일 밝혔다. 건설비가 오른 이유를 확인하는 데 필요한 자료가 빠진 셈이다. 공공사업 비용 관리 체계의 허점을 드러낸 사례다. 원문 본문이 짧아 추가 금액과 책임 범위는 확인되지 않는다.",
+      "original": "Osaka Expo failed to save records on building cost hikes: audit",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+      "published": null
+    },
+    {
+      "id": "w68",
+      "region": "아시아",
+      "title": "후지쓰, EU 탄소국경세 대응 일·대만 데이터 플랫폼 주도",
+      "summary": "후지쓰가 일본과 대만의 기업·산업단체와 함께 EU 탄소국경세에 대응하는 데이터 공유 플랫폼을 구축하고 있다. 공급망을 추적하고 탄소 배출량을 정확히 측정해 기업들이 규제를 준수하도록 돕는 것이 목적이다. 수출 기업들은 탄소 데이터 관리 비용과 규제 리스크를 줄일 수 있다. 원문 본문이 제한적이어서 참여 기업 목록과 일정은 확인되지 않는다.",
+      "original": "Fujitsu spearheads Japan-Taiwan initiative to comply with EU carbon tax",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax",
+      "published": null
+    },
+    {
+      "id": "w73",
+      "region": "아시아",
+      "title": "미쓰비시자동차, 필리핀을 하이브리드 수출 거점으로",
+      "summary": "미쓰비시자동차는 필리핀을 하이브리드 차량 수출 기지로 키운다. 2028년부터 전동화 차량의 현지 생산을 시작해 국내 시장과 다른 나라에 공급할 계획이다. 필리핀에서는 전기차 보급이 제한적이라 하이브리드 중심 전략을 택했다. 동남아 자동차 생산 거점 재편 흐름을 보여주는 사례다.",
+      "original": "Mitsubishi Motors to turn Philippines into hybrid export hub",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/mitsubishi-motors-to-turn-philippines-into-hybrid-export-hub",
+      "published": null
+    },
+    {
+      "id": "w78",
+      "region": "아시아",
+      "title": "혼다, 49세 Mahito Shikama 사장 발탁…4월 1일 취임",
+      "summary": "혼다가 첨단 기술 개발을 이끌어 온 49세 이사 Mahito Shikama를 사장으로 승진시키는 인사를 확정했다. 취임은 4월 1일부터 효력을 갖는다고 닛케이가 금요일 보도했다. 젊은 개발 리더를 최고경영 자리에 올리는 인사로, 전동화와 첨단 기술 투자 방향에 영향을 줄 수 있다. 일본 완성차 업계의 경영진 세대교체 흐름으로 볼 수 있다.",
+      "original": "Honda set to promote 49-year-old ace developer to president",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/honda-set-to-promote-49-year-old-ace-developer-to-president",
+      "published": null
+    },
+    {
+      "id": "w83",
+      "region": "아시아",
+      "title": "다이이치생명, 2027년 2월부터 앤스로픽 Mythos 사이버보안에 도입",
+      "summary": "일본 생명보험사 다이이치생명그룹이 2027년 2월부터 앤스로픽의 Claude Mythos를 사용해 개인정보를 노리는 사이버 공격에 선제 대응할 계획이라고 닛케이가 전했다. 민감한 개인 데이터를 보호하려는 목적이다. 금융회사의 AI 보안 도입이 확산되는 흐름을 보여준다.",
+      "original": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity",
+      "published": null
+    },
+    {
+      "id": "w86",
+      "region": "아시아",
+      "title": "도쿄증권거래소, 2026년 신규 상장 58곳…2013년 이후 최소",
+      "summary": "도쿄증권거래소는 2026년 신규 상장 기업이 58곳에 그칠 것으로 예상했다고 금요일 밝혔다. 2013년 이후 가장 적은 수치다. 상장 유지 기준이 강화되면서 상장 문턱이 높아진 것이 원인으로 꼽힌다. 일본 증시의 자금 조달 기능과 새 성장기업 유입에 부담이 될 수 있다.",
+      "original": "Tokyo Stock Exchange sees fewest IPOs in 13 years on tougher listing rules",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/ipo/tokyo-stock-exchange-sees-fewest-ipos-in-13-years-on-tougher-listing-rules",
+      "published": null
+    },
+    {
+      "id": "w91",
+      "region": "아시아",
+      "title": "인도네시아 국부펀드 다난타라, 발리 투자포럼서 신규 협력",
+      "summary": "인도네시아 국부펀드 다난타라(Danantara)가 발리에서 연 투자포럼에서 새로운 파트너십을 발표했다. 투자자들의 관심이 커졌다는 점을 강조했다. 다만 수익성과 지배구조에 대한 대중의 우려는 여전하다는 지적도 나온다. 국부펀드의 투자 성과와 투명성이 여전히 중요한 과제다.",
+      "original": "Indonesian fund Danantara highlights new deals amid governance concerns",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/indonesian-fund-danantara-highlights-new-deals-amid-governance-concerns",
+      "published": null
+    },
+    {
+      "id": "w96",
+      "region": "아시아",
+      "title": "베트남 은행들, 해외서 60억 달러 차입해 국내 대출에 투입",
+      "summary": "베트남 은행들이 해외에서 60억 달러를 빌려 국내 대출 재원으로 쓰고 있다. 국내 대출 수요가 예금 확대 속도를 앞지르고 있기 때문이다. 해외 차입이 늘면 외화 조달 리스크와 금리 변동 노출이 커질 수 있다. 동남아 금융시장의 자금 조달 구조가 변하고 있다는 신호다.",
+      "original": "Vietnamese banks borrow $6bn abroad to fund lending at home",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/vietnamese-banks-borrow-6bn-abroad-to-fund-lending-at-home",
+      "published": null
+    },
+    {
+      "id": "w99",
+      "region": "아시아",
+      "title": "키옥시아, 최대 2조 2,000억 엔 자사주 매입 발표",
+      "summary": "일본 메모리 반도체 업체 키옥시아가 최대 2조 2,000억 엔(136억 달러) 규모의 자사주 매입 계획을 금요일 발표했다. 주주환원을 강화하고 자본 효율성을 높이기 위한 조치다. 메모리 업계의 주주환원 경쟁에도 참고가 되는 사례다.",
+      "original": "Japan's Kioxia unveils share buyback of up to $13.6bn",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/equities/japan-s-kioxia-unveils-share-buyback-of-up-to-13.6bn",
+      "published": null
+    },
+    {
+      "id": "w103",
+      "region": "아시아",
+      "title": "AI 위협이 오히려 사이버보안주 랠리…아시아 증시 주목",
+      "summary": "AI 발전이 한때 “SaaS 종말” 우려를 낳았지만, 이제는 AI 기반 사이버 공격과 디지털 인프라 위협이 커지며 사이버보안 기업에 기회가 되고 있다. 닛케이는 아시아 사이버보안주가 함께 강세를 보인다고 전했다. 보안 투자 수요가 늘면서 관련 기업의 실적 기대도 높아지고 있다. 국내 보안 기업의 주가 흐름도 같은 맥락에서 볼 수 있다.",
+      "original": "AI threats spark cybersecurity stock rally across Asia",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/ai-threats-spark-cybersecurity-stock-rally-across-asia",
+      "published": null
+    },
+    {
+      "id": "w82",
+      "region": "아시아",
+      "title": "엔비디아 칩으로 훈련된 중국 위성 AI, 이란이 미군 기지 겨냥",
+      "summary": "CNBC가 검토한 문서에 따르면 수출 통제 대상인 엔비디아 A800 칩이 이란 소유 중국 위성의 AI 훈련에 쓰였다. 이 위성은 중국 Chang Guang Satellite Technology가 만들어 이란 혁명수비대에 판매했고, 위성 이미지에서 군사 표적을 식별하는 데 활용됐다. 이 위성은 중동의 미군 기지를 겨냥했으며, 사우디아라비아와 요르단의 미군 기지 공격과도 연결됐다. 미국은 2023년 해당 칩에 수출 통제를 적용했다. 수출 통제 준수 문제는 엔비디아에 대한 의회 압박을 키우는 배경이다.",
+      "original": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "published": "2026-12-04T03:01+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "아시아",
+      "title": "인도중앙은행, 기준금리 0.5%p 인상…예상보다 큰 폭",
+      "summary": "인도준비은행(RBI)이 기준금리를 예상보다 높은 0.5%포인트 올려 6%로 인상했다. 소비자물가 상승률이 중앙은행 상한인 6%를 넘어섰고 10월에는 6.09%를 기록했다. 산자이 말호트라 총재는 물가 압력이 더 깊고 넓게 확산되고 있다고 말했다. 상승 원인은 주로 식품과 연료 가격이다. 탄탄한 성장세 덕에 긴축 여력이 있다는 판단도 배경이다. 신흥국 통화정책 차별화와 자금 흐름을 볼 때 참고할 만한 사례다.",
+      "original": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "published": "2026-12-04T15:03+09:00"
+    },
+    {
+      "id": "w69",
+      "region": "아시아",
+      "title": "인도, 해외 거래 세제 혜택 제도 개편…투자자 달래기",
+      "summary": "인도 모디 정부가 해외 거래에 대한 세금 혜택 제도를 개편하고 있다. 미국 투자회사 Tiger Global 관련 사건으로 해외 투자자들이 불안해한 데 따른 조치다. 정부는 제도를 정비해 투자자 신뢰를 회복하려는 목적이라고 설명했다. 원문 본문이 짧아 세부 조항은 확인되지 않는다. 인도 증시와 해외 자금 유입을 점검할 때 참고할 사안이다.",
+      "original": "India overhauls tax relief system for offshore transactions",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1",
+      "published": "2026-12-05T03:24+09:00"
+    },
+    {
+      "id": "w80",
+      "region": "글로벌",
+      "title": "억만장자 3,302명으로 사상 최다…총자산 20조 달러 근접",
+      "summary": "UBS 보고서에 따르면 세계 억만장자 수가 3,302명으로 사상 최고치를 기록했다. 1년 전보다 13% 넘게 늘었다. AI 기업 가치 상승과 대규모 주식 매각이 증가를 이끌었다. 이들의 총자산은 거의 20조 달러에 달한다. 부의 불평등 논란도 다시 커지고 있다.",
+      "original": "Number of billionaires hits record high, banking giant says",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T10:51+09:00"
+    },
+    {
+      "id": "w1",
+      "region": "글로벌",
+      "title": "OECD, 세계 성장률 3.2%로 상향…“완충장치 얇아져”",
+      "summary": "OECD가 최신 경제전망에서 올해 세계 성장률 전망을 3.2%로 올리고 2027년과 2028년은 각각 3.3%로 제시했다. 6월 전망보다 소폭 상향된 수치다. 미국은 올해 2.5%, 2027년 2.4%, 2028년 2.2%로 예상됐고 인도는 G20 가운데 가장 빠른 7.5%(올해) 성장이 전망됐다. 반면 OECD는 지정학적 충격을 완화해 온 완충장치가 “얇아지고 있다”며 물가, 높은 부채, 금융시장 위험이 성장을 시험할 수 있다고 경고했다. AI 매도세가 세계 성장을 저해할 수 있다는 우려도 제기됐다. 프랑스는 높은 부채와 재정적자, 정치적 분열 속에 올해 성장률 0.2%로 가장 약한 전망 중 하나를 받았다. 세계 성장 둔화 리스크는 국내 수출 경기 판단에도 반영할 필요가 있다.",
+      "original": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "published": "2026-12-04T22:57+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+          "original": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns"
+        }
+      ]
+    },
+    {
+      "id": "w92",
+      "region": "글로벌",
+      "title": "이번 주 데이터, 연준·ECB 12월 금리 인상 막지 못할 것",
+      "summary": "FT는 이번 주 발표된 데이터가 연준과 ECB가 12월 회의에서 예고된 금리 인상을 단행하는 것을 막지 못할 것이라고 분석했다. 원문 본문이 짧아 자세한 근거는 확인되지 않는다. 중앙은행의 긴축 기조가 이어질 수 있다는 시각으로 읽힌다.",
+      "original": "Treading water",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+      "published": "2026-12-05T01:44+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "글로벌",
+      "title": "FT 스톡피커스, 이번 주 매수·매도 종목 검토",
+      "summary": "FT의 스톡피커 전문가들이 이번 주 사야 할 종목, 팔아야 할 종목, 보유할 종목을 논의했다. 거론된 종목은 Paragon Banking, Optima Health, On The Beach다. 원문 본문이 제한적이어서 종목별 근거는 확인되지 않는다.",
+      "original": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
+      "published": "2026-12-05T03:00+09:00"
+    },
+    {
+      "id": "w58",
+      "region": "글로벌",
+      "title": "룰라 브라질 대통령, 메르코수르와 별도 무역협상 추진",
+      "summary": "룰라 브라질 대통령이 남미 관세동맹 메르코수르와는 별도로 단독 무역 협상을 추진하겠다고 밝혔다. 이는 아르헨티나와의 갈등을 키우고 있다. 메르코수르의 분열이 깊어지면서 남미 무역 구조의 미래가 불확실해졌다. 수출 기업들에게는 관세와 무역 규칙의 변화를 가늠할 신호가 된다.",
+      "original": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+      "published": "2026-12-05T05:16+09:00"
+    },
+    {
+      "id": "w21",
+      "region": "글로벌",
+      "title": "앤스로픽·오픈AI 시스템, 중국 국가 해커에 취약",
+      "summary": "FT가 전한 검토 결과 주요 AI 연구소들이 모델 가중치 등 핵심 연구 자산을 노리는 정교한 사이버 공격에 충분히 대비하지 못한 것으로 나타났다. 중국 국가 해커가 표적이 될 수 있다는 지적이다. 기사 본문이 제한적이어서 세부 조치나 피해 사례는 확인되지 않는다. AI 기업의 보안 투자 부담이 커지고 사이버보안 수요가 늘어나는 흐름으로 이어질 수 있다.",
+      "original": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "published": "2026-12-05T06:53+09:00"
+    }
+  ]
+}

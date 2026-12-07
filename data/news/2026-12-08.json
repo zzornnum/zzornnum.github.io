@@ -11,18 +11,21 @@
       "headlines": [
         {
           "title": "월가, 마이크론 투자의견↓…\"메모리 가격 곧 정점\"",
-          "source": "한국경제TV",
-          "date": "2026-12-08"
+          "source": "이데일리",
+          "date": "2026-12-08",
+          "url": "https://n.news.naver.com/mnews/article/018/0006421746"
         },
         {
           "title": "AI 서버 성장률 36→30→10%…슈퍼사이클에 '경고등'",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "뉴스핌",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4dllsdU9SRVlYV2toVmI1N3ZZUm91QWJqRTBXNFdON21tV3hIVUx3SGstd2ZxTFd3N2ZKOFFFdjhQbkVMQ014aUtBMlg5RzEtN0lGRV9LVFk1akh4?oc=5"
         },
         {
           "title": "모건스탠리 \"중국 CXMT HBM3E 양산 개시…초기 수율 40%\"",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "머니투데이",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9POXlRNzR3S3lKMkEwZXA3d0JKY1RqYmstSURuenlKanFiOF9TX2NtNktKbHdCQjF4ZHlSMkhUQ01RZ20wRjRZQVN6QVpSck41R1d1MU0zUTI5MTRrVFFRRE83eHdyRGds0gFuQVVfeXFMUHdaNEVydHEtSC1LZGdyMXN6dk1reE4tdjRRLU9PXzFWTTJzWEFLZ29xQTk2c3JGdG9GbU55dnNhdHVvTV9SVTVBXzVDQXVRVFY3WlJWdENoMENtbmpQVlNReGFsd1VIeUdYSkQyMUE?oc=5"
         }
       ]
     },
@@ -34,13 +37,15 @@
       "headlines": [
         {
           "title": "[AI MY 증시전망] 메모리 고점론 재부상…코스피 하락 출발 전망",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "뉴스핌",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XM1hHS0ZvOEVleWFVc3RQc3BYVFZsUXp1S1d1eFZULUI1ZkZWVmVzVzBaMXczSGJ0TDl3S2xxenZ4ekVQekZ5OHdjTnYtYVlNYkUtQk9HU3hYMElu?oc=5"
         },
         {
           "title": "[전날 애프터마켓] 삼전 낙폭 축소·SK하닉 추가 하락…코스닥은 반등",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTVJ5dHNhb3lZNXpBeWJNLUNXTFhjMTYzbHNxXzd3MGNmVC1pamlpaExPNEw2UGpqRHdCY0o3UzBGYktfVkEwSHltWU9oZEJnejBCTTZLbmFUVXFCSDd2N2Y4bHh6VkloSGtHaGtR?oc=5"
         }
       ]
     },
@@ -52,18 +57,21 @@
       "headlines": [
         {
           "title": "지배구조 개선 기대에 지주사 '들썩'…HD현대·GS 11%대↑ [종목NOW]",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESkNpcUwtTG4yVUFaX0JhdVpfUlphQTY0NEVlbnpyQjROLUxQdlIyV01PVnJWa0U5TjNZYkdYOHVjc3ZhTjBDTE5faC1DLW9XY2dzU1IzanRUQQ?oc=5"
         },
         {
           "title": "‘독소조항’ 걷어낸 주가누르기 방지법…LG·GS 10%대 급등",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "서울경제",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTTFsZHFuUlRJdU44U1Z3MTFQMTZEdW1mbGUzbkdxVUp0TXdzZzlBMzhVWVE3MjdFY1ZMTk1IUlNSLWRjWEpMVXNkamJQd3hmdmI1MTRfZzNaZDU0aFEyTjJVcFFoM3hYMnc?oc=5"
         },
         {
           "title": "지금 들어가도 될까?…한 달 새 30% 뛰자 개미들 '술렁' [종목+]",
           "source": "뉴스",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "urlChecked": true
         }
       ]
     },
@@ -75,13 +83,15 @@
       "headlines": [
         {
           "title": "한화시스템, 정찰위성 '납품' 넘어 '운영'해 데이터 판매키로",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NVWRSTHM2OGxad3dOTXdHOHRvdmp3a29XRGIzOThJc2VfMlpicVBJQkpFTVlBVHFfZkRSb01WT3VpTWFTdjdyblR0YldBejU3SVdVcGZlUENYbHpa?oc=5"
         },
         {
           "title": "한화투자證 \"방산업, 군비지출 피크아웃 시기상조…확장 국면 지속\"",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3N1hiYmlrSmZjN3E0NTEzMW10ckc5MTBSY1R2NlBmaEN5bl9tTEtxbkppRVFDOUlGRjJ0UTNHVmNzRGU1bjVLZ3NTNkJZSmNWNlBuMDZ2VWFGWmZTclFOSklPTlpFR0tVZWhKbA?oc=5"
         }
       ]
     },
@@ -93,13 +103,15 @@
       "headlines": [
         {
           "title": "김동선, 한화M&S 2차 공개매수 205만주 매수 ‘지분율 35%로’",
-          "source": "뉴스",
-          "date": "2026-12-02"
+          "source": "이투데이",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ydlV3VkxFNW5UNEh1RE5BQWpacFpKRVFxWHIwb0RseUxJRWNob2ZUMTY5bFMta0QyVGwyeVpCdmVYX240M3JVUGVhU0lVVDhoTkw3NQ?oc=5"
         },
         {
           "title": "아워홈 '벤슨', 30호점 오픈으로 연내 목표 달성…\"내년 100호점\"",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZRGE5aWVxMnZqTU1wRThyVU5hTzVCQ3RYM2g3WTZPMWk3UE13TDVuQnlzLWFKcnJ4UU95bk10ZE1NRzVNT3c1aUM2S0tlLTRqckdmM0JaOHFjRU9s?oc=5"
         }
       ]
     },
@@ -111,13 +123,15 @@
       "headlines": [
         {
           "title": "와이엠씨, 보통주 651,138주 소각 결정",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "파이낸스투데이",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oaUNNaHZFZ09BbzBsTVVlSEt2b2NGTnZMYjZWVjNsTFVfRjlSQXhLQzdOdXFqUXdDWFplRkFZaGJBQkZlUlRQY3FkenlOWjQzSmV4M1FoRmUweTRKWW55Q0M5RjZRRnlYU0F2Vw?oc=5"
         },
         {
           "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "이데일리",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXN3U3dEU3F3UkRXNkN5Uy0zLXFhMUpqd1BEeTB0dndmR19ua0xFdVpQTHRRQ0tGN1B3ZHp4YWpVdExyblFNS3hCTDdtZkVlSFhTamdIcV9MYjBlNUNybEM4U2dMUTU4OVBnX1JmcG1SVGlFMV8zRXg4Wll0QzhNVA?oc=5"
         }
       ]
     },
@@ -130,7 +144,8 @@
         {
           "title": "서한, 1,642.83억원 규모 공급계약(성당우방아파트 재건축정비사업) 체결",
           "source": "뉴스",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "urlChecked": true
         }
       ]
     },
@@ -142,18 +157,21 @@
       "headlines": [
         {
           "title": "DL, 'D타워 효제' 준공 전 엑시트 시동…내년 1월 매각입찰",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XUTVTanBkU3c5azVOYXZIV2JERS1HSEYtVkM2dEZpamlOcTZrUTBXeFZndDE2NWtQbFhTZFc1SmFSRDdjcFdzOEZPdVdpdXR3OGVNTlh6WlNqdw?oc=5"
         },
         {
           "title": "[장중수급포착] DL이앤씨, 외국인/기관 동시 순매수… 주가 +5.83%",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYmVmMFlRbEFWRWlVZ2M2U3lmalN4WFVJOU1xRFFidVBIcVFxUGVzb01HaWQ1U1lWdFBZQkdHa21SMnRPNlhXVWFlWWZ2aUhuVG5LY2Nqc3V1YmtP?oc=5"
         },
         {
           "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "머니투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IcDZMNWZFVWN3ZHhKYm1BN2dKQlFIMVNpUEdqeUxqV0htc2x2TV9KdjJCZThRTHR5QXNSUnU1bkZWRy0yLWw4R2FwX0dlc2RBTlZFMFpnX04wd2tId3FORGRleTJoX1ZHSkNpbdIBckFVX3lxTE5xSmE2N3ROeHBIdmhsNmY3b2lJcXVlQ2VhTlp0aml6S0c0c2t4ck96ekhVaGU4MjN0SDF6eXFVeUpRQmVLaWRET3lnLVZfMEZjeEZ0X3pTVjJaSUFmSklTdDBoMjI1LVFJT0FpemZwbG1jZw?oc=5"
         }
       ]
     },
@@ -165,13 +183,15 @@
       "headlines": [
         {
           "title": "[장중수급포착] DN오토모티브, 기관 16일 연속 순매수행진... 주가 +8.90%",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbFNjazFfeFp2dHJtUEhkRUxLM0FXSVhrVWk0NEREdmU4SGlNWnZwV3JtTUVwek11T1cwWm5aSWpYNFdOVVJqUUtVZFVPcDlrek0taldTQkdVY1RF?oc=5"
         },
         {
           "title": "[모닝 리포트] \"DN오토모티브, 공작기계 수주 성장세 지속\"",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "뉴스핌",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzYzM0ZEJjMkZwVnoxOVBybWJMbmViNnE3bzJFcjNBU2xZN3lhZXh3TlV6QlNXYWJTcWZHX182MkxwS0c0ZFE2WjNiUW5DeFcxbHJ4OHBLcGk1emdG?oc=5"
         }
       ]
     },
@@ -183,13 +203,15 @@
       "headlines": [
         {
           "title": "아바코, 자사주 68만5135주 소각 결정…주주환원 정책 지속",
-          "source": "뉴스",
-          "date": "2026-11-23"
+          "source": "뉴스핌",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fck9WUGFGVm5GNDlDTTBjUkZUUE9qbkV2MEJHSU56MVpoalBLQ0JoLWd0M3E4M3V0OTlSZUlwdm5YamkzeFhkNjBaMjZfbFZWZ3JLYmF0c0Jpd2FV?oc=5"
         },
         {
           "title": "아바코, 3분기 영업손실 46억원…\"4분기 실적 개선 기대\"",
-          "source": "뉴스",
-          "date": "2026-11-06"
+          "source": "전자신문",
+          "date": "2026-11-06",
+          "url": "https://n.news.naver.com/mnews/article/030/0003483209"
         }
       ]
     },
@@ -202,12 +224,14 @@
         {
           "title": "세방전지, 기업가치제고계획",
           "source": "뉴스",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]세방전지, '외생 변수에 꺾인 3분기, 이제 회복과 ESS 기여 앞둬' Not Rated - 하나증권",
           "source": "뉴스",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "urlChecked": true
         }
       ]
     },
@@ -219,8 +243,9 @@
       "headlines": [
         {
           "title": "[장중수급포착] 한솔아이원스, 외국인 13일 연속 순매수행진... 주가 +4.93%",
-          "source": "뉴스",
-          "date": "2026-12-03"
+          "source": "뉴스핌",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41ZHl5Q0FEYVo5eDJuNVJuaElpV0w1bURQMmhRc0tTT3d3c2UzTzNoOFBmRTZmMGJuWmpyd0xIRmFpaGUxVmtkN1lJajdTY3pCdjFXNndsaS03c2s5?oc=5"
         }
       ]
     },
@@ -232,13 +257,15 @@
       "headlines": [
         {
           "title": "동화·동국도 도전 “약가 인하 충격 줄여라”...‘혁신형 인증’에 제약사 50곳 몰려",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "조선비즈",
+          "date": "2026-12-08",
+          "url": "https://n.news.naver.com/mnews/article/366/0001210035"
         },
         {
           "title": "JW, '엠파가드' 곧 정식 발매...의료진 대상 심포지엄",
-          "source": "뉴스",
-          "date": "2026-11-26"
+          "source": "데일리팜",
+          "date": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rbDJ6dndjbmhoaWdjYnRUS1hrczljVUdlNXgyRW9Dd0hwcGEtLVNhemkzRFAyVjVQZHA1d2YzWk5iUmkwaUpWbEhpZk9EYlhPZmtITW9B?oc=5"
         }
       ]
     },
@@ -250,13 +277,15 @@
       "headlines": [
         {
           "title": "메리츠증권, '완전 제로' 후속 서비스 도입…투자 유형별 수수료 차등 적용",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "인포스탁데일리",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLazUxVEowTVFEVnpYM3Q2UnV3ZDVFMjlXM2ZRc3M5bHlSZTJJZDIxb0xLcXc5SUtqeHFJZ05nM3JSQk9CNlhGRUVXb3ZKNnY2dnBaM3djajFkRU1laXpsa2VmVXdhM2xVZE1NdmFzenExcGtPdHc?oc=5"
         },
         {
           "title": "\"WM은 상반기에 다 받았는데\"…국고채 과징금에 증권가 연말 성과급 '술렁'",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "인베스트조선",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcm0ycnY2ZVNFeWo3OTIzUkhVdVpQbnAwWXZqTENUTlJXMGNXVHJUSi1yenpCWmJTWkNrRVlQZnNNcXQ5b0VGbS1ZWXJSR2FNUzFxLTR1U0dwcC03bnl1MVFzZ0FYQW00Q0N5bmVoSzhfS3pBZ0ZsTzZMMEhoQXNqelJLNA?oc=5"
         }
       ]
     },
@@ -268,8 +297,9 @@
       "headlines": [
         {
           "title": "휴메딕스, 3일 중간배당락…기준가 2만4450원",
-          "source": "뉴스",
-          "date": "2026-12-02"
+          "source": "이데일리",
+          "date": "2026-12-02",
+          "url": "https://n.news.naver.com/mnews/article/018/0006419146"
         }
       ]
     },
@@ -282,12 +312,14 @@
         {
           "title": "(주)지오엘리먼트 수시공시의무관련사항(공정공시)(현금 배당 계획)",
           "source": "DART 공시",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "urlChecked": true
         },
         {
           "title": "[장중수급포착] 지오엘리먼트, 외국인 7일 연속 순매수행진... 주가 +8.73%",
-          "source": "뉴스",
-          "date": "2026-11-30"
+          "source": "뉴스핌",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50QTFBbElvdl9SX2M0RWc5cERxX3hDU3J4S3VaY3dQaElmSzlORFRnS2dtUmlLSUxvamNqbGxQMTk1bHpNSWp3cUlIVnpObzE0cnBMMmRfQkV4N3Ut?oc=5"
         }
       ]
     },
@@ -299,8 +331,9 @@
       "headlines": [
         {
           "title": "[장중수급포착] 뉴파워프라즈마, 외국인 8일 연속 순매수행진... 주가 +1.64%",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "뉴스핌",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NTFY0VU5QcTJ0dG9SMy1yVXpnQXhQTkFULXBkczlLcWc3a3dMLS0wOFY2MmxtcnZjVWJHN1NsMm9XYmhlNUpkTUpfU0RYNjRyOExCeFp1Tm16aE9E?oc=5"
         }
       ]
     },
@@ -312,13 +345,15 @@
       "headlines": [
         {
           "title": "휴젤, 전국 4개 도시 순회 에스테틱 학술 프로그램 마무리",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "이투데이",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iMjJ6ZF9EU3F4bngyRV8xOEVSOWNTRFhPNmtSUmJwbWhGTjh6dEI0Qm9IQmhzRnV0RWNaeDhZVEtCek9vSlRCYkhyYWFtX1puX0U2UQ?oc=5"
         },
         {
           "title": "미·중 다음은 중동, K톡신 새 무대",
-          "source": "뉴스",
-          "date": "2026-12-07"
+          "source": "머니S",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlMVRxX0ZJaldIZC1WdU56UFBMS0ZLa3dKQ3c3UEFkdUpVUlY1VDJBdE0zQ2x2RTdMaUtRZU0wSzFyMUMxbENCYXhITUdMYVV5WFJ1TGk0T25HVGZsRFE?oc=5"
         }
       ]
     }

@@ -9,9 +9,24 @@
       "group": "holdings",
       "implication": "삼성전자가 약 19조원 규모의 냉각 전문기업(모덱서스) 인수를 추진한다는 보도가 나왔고, KB증권은 AI 인프라 주도권 확대 관점에서 평가했다. 하만 인수와 유사하게 역삼각합병 구조로 리스크를 줄였다는 해석도 있다. 다만 대규모 현금 지출은 단기 재무 부담과 주주환원 여력에 대한 해석이 갈릴 수 있어, 인수 대금 조달 방식과 배당 정책 변화 여부를 확인해야 한다. 간밤 필라델피아 반도체지수가 3.29% 올라 오늘 반도체 투자심리에는 우호적이다. 우선주는 보통주 대비 배당 매력이 투자 논리의 핵심이므로 이번 M&A가 배당 재원에 미치는 영향을 다음 확인 지표로 삼는다.",
       "headlines": [
-        { "title": "[증시키워드] 삼성전자 19조 냉각기업 인수…현대모비스 ‘로봇’·티슈진 ‘자금 수혈’ 주목", "source": "언론사 보도", "date": "2026-12-10" },
-        { "title": "KB證 “삼성전자, 19조원 인수로 AI 인프라 주도권 확대?100조 냉각시장 공략”", "source": "언론사 보도", "date": "2026-12-10" },
-        { "title": "하만 닮은 삼성전자 모덱서스 M&A…'역삼각합병'으로 리스크 해소", "source": "언론사 보도", "date": "2026-12-10" }
+        {
+          "title": "[증시키워드] 삼성전자 19조 냉각기업 인수…현대모비스 ‘로봇’·티슈진 ‘자금 수혈’ 주목",
+          "source": "이투데이",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsTEJIODBsbTdNLV81dzJTOG5OV1FiNGY2TGpabUdfdzV3U2NhZ0VzUGc4aFk4TTJmcnZqQnd0RVIzbnQ3ZVJVWlhOb0JCYThMZEd0NA?oc=5"
+        },
+        {
+          "title": "KB證 “삼성전자, 19조원 인수로 AI 인프라 주도권 확대?100조 냉각시장 공략”",
+          "source": "언론사 보도",
+          "date": "2026-12-10",
+          "urlChecked": true
+        },
+        {
+          "title": "하만 닮은 삼성전자 모덱서스 M&A…'역삼각합병'으로 리스크 해소",
+          "source": "인베스트조선",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTjVYMklEeEYwWWJBd0lCeGtDU2ViZzNfVmtVNDh5d21FckhDNkJRejhkRW5DSThkOEk0WDFpc3AxbW45cHRwWGlGLXlFQjJwaG1UVTVoNC1BcFg1a2syeUlqZGlhaEFxQ1ZFc3hxN25uZEVTTjg4NWJtQndHODdDZVkzdw?oc=5"
+        }
       ]
     },
     {
@@ -20,9 +35,24 @@
       "group": "holdings",
       "implication": "'낸드 가격이 반년 내 꺾일 수 있다'는 전망이 나오면서 한국 반도체 호황의 정점 논쟁이 이어지고 있다. 반면 삼성·SK가 키운 생태계로 해외 장비·소재 기업의 국내 투자가 늘고 있다는 보도는 중장기 업황 신뢰를 높이는 요인이다. 어제 코스피 반도체 업종은 약세(반도체와반도체장비 -2.71%)였으나 간밤 필라델피아 반도체지수가 3.29% 상승해 오늘 반등 여지가 있다. 확인할 지표는 DRAM·NAND 현물/계약가격 추이, 다음 분기 설비투자 가이던스, 외국인 수급이다. 이는 기존 논리의 핵심 변수인 업황 사이클 위험을 점검하라는 신호에 가깝다.",
       "headlines": [
-        { "title": "[트럼프 스톡커] 낸드 값 반년 내 꺾인다는데 韓호황 정점 언제", "source": "언론사 보도", "date": "2026-12-10" },
-        { "title": "[전날 애프터마켓] 삼전 보합·SK하닉 소폭 반등…코스닥은 약세 지속", "source": "언론사 보도", "date": "2026-12-10" },
-        { "title": "삼성·SK가 키운 반도체 생태계…해외기업 국내 투자 3배 급증", "source": "언론사 보도", "date": "2026-12-10" }
+        {
+          "title": "[트럼프 스톡커] 낸드 값 반년 내 꺾인다는데 韓호황 정점 언제",
+          "source": "언론사 보도",
+          "date": "2026-12-10",
+          "urlChecked": true
+        },
+        {
+          "title": "[전날 애프터마켓] 삼전 보합·SK하닉 소폭 반등…코스닥은 약세 지속",
+          "source": "이투데이",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DaUJMZnNiOE9VRWRlLTBNa0RJdVNxVmdsT1B2Qkpxa2xSemlGY2tiNHlnb2RqMkVyUklPajV4OFdXQnRrbms3MmxKZ0t5QlByQXJfNUloLTlaTUQxbTN2TG9SWHgwY2M5NU9ZVzJ2dTZxUQ?oc=5"
+        },
+        {
+          "title": "삼성·SK가 키운 반도체 생태계…해외기업 국내 투자 3배 급증",
+          "source": "뉴스핌",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzcFJxXzc2WnlTMUNuYThjQ2tER1BhNzhVV1BFZkN6WXkxaVF2RzFXSTJuMERLT0FBQThoaDk3QVJTZmFCNDJyRjNfM1M4ekdfYUEyTDNER2s2WEVw?oc=5"
+        }
       ]
     },
     {
@@ -31,9 +61,24 @@
       "group": "holdings",
       "implication": "하나증권은 중동발 LPG 거래 관련 부담이 3분기를 끝으로 해소됐다고 보고 목표가 145,000원을 제시했다. 실적 변동성이 줄어드는 국면이라는 평가여서 이익 안정화 논리를 뒷받침한다. 12월 국내 LPG 공급가격이 동결된 점도 단기 마진 변동 부담을 낮춘다. 다만 원유·LPG 가격과 환율이 다시 불안해지면 적자 위험이 재부각될 수 있으므로 4분기 실적에서 중동 요인이 실제로 사라졌는지 확인해야 한다.",
       "headlines": [
-        { "title": "[리포트 브리핑]E1, '중동 영향은 3분기를 끝으로 해소' 목표가 145,000원 - 하나증권", "source": "언론사 보도", "date": "2026-12-08" },
-        { "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"", "source": "언론사 보도", "date": "2026-12-08" },
-        { "title": "E1, 12월 국내 LPG 공급가격 동결", "source": "언론사 보도", "date": "2026-11-30" }
+        {
+          "title": "[리포트 브리핑]E1, '중동 영향은 3분기를 끝으로 해소' 목표가 145,000원 - 하나증권",
+          "source": "뉴스핌",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVTAtU0FxYmZ3RktZZ3M4RFdSTEctOFAteEdfX2pKOW5DLU94NkQ3aEJFbnZ1MjBkRjR3b0h1YXdDMzhQS3ZnZHJDY3VXMVpuLXZtZ1ZuazBCOWdv?oc=5"
+        },
+        {
+          "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"",
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVjdudzJSVUJFNUFIT3pEc1RGTjFxTVdLczNHU082UlZIakctdVlmRFNBRFZ0UXVYQTdfUHlvZlRYMWZpVkg0aks4RENBY292Z2ZJag?oc=5"
+        },
+        {
+          "title": "E1, 12월 국내 LPG 공급가격 동결",
+          "source": "디지털데일리",
+          "date": "2026-11-30",
+          "url": "https://n.news.naver.com/mnews/article/138/0002250388"
+        }
       ]
     },
     {
@@ -42,8 +87,18 @@
       "group": "holdings",
       "implication": "자회사 세방리튬배터리의 북미 ESS 제품이 4분기 양산에 순항 중이라는 보도가 나왔다. 하나증권은 앞서 3분기를 외생 변수에 꺾인 분기로 보고 회복과 ESS 기여를 기대한 바 있어, 이번 소식은 그 시나리오에 부합한다. 지난달 공시한 기업가치 제고 계획과 함께 주주가치 개선 기대도 이어진다. 확인할 점은 ESS 매출 인식 시점과 규모, 4분기 실적에서 이익 회복 정도다.",
       "headlines": [
-        { "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항… 하이브리드카 확산 속 AG", "source": "언론사 보도", "date": "2026-12-08" },
-        { "title": "세방전지, 기업가치제고계획", "source": "DART 공시", "date": "2026-11-30" }
+        {
+          "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항… 하이브리드카 확산 속 AG",
+          "source": "언론사 보도",
+          "date": "2026-12-08",
+          "urlChecked": true
+        },
+        {
+          "title": "세방전지, 기업가치제고계획",
+          "source": "DART 공시",
+          "date": "2026-11-30",
+          "urlChecked": true
+        }
       ]
     },
     {
@@ -52,8 +107,18 @@
       "group": "holdings",
       "implication": "기관이 16거래일 연속 순매수(12/7 보도)하며 수급이 우호적이었고, 어제 자동차부품 업종은 +5.45%로 업종 강세 1위였다. 업종 모멘텀과 수급이 겹친 구간이라 단기 과열 여부도 함께 봐야 한다. 주식선물 가격제한폭 확대 요건 도달 공시가 있었던 만큼 변동성이 커진 상태다. 확인할 지표는 기관 순매수 지속 여부와 완성차 업황 변화이며, 급등 후 조정 시 기존 투자 논리의 밸류에이션 여유를 재점검할 필요가 있다.",
       "headlines": [
-        { "title": "[장중수급포착] DN오토모티브, 기관 16일 연속 순매수행진... 주가 +8.90%", "source": "언론사 보도", "date": "2026-12-07" },
-        { "title": "(주)디엔오토모티브 주식선물 2단계 가격제한폭 확대요건 도달(상승)", "source": "언론사 보도", "date": "2026-12-07" }
+        {
+          "title": "[장중수급포착] DN오토모티브, 기관 16일 연속 순매수행진... 주가 +8.90%",
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbFNjazFfeFp2dHJtUEhkRUxLM0FXSVhrVWk0NEREdmU4SGlNWnZwV3JtTUVwek11T1cwWm5aSWpYNFdOVVJqUUtVZFVPcDlrek0taldTQkdVY1RF?oc=5"
+        },
+        {
+          "title": "(주)디엔오토모티브 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+          "source": "언론사 보도",
+          "date": "2026-12-07",
+          "urlChecked": true
+        }
       ]
     },
     {
@@ -62,8 +127,18 @@
       "group": "holdings",
       "implication": "38억원 규모(보통주 651,138주) 자사주 소각이 결정됐다. 올해 누적 소각으로 발행주식을 5.91% 줄였다는 보도로, 주주환원 의지가 일관됨을 보여준다. 소각 규모 자체는 크지 않지만 주당 가치 상승 요인이므로 투자 논리를 완만하게 강화한다. 본업(실적·고객사 투자 사이클)이 뒷받침되는지 다음 분기 실적에서 확인해야 한다.",
       "headlines": [
-        { "title": "와이엠씨, 38억 규모 자사주 소각 결정", "source": "언론사 보도", "date": "2026-12-04" },
-        { "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다", "source": "언론사 보도", "date": "2026-12-04" }
+        {
+          "title": "와이엠씨, 38억 규모 자사주 소각 결정",
+          "source": "이데일리",
+          "date": "2026-12-04",
+          "url": "https://n.news.naver.com/mnews/article/018/0006420454"
+        },
+        {
+          "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
+          "source": "edaily.co.kr",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXN3U3dEU3F3UkRXNkN5Uy0zLXFhMUpqd1BEeTB0dndmR19ua0xFdVpQTHRRQ0tGN1B3ZHp4YWpVdExyblFNS3hCTDdtZkVlSFhTamdIcV9MYjBlNUNybEM4U2dMUTU4OVBnX1JmcG1SVGlFMV8zRXg4Wll0QzhNVA?oc=5"
+        }
       ]
     },
     {
@@ -72,18 +147,41 @@
       "group": "holdings",
       "implication": "인공눈물 '프렌즈 아이드롭'이 공공브랜드대상 슬로건 부문 최우수상을 받았다는 브랜드 홍보성 소식으로, 실적·신약 논리에 직접 영향은 크지 않다. 투자 논리의 핵심인 리바로 패밀리·수액제 기반 이익과 통풍 신약 임상·허가 일정에는 새 정보가 없다. 다음 확인 지표는 4분기 판관비 추이와 신약 파이프라인 진행 상황이다.",
       "headlines": [
-        { "title": "JW중외제약 '프렌즈 아이드롭', 공공브랜드대상 슬로건 부문 최우수상", "source": "언론사 보도", "date": "2026-12-09" }
+        {
+          "title": "JW중외제약 '프렌즈 아이드롭', 공공브랜드대상 슬로건 부문 최우수상",
+          "source": "팝콘뉴스",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81cjB4cmxaelpnZDJLSUFWcEkwaTNtSlY3Z2pjeWpHeDNGY1M3anllVzdlZmRBdmpEUjF4VGRFQWR1QmRSeFlFZ0dRV0Y5a2tpVEs3UnRqSXdjaWVfNHdxNC1NREZ1MGo5c3p0ZTZn0gFyQVVfeXFMTUVSVVAwWGVkRjh5VDQ4Vm1xM2liTzZQOTF5cDNNVTI5QU9QSmktNkp0SGNyRi1CYkFKTE5FTHU2amxIRlBVMU05Z1NxU2drRmJ0N0ZKZjhPM05jTkdnRVR4X3RqWTk2ZDVuV2dUTllTQmF3?oc=5"
+        }
       ]
     }
   ],
   "market": {
     "sections": [
-      { "title": "국내 증시", "body": "코스피는 5,260.88(-1.27%), 코스닥은 724.63(-0.67%)로 마감했다. AI 투자심리 위축과 'FOMC 경계감'(슈퍼 목요일을 앞둔 관망)이 하락 배경으로 보도됐다. 낙폭은 반도체 등 대형 기술주에 집중되어 SK하이닉스·삼성전자우 등 보유 종목의 단기 부담이었다. 오늘은 간밤 미국 반도체 강세가 일부 반등 요인이 될 수 있다." },
-      { "title": "환율", "body": "원/달러는 1,319.5원으로 직전 대비 변동이 집계되지 않았다. 뚜렷한 방향성 없이 FOMC 결과를 기다리는 관망 흐름으로 볼 수 있다. 환율이 안정적이면 수출주에는 중립적이고, 내수·수입 원가 부담 종목에도 큰 변수가 되지 않는다. 연준 결과에 따라 달러가 움직일 수 있어 장중 변동을 확인해야 한다." },
-      { "title": "금리", "body": "미국 국채 10년 5.004%, 30년 5.367%(12/8 기준, 변동폭 미집계)로 높은 수준이 유지되고 있다. 한국 국채 10년은 3.819%로 0.077%p 하락했다. 예상보다 강한 연준 '긴축 신호'가 거론되는 가운데 장기금리 고점은 성장주 밸류에이션에 부담이고, 금리가 높게 유지되면 은행·보험 등 금융주와 고배당주에는 상대적으로 유리하다. 메리츠금융지주와 우선주 등 배당 보유 종목에는 금리 레벨이 비교 기준이 된다." },
-      { "title": "유가", "body": "WTI는 82.01달러(-0.34%), 브렌트유는 90.75달러(+0.96%, 12/8 기준)다. 이란 전쟁 관련 보도가 이어지는 등 지정학 불안이 유가를 높은 수준에 머무르게 하는 요인으로 보인다. 유가 고공 흐름은 정유·화학 마진과 운송비에 영향을 주며, LPG를 다루는 E1 같은 종목은 가격과 환율 변동에 따른 실적 변동성을 계속 점검해야 한다." },
-      { "title": "업종", "body": "강세 업종은 자동차부품(+5.45%), 출판(+4.33%), 해운사(+3.09%), 가정용기기와용품(+3.02%), 종이와목재(+2.89%)였다. 약세 업종은 전기장비(-3.00%), 반도체와반도체장비(-2.71%), 전자제품(-2.18%), 전자장비와기기(-1.97%), 생물공학(-1.95%)이다. 기술주 중심 조정과 자동차부품 등 순환매가 엇갈린 장으로, 자동차부품이 강했던 점은 DN오토모티브에 우호적이었고 반도체 약세는 SK하이닉스에 부담이었다." },
-      { "title": "미국 증시", "body": "다우 50,735.17(-0.01%), S&P 500 7,258.07(+0.01%), 나스닥 24,063.38(+0.16%), 필라델피아 반도체 9,228.14(+3.29%)로 마감했다. 뉴욕증시는 매파적 연준 우려로 출렁였으나 낙폭을 만회해 보합권에서 마감했다. 엔비디아는 지연됐던 분기보고서를 제출했다. 반도체지수가 크게 오른 점은 오늘 국내 반도체주 반등에 긍정적이지만, FOMC 결과 전까지 변동성은 남아 있다." }
+      {
+        "title": "국내 증시",
+        "body": "코스피는 5,260.88(-1.27%), 코스닥은 724.63(-0.67%)로 마감했다. AI 투자심리 위축과 'FOMC 경계감'(슈퍼 목요일을 앞둔 관망)이 하락 배경으로 보도됐다. 낙폭은 반도체 등 대형 기술주에 집중되어 SK하이닉스·삼성전자우 등 보유 종목의 단기 부담이었다. 오늘은 간밤 미국 반도체 강세가 일부 반등 요인이 될 수 있다."
+      },
+      {
+        "title": "환율",
+        "body": "원/달러는 1,319.5원으로 직전 대비 변동이 집계되지 않았다. 뚜렷한 방향성 없이 FOMC 결과를 기다리는 관망 흐름으로 볼 수 있다. 환율이 안정적이면 수출주에는 중립적이고, 내수·수입 원가 부담 종목에도 큰 변수가 되지 않는다. 연준 결과에 따라 달러가 움직일 수 있어 장중 변동을 확인해야 한다."
+      },
+      {
+        "title": "금리",
+        "body": "미국 국채 10년 5.004%, 30년 5.367%(12/8 기준, 변동폭 미집계)로 높은 수준이 유지되고 있다. 한국 국채 10년은 3.819%로 0.077%p 하락했다. 예상보다 강한 연준 '긴축 신호'가 거론되는 가운데 장기금리 고점은 성장주 밸류에이션에 부담이고, 금리가 높게 유지되면 은행·보험 등 금융주와 고배당주에는 상대적으로 유리하다. 메리츠금융지주와 우선주 등 배당 보유 종목에는 금리 레벨이 비교 기준이 된다."
+      },
+      {
+        "title": "유가",
+        "body": "WTI는 82.01달러(-0.34%), 브렌트유는 90.75달러(+0.96%, 12/8 기준)다. 이란 전쟁 관련 보도가 이어지는 등 지정학 불안이 유가를 높은 수준에 머무르게 하는 요인으로 보인다. 유가 고공 흐름은 정유·화학 마진과 운송비에 영향을 주며, LPG를 다루는 E1 같은 종목은 가격과 환율 변동에 따른 실적 변동성을 계속 점검해야 한다."
+      },
+      {
+        "title": "업종",
+        "body": "강세 업종은 자동차부품(+5.45%), 출판(+4.33%), 해운사(+3.09%), 가정용기기와용품(+3.02%), 종이와목재(+2.89%)였다. 약세 업종은 전기장비(-3.00%), 반도체와반도체장비(-2.71%), 전자제품(-2.18%), 전자장비와기기(-1.97%), 생물공학(-1.95%)이다. 기술주 중심 조정과 자동차부품 등 순환매가 엇갈린 장으로, 자동차부품이 강했던 점은 DN오토모티브에 우호적이었고 반도체 약세는 SK하이닉스에 부담이었다."
+      },
+      {
+        "title": "미국 증시",
+        "body": "다우 50,735.17(-0.01%), S&P 500 7,258.07(+0.01%), 나스닥 24,063.38(+0.16%), 필라델피아 반도체 9,228.14(+3.29%)로 마감했다. 뉴욕증시는 매파적 연준 우려로 출렁였으나 낙폭을 만회해 보합권에서 마감했다. 엔비디아는 지연됐던 분기보고서를 제출했다. 반도체지수가 크게 오른 점은 오늘 국내 반도체주 반등에 긍정적이지만, FOMC 결과 전까지 변동성은 남아 있다."
+      }
     ]
   }
 }

@@ -11,18 +11,21 @@
       "headlines": [
         {
           "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 추진",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "MTN 머니투데이방송",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JYjdXVWFVelZ1RWNRTG9zdmFoRlZ5VzBLRnRuNmlMa2NPa1VhTnZ6OFFyWFp2MUFiRnRqZEdvN1RISWY4eGs1ZmRJcVVhc1VBLVcwZWZXek1GemFJRGpR?oc=5"
         },
         {
           "title": "HBM은 韓?美, 범용 메모리는 동남아…SK하이닉스의 후공정 재편 [biz-플러스]",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "서울경제",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVFVNaWVuX0w0LUl1VkpzU2xLWEJaa3ZWZlBIQ2RfRmozNHE0Ylcxc0pOekIxM1o4ekRUX3Vjc2U4VkhOQk42NUpaSkdvbmlkbFHSAVNBVV95cUxQdDg3aW1xb0s5dlRkZXZmYmNFNGZxOV9aVUVuT1AxZE1qQS14TUlPRWZ6cE01cW1wRGtJalFIY2dTSFlrV2xJLUNJNkZKNFZ5NkUxaw?oc=5"
         },
         {
           "title": "[1211개장체크] 美 증시, AI 투자 불안·추가 금리 인상 우려에 급락",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "인포스탁데일리",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nR2ZCQ3pZX2xEY2ZCN2IwM25WX19FS2tCZUZQaHdvSVlOOFlDMHl3MTA4cHl2SU1wdjFVdERlM05Hcm5oSUVpc1RITXY0dlhjcWg4Wno2eXFRbzVJcEN6RUdaRzI4OXZoQlA0UUw5eFFfd1ZZMWc?oc=5"
         }
       ]
     },
@@ -35,12 +38,14 @@
         {
           "title": "삼성 파운드리 점유율 5.4%로 하락…中 SMIC와 0.3%P 차",
           "source": "언론사 보도",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "[1211개장체크] 美 증시, AI 투자 불안·추가 금리 인상 우려에 급락",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "인포스탁데일리",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nR2ZCQ3pZX2xEY2ZCN2IwM25WX19FS2tCZUZQaHdvSVlOOFlDMHl3MTA4cHl2SU1wdjFVdERlM05Hcm5oSUVpc1RITXY0dlhjcWg4Wno2eXFRbzVJcEN6RUdaRzI4OXZoQlA0UUw5eFFfd1ZZMWc?oc=5"
         }
       ]
     },
@@ -52,23 +57,27 @@
       "headlines": [
         {
           "title": "한화갤러리아, '김동선 야심작' 파이브가이즈 350억원에 매각",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "이데일리",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ21kU04yRFdXWWMwN0l3cVpCLWQ0Z1R5RWxNVlpscDlOZzk2aFZvc1dMY1pHZ2RJYlE2azEyV3RVWlo1akQ5YzV2cURzZ0g1bEZrYmFmUzZseENhbWJEYVotSlh6LVA1UzVjb3pZaWw4U2RWamI4Qmh5MkVoMHVMcg?oc=5"
         },
         {
           "title": "한화오션, LNG-FSRU 4724억원 수주…이틀간 3.7조원 확보",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "코리아포스트 한글판",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RX0ZDZDRpRHNPYWlfd3lJNy1sNWhPTlFtUk1RZk5PZmNCeWlDMUc3blJpX2ZZS0JwQXg4ZGNvZ3haM0M3Si1CdHg0Y0ttbEV0bFlQUWc1ampOcElxQTBJcTdtNXo0anVsTDh5RVdn?oc=5"
         },
         {
           "title": "한화에어로, 수출형 신형 무기 7종 첫 공개…\"각국 요구 맞춰 구현\"",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "뉴스핌",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nU0taVnZDU2NMQWdBLVZpYWl2WENYNFd1MXNYNGdVY0hGeS1LS3J0X3V4SDNpbGZFWnQwUzQ3Mm54RndyOThVWWdyY0IyNy1idG9fNGtzNlRTLVBz?oc=5"
         },
         {
           "title": "“상속세법 개정에 지주사 주주환원 확대 기대…SK·삼성물산 주목”",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "Chosunbiz",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWRiY3dIZl9nME92M1RDdnZTOW1Wa29VZkJ2cldmendCZnZVLW9ia0V5bUcwNVpJWW1fbWlieEIyc1Z0Vms2ZVJPT3JaSmd3OVgyckdmZlBMWGktenpQX0RoZVdnQmR0cXFYVHVWcnE5c2szWVZSeUR0Ql9lbm0wN0ZUVmstYTNM0gGcAUFVX3lxTE54LXEteGk4SkM3ekNVckNWdkpRcmZIS2RqdWtPcVBRVFBMWlJPbmx0QTh4cXpPZ3lndHNJUkg3aGoyU01jTXhSbzFqcEtZYWxGZk9UQ3VtTjF4UklFR3JlZzVFSjNWTmdVWnlYWUctNlNSdzJGb2dkRkxjekpwSzBYQU9oZGhIVjZjV0RWbEJYSVR1YktfUVNRd3BibQ?oc=5"
         }
       ]
     },
@@ -80,18 +89,21 @@
       "headlines": [
         {
           "title": "증권사 해외부동산 투자 잔액 7.3조…만기 펀드 손실이 연말 실적 변수",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "인베스트조선",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGRGcjJYdjZBa1h2d1hLR0J4QU9SUzFRdXpZVUJ2QW1GSURXcGY0cTlLd01FNmFOR09wdDJyamdNMWhJM0prT3BaTFcwUzdoMEZtbllaNmtPcFRhOFloQURHdVBTREFXUUNsUmhSSnc2OG9zQUV4dURIc0pzQ19BTXlYZw?oc=5"
         },
         {
           "title": "국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
-          "source": "언론사 보도",
-          "date": "2026-12-11"
+          "source": "인베스트조선",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVU5penJQaFJaUmV0WjJTaFVWZzlJZ0ZoMHJfUXpLYnBmMGMwMmVVcERFcDF3R0Z3aDEzcnU2UVZ3R0lWQWxkWlFTQWpYQTU0ZUFpaVJWdncxS2lPb1l2Q2JjczBFekhKSlRyUEhzWWJ4c1l3UGVoZmhJWERPNlI0ZnZsaw?oc=5"
         },
         {
           "title": "메리츠화재, 보험사기 대응 역량 인정…기관·개인 금감원장상 동시 수상",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "뉴스핌",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZUtrZElnaW04RFB1ejZDeXBWYThrdFB5U3FQTDhBLUtnQTVQRVJJdHJKczJNd0JrNW1jNFVGU3Zad01ncXVrUE5LSHBDSnBYZThiZlowejdUX1FK?oc=5"
         }
       ]
     },
@@ -104,17 +116,20 @@
         {
           "title": "(주)E1 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]E1, '중동 영향은 3분기를 끝으로 해소' 목표가 145,000원 - 하나증권",
-          "source": "언론사 보도",
-          "date": "2026-12-08"
+          "source": "뉴스핌",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVTAtU0FxYmZ3RktZZ3M4RFdSTEctOFAteEdfX2pKOW5DLU94NkQ3aEJFbnZ1MjBkRjR3b0h1YXdDMzhQS3ZnZHJDY3VXMVpuLXZtZ1ZuazBCOWdv?oc=5"
         },
         {
           "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"",
-          "source": "언론사 보도",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVjdudzJSVUJFNUFIT3pEc1RGTjFxTVdLczNHU082UlZIakctdVlmRFNBRFZ0UXVYQTdfUHlvZlRYMWZpVkg0aks4RENBY292Z2ZJag?oc=5"
         }
       ]
     },
@@ -126,13 +141,15 @@
       "headlines": [
         {
           "title": "\"상속세 폭탄 피하려 곳간 연다\"…주가 누르기 방지법, 최대 수혜는 '배당 증액 기업'",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "프라임경제",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nUXhqbDM1NEdPUHRQWWpIUUNycFROYzUtSlRkTWktVHYyXzhvY1hiandMQWJBbld3T2E3b044M21sZXgxSWdBWG1vbEJxSEVXU2RxeTU0SDlDOFZSR29ZemxBdE1aSU1pUjd0Xw?oc=5"
         },
         {
           "title": "연일 급등하는 지주사株…'주가누르기 방지법' 속 트로이 목마는?",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "한국경제",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kYU5BR3QwMUUwR1dFYlMtdEJOV244cU9sM1RuQVZBV29GZjJXVmExUi1uV3prOWF2RTlaeEJMNWNKX3BQX04xT2wyYkRJUXROYXh2OFZBLTN5dw?oc=5"
         }
       ]
     },
@@ -145,17 +162,20 @@
         {
           "title": "한솔아이원스(주) 권리락(유상증자)",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "한솔아이원스(주) (정정)유상증자결정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "한솔아이원스(주) 유상증자1차발행가액결정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         }
       ]
     },
@@ -167,18 +187,21 @@
       "headlines": [
         {
           "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득…글로벌 환경경영 경쟁력 입증",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "헤럴드경제",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hUElTV2dSY0p1azVLMU1FZUE1VHMxRC11bFptekxLMFJidTZPZGg0T2pOUndpVEdJNFRRdUtSOEcwTC1pU0g3R1RaUHZ6UGpuSHNuM19n?oc=5"
         },
         {
           "title": "'제2 홈플러스 사태' 우려… 석화·건설 카드채 유동화 4조",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "부산파이낸셜뉴스",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Uc1Y3NVFhTmlmRGhQUEI5NWdYUDdfenNGN0pOZ09DeDNsNnhuSGU3N2VCY3JXSklfS3BvaVBQeTVEUENEUlpfZV85cU91amZSaFVqS1l4QmljaGZz?oc=5"
         },
         {
           "title": "한수원, 체코원전 시공사 재선정 착수…대우건설 등 6개사 설명회 참석",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "연합뉴스",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Yk03bm5EUzRkd3ZfOHZUeVBHRXdKcEk4MGgtN2stOG9GWElFMWtrZ21Tb2JyeUdJaFZRdUx3ZFd0YTREcDlseW1oV2JJSm5GWnlHNTA4bUpfUWPSAWBBVV95cUxQRWRpdHJOVnhqWVBMZGtlVl9ESXdFT2cwczhIRDRhUkZzek0yejZza1RMOWs2MkQ5V0tySjU4Y2ZjdFVFdEpEWk9mRTVSNlVSX1VfM1U3MDFPYl9zQXZrOHo?oc=5"
         }
       ]
     },
@@ -190,13 +213,15 @@
       "headlines": [
         {
           "title": "JW중외제약 '프렌즈 아이드롭', 대한민국 공공브랜드대상 슬로건 부문 최우수상",
-          "source": "언론사 보도",
-          "date": "2026-12-09"
+          "source": "한국의약통신",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SY29QUFFaNDhoWDl0akZxWVFONGJ5cW8zZ2dNT1RVRWdfdndZV2pjX2hpY042TjY3eHpsM1hkbFRWUE9zR25qa0MtVkFEWDVEOUNoeFRrR1dxV205Mnk5MHdQZ0VTVXVQUzNZ?oc=5"
         },
         {
           "title": "JW중외제약, 에스파 앞세운 인공눈물 광고로 공공브랜드대상 수상",
-          "source": "언론사 보도",
-          "date": "2026-12-09"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zbDJUWldraS1mTWNmNzFjbkxGWEtheVQyanA2TkR0aU9LVUk5ZklQMTRveTBHQ3F4QmxWejNDenl4STJfZmZKZERJZktURGRqdGgwWjUzX1hFdw?oc=5"
         }
       ]
     },
@@ -209,12 +234,14 @@
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항… 하이브리드카 확산 속 AG",
           "source": "언론사 보도",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "urlChecked": true
         },
         {
           "title": "세방전지, 기업가치제고계획",
           "source": "DART 공시",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "urlChecked": true
         }
       ]
     },
@@ -226,13 +253,15 @@
       "headlines": [
         {
           "title": "아바코, 68만5000주 자사주 소각 결정…주주환원 정책 지속",
-          "source": "언론사 보도",
-          "date": "2026-11-23"
+          "source": "매일경제",
+          "date": "2026-11-23",
+          "url": "https://n.news.naver.com/mnews/article/009/0005767684"
         },
         {
           "title": "아바코, 3분기 영업손실 46억원…\"4분기 실적 개선 기대\"",
-          "source": "언론사 보도",
-          "date": "2026-11-06"
+          "source": "전자신문",
+          "date": "2026-11-06",
+          "url": "https://n.news.naver.com/mnews/article/030/0003483209"
         }
       ]
     },
@@ -244,13 +273,15 @@
       "headlines": [
         {
           "title": "[장중수급포착] DN오토모티브, 기관 16일 연속 순매수행진... 주가 +8.90%",
-          "source": "언론사 보도",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbFNjazFfeFp2dHJtUEhkRUxLM0FXSVhrVWk0NEREdmU4SGlNWnZwV3JtTUVwek11T1cwWm5aSWpYNFdOVVJqUUtVZFVPcDlrek0taldTQkdVY1RF?oc=5"
         },
         {
           "title": "(주)디엔오토모티브 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
           "source": "거래소 공시",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "urlChecked": true
         }
       ]
     },
@@ -262,13 +293,15 @@
       "headlines": [
         {
           "title": "[장중수급포착] 휴젤, 외국인 5일 연속 순매수행진... 주가 +1.43%",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "뉴스핌",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96TFdPNlFTZVhDSlo0c2YwY3Vmdmdva2I5YVFhS21GNTN1R3JYaUFDeC1wTFR4V24zenBsMTRwMFhWZnYxVzlNUlZsYzI2SS1nS25TMGt5bmhoWF9C?oc=5"
         },
         {
           "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
-          "source": "언론사 보도",
-          "date": "2026-12-10"
+          "source": "서울경제",
+          "date": "2026-12-10",
+          "url": "https://n.news.naver.com/mnews/article/011/0004691518"
         }
       ]
     }

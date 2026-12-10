@@ -1,0 +1,824 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:54+09:00",
+  "items": [
+    {
+      "id": "w69",
+      "region": "미국",
+      "title": "트럼프, 시진핑 회담 앞두고 중국과의 무역 휴전 연장 방침",
+      "summary": "트럼프 대통령은 미국이 1월 10일 이후에도 중국과의 무역 휴전을 연장하겠다고 밝혔다. 다음 주 시진핑 주석과 회담을 앞두고 불안정한 긴장 완화를 유지하려는 의지다. 두 나라 간 무역 갈등이 다시 격화되는 것을 막으려는 신호로 읽힌다.",
+      "original": "Trump says US will extend China trade truce ahead of Xi meeting",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+      "published": null
+    },
+    {
+      "id": "w63",
+      "region": "미국",
+      "title": "워시 연준 의장, 트럼프 압박에도 또 금리 인상 전망",
+      "summary": "CNBC 연준 서베이 응답자들은 케빈 워시 의장의 통화정책에 C+ 점수를 줬다. 워시 의장은 대통령의 공개 압박에도 불구하고 금리를 올릴 가능성이 높다. 기사는 그가 취임 후 두 번째로 금리를 인상해 트럼프 대통령의 뜻에 반하는 결정을 내리는 셈이라고 분석했다. 피터슨 칼럼도 워시 의장이 월가를 구하러 나서지 않으며 트럼프에게도 호의를 베풀지 않는다고 평가했다.",
+      "original": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "published": "2026-12-10T02:41+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+          "original": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "region": "미국",
+      "title": "연준 기준금리 4~4.25%로 인상…내년 추가 인상 시사",
+      "summary": "연방준비제도(연준)가 기준금리 목표 범위를 4%~4.25%로 올렸다. 연준은 올해 마지막 회의에서 금리를 인상하며 물가가 목표를 웃돌고 있다고 밝혔다. 내년에도 금리가 추가로 오를 수 있다는 신호를 보냈다. 케빈 워시 의장은 물가 상승 억제에 의지가 강하다고 강조했다. 트럼프 대통령은 금리 인상이 “매우 불공정하다”며 인하를 요구해 왔지만, 연준은 이를 따르지 않았다. 성명서에서 달라진 문구도 함께 비교 정리됐다.",
+      "original": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published": "2026-12-10T04:00+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+          "original": "Here is what changed in the new Fed statement"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "original": "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "original": "Fed raises interest rates as Trump demands a cut - here's what it means"
+        }
+      ]
+    },
+    {
+      "id": "w80",
+      "region": "미국",
+      "title": "루비오 “베네수엘라 야당, 미국과 맺은 석유 계약 파기하지 말라”",
+      "summary": "마르코 루비오 국무장관은 베네수엘라 야당이 미국이 협상한 석유 거래를 취소하지 말라고 경고했다. 그는 이를 훼손하면 미국과 문제가 생길 것이라고 밝혔다. 트럼프 행정부는 마두로 정권의 핵심 인사였던 Delcy Rodriguez 임시 대통령과 긴밀히 협력해 왔다.",
+      "original": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+      "published": "2026-12-10T05:26+09:00"
+    },
+    {
+      "id": "w99",
+      "region": "미국",
+      "title": "아마존, 계단을 오르는 배송 로봇 ‘개’ 텍사스에서 시범 운영",
+      "summary": "아마존이 계단을 오를 수 있는 로봇 배송견의 시범 운영을 시작했다. 빨간 눈과 바퀴처럼 움직이는 발을 가졌고, 보도 턱이나 나무뿌리에도 걸리지 않는다고 소개됐다. 인간 배달원과 함께 일할 수 있는 ‘협업형’ 로봇으로, 기존 무인 배송 로봇과 드론을 보완한다.",
+      "original": "Amazon trials step-climbing robot delivery dog in Texas",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+      "published": "2026-12-10T07:39+09:00"
+    },
+    {
+      "id": "w68",
+      "region": "미국",
+      "title": "미 하원, 중국산 차량 수입·판매 금지법 통과…2042년까지",
+      "summary": "미 하원이 중국산 차량의 수입, 판매, 미국 내 생산을 금지하는 법안을 승인했다. 초당적으로 통과된 법안은 중국, 러시아, 이란, 북한산 차량을 최소 2042년까지 금지한다. 상무부에 재량을 주는 예외 조항도 있다. 의원과 자동차 업계는 국가안보와 불공정 무역 관행으로부터 미국 시장을 보호하기 위해 필요하다고 주장했다.",
+      "original": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published": "2026-12-10T08:24+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "미국",
+      "title": "캘리포니아 와인 업계, 무역전쟁과 금주 확산에 타격",
+      "summary": "캘리포니아 와인 생산자 Martha Stoumen은 트럼프 행정부의 무역전쟁이 수출에 즉각적이고 큰 타격을 줬다고 말했다. 2025년 3월 미국 관세에 대응해 캐나다 주정부들이 미국산 와인 판매를 막자 매대에서 병이 사라졌다. 여기에 젊은 층의 금주 확산이 겹치면서 주 와인 판매는 줄고 있다. 다만 규모가 작은 생산자들은 여전히 성장하고 있다.",
+      "original": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T09:00+09:00"
+    },
+    {
+      "id": "w34",
+      "region": "미국",
+      "title": "엔비디아, 젠슨 황 연봉 1달러로 삭감…대규모 벌금 경고",
+      "summary": "엔비디아가 젠슨 황 CEO의 연봉을 1달러로 낮췄다. 회사는 황 CEO가 외도 사실이 드러나 사임했다가 복귀했으며, 사임 당시 1억 8,900만 달러 상당의 주식 보상을 포기했다고 밝혔다. 이 중 한 건은 중국 간첩 혐의를 받는 인물과 관련이 있었다. 엔비디아는 미국 수출규제를 위반했을 경우 대규모 벌금을 물 수 있다고도 경고했다. 황 CEO의 행동을 둘러싸고 여러 건의 조사가 진행 중이다.",
+      "original": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T19:10+09:00"
+    },
+    {
+      "id": "w89",
+      "region": "미국",
+      "title": "뉴욕시장 Mamdani vs 아마존…“비용 급등” 경고는 오해 소지",
+      "summary": "뉴욕시장 Zohran Mamdani가 아마존을 규제하는 법안을 추진하면서 두 대기업과 정치권이 맞붙었다. 칼럼니스트는 아마존이 고객 배송 포장에 비용 급등 경고를 붙이는 방식이 기만적이라고 비판했다. 그는 이 주장이 매우 오해를 부른다고 지적했다. 기사는 Mamdani 시장의 노동자 친화적 행보가 이 갈등의 핵심이라고 짚었다.",
+      "original": "Mamdani is facing off with Amazon – and Amazon is playing dirty | Steven Greenhouse",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
+      "published": "2026-12-10T20:00+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "정크본드 수익률 18% 돌파…CCC 등급 부실 우려 확산",
+      "summary": "CCC 등급 이하 정크본드의 수익률이 18%를 넘어섰다. 신용 스프레드가 벌어지면서 가장 취약한 등급의 채권에 스트레스가 커지고 있다. 올해 정크본드는 사실상 수익을 내지 못했다는 평가가 나온다. 반면 상대적으로 질이 나은 BB 등급 채권은 비교적 견조하다. 금리가 오르면 채권 가격 하락이 이자 수익을 상쇄해 총수익이 마이너스가 될 수 있어, 펀드 투자자는 등급별 노출을 점검할 필요가 있다.",
+      "original": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "published": "2026-12-10T21:42+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "미국",
+      "title": "11월 미국 소매판매 0.2% 증가…성장률 18개월 만의 저점",
+      "summary": "미국 소매판매가 11월 전월 대비 0.2% 늘었지만, 전년 대비 증가율은 3.4%로 18개월 만에 가장 낮았다. 소비 지출은 전반적으로 부진했지만 연말 쇼핑 시즌이 시작되면서 소비자들이 몰렸다. 계절 조정 기준 판매액은 5,628억 달러로 집계됐다. CNBC/NRF 리테일 모니터가 전한 수치다.",
+      "original": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "published": "2026-12-10T21:52+09:00"
+    },
+    {
+      "id": "w35",
+      "region": "미국",
+      "title": "Nscale, 웨스트버지니아 AI 데이터센터 공사 일시 중단",
+      "summary": "엔비디아가 지원하는 런던 기반 AI 데이터센터 기업 Nscale이 미국 웨스트버지니아 데이터센터 공사를 “일시 중단”한다고 밝혔다. 자금 조달 우려 속에 대형 프로젝트가 멈추면서 글로벌 AI 인프라 투자에 대한 불안이 커졌다. 마켓워치는 이 프로젝트와 연계된 앤스로픽과의 약 446억 달러 규모 AI 계약이 흔들리고 있다고 전했다. 파이낸셜타임스는 2,250에이커 규모 캠퍼스의 매각도 이사회가 검토 중이라고 보도했다.",
+      "original": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+      "published": "2026-12-11T00:14+09:00",
+      "also": [
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+          "original": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+          "original": "Nscale board considers selling off flagship West Virginia site"
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "region": "미국",
+      "title": "11월 미국 소비자물가 0.1% 하락…연간 상승률 3.7% 유지",
+      "summary": "미국 11월 소비자물가지수(CPI)가 전월 대비 0.1% 하락했다. 노동통계국(BLS)은 에너지 가격 하락이 물가를 끌어내렸다고 밝혔다. 연간 상승률은 3.7%로 9월과 같은 수준을 유지했다. 식품과 전기요금 등 일부 품목은 오름세를 보였고, 경제학자들은 인공지능 관련 수요가 앞으로도 물가 상승 압력을 줄 것으로 내다봤다. 물가가 여전히 연준 목표를 웃돌아 금리 인상 기대가 이어지고 있다.",
+      "original": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published": "2026-12-11T01:34+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+          "original": "Here's the inflation breakdown for November 2026 — in one chart"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+          "original": "The closely watched CPI inflation report will be released Thursday. Here's what to expect"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+          "original": "US inflation lodged at 3.7% as price rises pulse across American economy"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "original": "US inflation steady at 3.7% - here's what is happening with prices"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "region": "미국",
+      "title": "미 금융당국, 은행 자본규제 체계 현대화 최종 규칙 발표",
+      "summary": "미국 금융당국들이 은행 규제자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규칙을 발표했다. 원문 요약이 짧아 세부 조항은 확인되지 않는다. 은행 자본 규제 변화는 금융 업종 전반의 관심사다.",
+      "original": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published": "2026-12-11T01:45+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "미국",
+      "title": "AI로 인한 신입 일자리 감소, 미 GDP 연 110억 달러 손실 추정",
+      "summary": "AI에 노출된 분야에서 신입 채용이 줄면 미국 GDP가 연간 약 110억 달러 줄 수 있다는 보고서가 나왔다. 이는 Implan의 추정치다. 최근 대졸자들은 더 어려운 고용 시장에 직면해 소득이 낮아질 우려가 크다. 화이트칼라 일자리 감소가 노동시장의 다른 영역까지 위축시킬 수 있다는 분석도 나왔다.",
+      "original": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "published": "2026-12-11T01:51+09:00"
+    },
+    {
+      "id": "w20",
+      "region": "미국",
+      "title": "엔비디아 중국 문제 정리: 기소장으로 본 사건 흐름",
+      "summary": "엔비디아 AI칩이 어디로 흘러갔는지에 대한 의문에서 시작된 사건이 점점 커졌다. 그 답은 싱가포르의 칩 구매업체로 이어졌고, 중국 간첩 혐의를 받는 인물과의 연루설도 나왔다. 워싱턴과 베이징의 정치적 혼란까지 겹치면서 시장과 기술 업계에 충격을 줬다. 기사는 기소장을 따라 사건 전개를 정리했다.",
+      "original": "Nvidia’s China problem: A map through the indictments",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "published": "2026-12-11T02:31+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+          "original": "Megaspeed denies links to man accused of diverting Nvidia chips to China"
+        }
+      ]
+    },
+    {
+      "id": "w90",
+      "region": "미국",
+      "title": "Sullivan, AI 인프라 다음 단계 전력주 4곳 제시",
+      "summary": "CNBC 칼럼니스트 Sullivan은 AI 인프라 투자의 다음 단계에서 주목할 전력 관련주 네 곳을 제시했다. 그는 원유가 2027년 중 배럴당 60달러까지 떨어질 수 있다는 자신의 전망을 다시 설명했다. 이 전망에 동의하지 않는 사람도 많다고 인정했다. 독자 반응을 인용하며 그의 전망을 옹호했다.",
+      "original": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+      "published": "2026-12-11T02:43+09:00"
+    },
+    {
+      "id": "w100",
+      "region": "미국",
+      "title": "어펌, FDIC 승인으로 자체 은행 설립 추진…자금조달 비용 절감 기대",
+      "summary": "후불결제(BNPL) 기업 어펌이 연방예금보험공사(FDIC)로부터 네바다주 산업은행 설립을 위한 예금보험 승인을 받았다. 연준이 금리를 올린 다음 날 나온 소식이다. 예금을 받을 수 있게 되면 대출 자금을 더 싸게 조달할 수 있다는 기대를 받고 있다.",
+      "original": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "published": "2026-12-11T03:22+09:00"
+    },
+    {
+      "id": "w1",
+      "region": "미국",
+      "title": "미국 재정적자 28% 급증…회계연도 두 달 만에 5,866억 달러",
+      "summary": "미국의 재정 적자가 11월에 더 커졌다. 재무부 발표에 따르면 11월 한 달 적자는 1,826억 달러였고, 회계연도 시작 후 누적 적자는 5,866억 달러로 전년보다 28% 늘었다. 적자 규모가 5,000억 달러를 넘어설 만큼 커지면서, 부채 조달 비용이 재정 부담을 키우는 요인으로 지목됐다. 재정 적자 확대는 미국 국채 금리와 재정 정책 전망에 계속 영향을 줄 수 있다.",
+      "original": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "published": "2026-12-11T04:51+09:00"
+    },
+    {
+      "id": "w95",
+      "region": "미국",
+      "title": "아트 바젤 마이애미비치, 최상위 작품 고가·하위 시장 약세",
+      "summary": "아트 바젤 마이애미비치의 판매 실적은 미술 시장의 양극화를 보여줬다. 최상위 작품 가격은 치솟은 반면 하위 시장의 수요는 약해졌다. CNBC의 자산가 뉴스레터 ‘Inside Wealth’에 실린 분석으로, 딜러 자료를 인용했다.",
+      "original": "Art Basel Miami Beach sales signal a top-heavy art market",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+      "published": "2026-12-11T05:00+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "미국",
+      "title": "젠슨 황 “유감” 표명…과거 보안 인가 보유 인정",
+      "summary": "젠슨 황 엔비디아 CEO는 하원 정보위원회의 기밀 청문회에 출석해 자신의 기기를 제대로 보호하지 못했다며 유감을 표명했다. 그는 과거 보안 인가(security clearance)를 보유했던 사실을 처음으로 인정했다. 의원들은 그가 국가안보 기밀에 접근할 수 있었는지 파악하려 하고 있다. 공화당 하원의원들은 청문회 후 그의 답변에 실망했다고 비판했다. 황 CEO는 판단이 부족했다며 사과했다.",
+      "original": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "published": "2026-12-11T05:24+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "original": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+          "original": "Huang apologises for ‘poor judgment’ in intelligence committee testimony"
+        }
+      ]
+    },
+    {
+      "id": "w85",
+      "region": "미국",
+      "title": "나스닥·Cboe, 주식·ETF 토큰화 경쟁 가속",
+      "summary": "나스닥과 Cboe가 주식과 ETF를 블록체인 기반으로 옮기는 토큰화 계획을 잇따라 발표했다. 나스닥은 ‘Latitude ATS’라는 새 거래 플랫폼을 2027년 2분기에 출범할 계획이다. 기존 증권을 블록체인 인프라로 옮기려는 월가의 움직임이 탄력을 받고 있다는 의미다.",
+      "original": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "published": "2026-12-11T05:59+09:00"
+    },
+    {
+      "id": "w74",
+      "region": "미국",
+      "title": "미시간 자동차 산업, 중국·남부 주들의 경쟁에 압박",
+      "summary": "미시간주 자동차 산업이 중국과 미국 남부 주들의 경쟁 심화, 투자 감소, 생산량 하락에 직면해 있다는 보고서가 나왔다. 자동차 옹호 단체가 낸 보고서로, 이 산업은 주 경제의 4분의 1 이상을 차지한다. 보고서는 주가 더 빨리 대응해야 한다고 촉구했다.",
+      "original": "Michigan auto industry under pressure from China, Southern states",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "published": "2026-12-11T06:00+09:00"
+    },
+    {
+      "id": "w70",
+      "region": "미국",
+      "title": "연준 금리 인상 신호에 증시 하락·달러 급등",
+      "summary": "뉴욕 증시 지수가 하락하고 달러가 급등했다. 중앙은행이 차입 비용을 올린 데 이어, 물가 지표가 여전히 높게 나온 데 따른 것이다. 금리 인상 신호가 강해지면서 시장 불안이 커졌다. 마켓워치는 이날이 한 달 넘게 월가에서 가장 나쁜 하루였다고 전했다. 금리 인상이 AI 부채 조달 여건을 옥죄고 있다는 분석도 나왔다.",
+      "original": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "published": "2026-12-11T06:07+09:00",
+      "also": [
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+          "original": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "region": "미국",
+      "title": "엔비디아 AI칩 판매 방식 개편 예고…밀수 차단 목적",
+      "summary": "엔비디아가 해외 시장에 AI 시스템을 공급하는 방식을 바꾸겠다고 밝혔다. 젠슨 황 CEO는 하원 정보위원회에 출석해 회사가 칩 소유권을 유지하고 칩이 어디에서 쓰이는지 모니터링하겠다고 말했다. 불법 유출(diversion)을 막고 국가안보를 지키기 위한 조치라는 설명이다. 황 CEO가 며칠 전 자사 AI칩이 중국으로 밀수된 사실을 인정한 뒤 나온 발언이라 파장이 크다. 같은 사안을 다룬 기사들은 해외 고객에게 칩을 임대하는 방안도 함께 소개했다.",
+      "original": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T06:17+09:00",
+      "also": [
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+          "original": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+          "original": "Nvidia proposes renting its chips to foreign customers to limit smuggling"
+        }
+      ]
+    },
+    {
+      "id": "w77",
+      "region": "미국",
+      "title": "캐터필러, 6월 고점 대비 50% 하락…다우 끌어내려",
+      "summary": "캐터필러 주가가 올해 6월 고점 대비 50% 하락하며 다우지수를 끌어내렸다. 이미 불안한 투자자들에게 추가 충격을 줬다. 기술주에 국한되지 않고 AI 관련 압력이 산업재 기업까지 번지고 있다는 신호로 읽힌다.",
+      "original": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+      "published": "2026-12-11T06:22+09:00"
+    },
+    {
+      "id": "w71",
+      "region": "미국",
+      "title": "엔비디아, 극단적 비관 정점인가…지연된 10-Q에 리스크 확대",
+      "summary": "엔비디아의 지연된 분기보고서(10-Q)에 지배구조와 규제 리스크를 다루는 내용이 대폭 늘었다. 월가 애널리스트들은 이런 문제를 얼마나 관리할 수 있을지를 두고 의견이 갈렸다.",
+      "original": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
+      "published": "2026-12-11T06:24+09:00"
+    },
+    {
+      "id": "w46",
+      "region": "미국",
+      "title": "Hogan Lovells·Cahill 합병 추진…인재 영입 경쟁 속 재편",
+      "summary": "Hogan Lovells와 미국 로펌 Cahill이 합병을 추진한다는 소식이 나왔다. Cahill은 올해 파트너 이탈이 이어지는 등 어려움을 겪었다. 이번 합병은 변호사 채용 경쟁이 로펌 업계를 흔드는 상황과 맞물린다. 파이낸셜타임스가 전한 내용이다.",
+      "original": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
+      "published": "2026-12-11T06:29+09:00"
+    },
+    {
+      "id": "w60",
+      "region": "미국",
+      "title": "미 하원, 국방수권법 표결 부결…대중국 AI칩 수출통제 난항",
+      "summary": "미 하원이 AI칩의 대중국 수출을 막는 조항을 담은 국방수권법(NDAA) 표결에서 197 대 224로 부결시켰다. 엔비디아와 AMD의 AI칩 중국 판매를 막으려는 법안이 난항을 겪게 됐다. 의회가 국방 법안을 통과시키기 어려워진 탓이다. 이에 중국 상무부는 미국이 국방 법안에 기술 통제를 담으면 “대응 조치”를 취하겠다고 경고했다. 의회는 칩 관련 법안을 계속 추진하고 있다.",
+      "original": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "published": "2026-12-11T06:36+09:00",
+      "also": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls",
+          "original": "China threatens ‘countermeasures’ if US passes sweeping new tech controls"
+        },
+        {
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang",
+          "original": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang"
+        }
+      ]
+    },
+    {
+      "id": "w40",
+      "region": "미국",
+      "title": "퇴직계좌 30% 하락에도 버틴 투자자들의 교훈",
+      "summary": "퇴직계좌 잔고가 30% 떨어졌을 때 흔들리지 않았던 투자자들의 사례를 소개한다. 가격이 급락할 때 매도할지 보유할지를 두고 얻은 교훈을 담았다. 원문이 짧아 구체적 수치는 확인되지 않는다.",
+      "original": "These investors didn’t blink when their retirement accounts fell 30%",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "2026-12-11T07:13+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "미국",
+      "title": "401(k)에 사모펀드?…트럼프는 찬성, 버핏은 반대",
+      "summary": "많은 401(k) 퇴직연금 계좌가 이미 헤지펀드, 금, 암호화폐 상품을 제공하고 있다. 하지만 실제로 이를 고르는 가입자는 드물며, 기사는 대부분 그럴 만한 이유가 있다고 짚었다. 트럼프 대통령은 사모펀드를 401(k)에 넣는 데 찬성했고, 워런 버핏은 반대 입장을 밝혔다.",
+      "original": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "published": "2026-12-11T07:26+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "엔비디아, 젠슨 황 복귀 후 시총 약 1조 달러 증발",
+      "summary": "엔비디아 주가가 젠슨 황 CEO의 복귀 이후 쌓은 상승분을 거의 모두 반납했다. 시가총액은 이 기간에 거의 1조 달러 줄었다.",
+      "original": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "published": "2026-12-11T07:41+09:00"
+    },
+    {
+      "id": "w18",
+      "region": "유럽",
+      "title": "ECB 감독이사회 부의장 “AI·암호 기술 위험 대비해야”",
+      "summary": "Frank Elderson ECB 감독이사회 부의장은 AI 기술 발전과 암호 기술에 대한 신흥 위험이 은행 회복력에 미칠 영향을 다뤘다. 그는 현재를 경제, 지정학, 기술 변화가 큰 시기로 규정했다. 은행이 이런 위험에 미리 대비해야 한다는 메시지다.",
+      "original": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "published": "2026-12-10T02:30+09:00"
+    },
+    {
+      "id": "w108",
+      "region": "유럽",
+      "title": "Healey 재무장관 “값싼 에너지 우선”…추가 지원 확답 없어",
+      "summary": "Healey 재무장관은 다음 10년 계획에서 ‘값싼 에너지 우선’ 방침을 내세우며 에너지 가격을 낮출 조치를 담겠다고 밝혔다. 하지만 이번 겨울 치솟는 공과금에 대한 추가 지원은 약속하지 않았다. 인도 무역 방문 중 가계 부담 문제를 언급했다. 그는 에너지 가격 인하를 최우선 목표로 삼겠다고 강조했다.",
+      "original": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "published": "2026-12-10T03:00+09:00"
+    },
+    {
+      "id": "w94",
+      "region": "유럽",
+      "title": "멜로즈 인수 제안, ‘싸게 항복’은 잘못된 매각",
+      "summary": "FTSE 100 편입 기업 멜로즈 인더스트리스는 GKN 에어로스페이스를 보유하고 있다. 미국 사모펀드 2인조의 인수 조건은 강한 실적 전망에 비해 대단히 좋은 가격은 아니라고 가디언 칼럼니스트는 평가했다. ‘사서 개선해 판다’는 전략에서 매각은 가격이 훌륭할 때만 해야 한다는 것이다.",
+      "original": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
+      "published": "2026-12-10T03:53+09:00"
+    },
+    {
+      "id": "w103",
+      "region": "유럽",
+      "title": "Hargreaves Lansdown 사이버 공격…고객 NI 번호 등 유출",
+      "summary": "영국 투자 플랫폼 Hargreaves Lansdown은 제3자의 무단 접근으로 일부 고객 데이터가 빠져나갔다고 밝혔다. 유출된 정보에는 국민보험(NI) 번호가 포함됐다. 회사는 돈과 투자금은 안전하다고 설명했다. 이름과 생년월일 등 다른 개인정보도 일부 접근됐다. 고객들은 제공된 신용·신원 모니터링 서비스에 접속하기 어렵다고 호소하며 불안을 드러냈다.",
+      "original": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T04:19+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+          "original": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack"
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "region": "유럽",
+      "title": "Frank Elderson, 유럽 은행 자본·유동성 양호하나 위험은 여전",
+      "summary": "Frank Elderson ECB 이사는 유럽 은행 시스템이 자본이 충분하고 유동성이 높으며 수익성도 좋다고 평가했다. 하지만 회복력이 있다고 해서 위험에서 완전히 벗어난 것은 아니라고 강조했다. 지정학적 긴장이 성장 둔화, 교역 차질, 시장 변동성을 통해 은행에 영향을 줄 수 있다. 특히 신용 위험을 면밀히 살피고 있다는 입장이다.",
+      "original": "Frank Elderson: Interview with Milano Finanza",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "published": "2026-12-10T16:00+09:00"
+    },
+    {
+      "id": "w84",
+      "region": "유럽",
+      "title": "Burnham 10년 계획에 쏠린 기대…Elliott “실망할 수도”",
+      "summary": "가디언 칼럼니스트 Larry Elliott는 Andy Burnham 총리의 10년 계획에 쏠린 기대가 무너질 수 있다고 우려했다. 제조업 재건은 계획의 핵심 축 가운데 하나로, 긍정적인 진전이라고 평가했다. 다만 실제로 얼마나 진지하게 추진될지는 아직 분명하지 않다고 봤다. EU로 다시 가까워지는 것이 만능 해법은 아니라고 지적했다.",
+      "original": "So many hopes now ride on Andy Burnham’s 10-year plan. I fear they will be dashed | Larry Elliott",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/andy-burnham-10-year-plan-britain-industrial-power-eu",
+      "published": "2026-12-10T16:00+09:00"
+    },
+    {
+      "id": "w58",
+      "region": "유럽",
+      "title": "Nationwide “2027년 영국 주택시장 완만한 회복” 전망",
+      "summary": "영국 최대 주택금융 조합인 Nationwide는 2027년 영국 주택시장이 완만하게 회복해 평균 주택가격이 1% 오를 것으로 전망했다. 높아진 에너지 비용과 주택담보대출 금리가 구매 수요를 억누를 것으로 봤다. 올해 초에는 침체가 이어지다가 이후 점진적인 회복이 나타날 것이라고 밝혔다.",
+      "original": "Modest recovery in UK housing market expected in 2027",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+      "published": "2026-12-10T19:34+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "유럽",
+      "title": "템스워터·캐피타 위기…Burnham 10년 계획에 먹구름",
+      "summary": "영국 정부가 10년 계획을 준비하는 가운데 템스워터와 캐피타 등 민영화 기업의 위기가 불거졌다. Burnham 총리는 노동당 당대회에서 물 산업을 영국 문제의 상징으로 꼽으며, 민영화 이후 요금 인상과 주주 이익을 비판했다. 비평가들은 정책 방향이 사모금융의 이익을 달래기 위한 ‘정치적 편법’이라고 지적한다.",
+      "original": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
+      "published": "2026-12-10T21:17+09:00"
+    },
+    {
+      "id": "w26",
+      "region": "유럽",
+      "title": "로열메일 주6일 배달 의무 조정 가능성…Ofcom 위원장 언급",
+      "summary": "영국 우편 규제기관 Ofcom의 위원장 Sir Ian Cheshire가 로열메일의 주 6일 편지 배달 의무를 바꿔야 할 수도 있다고 밝혔다. 그는 의회 위원회에 보낸 서한에서 보편적 서비스 의무(USO)에 '상당한 변경'이 필요할 수 있다고 적었다. 토요일 배달을 없애려면 법을 고쳐야 할 수도 있다는 의미다. 그는 서비스의 장기적 미래를 위해 현실적 접근이 필요하다고 강조했다.",
+      "original": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T21:48+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
+          "original": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning"
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "region": "유럽",
+      "title": "아이슬란드 슈퍼, 사장 생활비 담당관 임명 직전 전용기 구입",
+      "summary": "영국 슈퍼마켓 체인 아이슬란드(Iceland)가 사장이 정부의 생활비 담당관(cost-of-living champion)으로 임명되기 직전 개인 전용기를 구입한 사실이 알려졌다. 기업 등기 서류에 따르면 항공기의 정가는 4,600만 달러(3,500만 파운드)였다. 이 항공기는 작년 12월 구입됐고 내년 8월까지 인도될 예정이다.",
+      "original": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T23:17+09:00"
+    },
+    {
+      "id": "w17",
+      "region": "유럽",
+      "title": "게이트윅 공항, 두 터미널·두 번째 활주로 확장에 70억 파운드 투자",
+      "summary": "런던 게이트윅 공항이 두 터미널을 모두 확장하고 두 번째 활주로를 운영하는 계획을 발표했다. 총 재개발 투자액은 70억 파운드로 늘었고, 그 절반인 36억 파운드는 2035년까지 비상 활주로를 정식 운항에 쓰는 데 들어간다. 이를 통해 연간 약 10만 편을 추가로 운항할 수 있고, 2041년까지 여객 수를 두 배로 늘리는 것이 목표다. 공항 최고경영자는 역대 최대 규모의 투자라고 설명했다.",
+      "original": "Gatwick announces plan to expand both terminals alongside second runway",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
+      "published": "2026-12-11T00:03+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+          "original": "Gatwick Airport announces £7bn investment"
+        }
+      ]
+    },
+    {
+      "id": "w50",
+      "region": "유럽",
+      "title": "JP모건, 런던 본사로 템스강변 유리 피라미드 빌딩 추진",
+      "summary": "JP모건이 런던 카나리 워프에 새 본사를 세우기 위해 템스강변에 거대한 유리 피라미드 빌딩을 짓는 계획이다. 설계는 Foster + Partners가 맡았다. 높이 265m의 삼각형 파사드를 가진 고층 빌딩으로, 카나리 워프의 다른 고층 빌딩들을 압도할 전망이다. 가디언이 입수한 설계도에 따른 것이다.",
+      "original": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+      "published": "2026-12-11T00:50+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "유럽",
+      "title": "Healey 재무장관, 공공부문 임금 물가 연동 인상 확답 거부",
+      "summary": "John Healey 재무장관은 내년 수백만 명의 공공부문 근로자에게 물가 상승률만큼 임금을 올려줄 수 있을지 확답하지 않았다. 각 부처는 우선순위를 정해 어려운 선택을 해야 한다는 입장이다. 그는 성장 전망치를 웃돌 것이라고 자신하면서도, 재무부가 각 부처에 추가 자금을 주지는 않을 것이라고 확인했다. 긴축 기조 속에서 임금 협상이 쟁점이 될 전망이다.",
+      "original": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "published": "2026-12-11T02:35+09:00"
+    },
+    {
+      "id": "w42",
+      "region": "유럽",
+      "title": "프랑스, 원전 첫 단계에 1,000억 유로 투자…EDF 승인",
+      "summary": "프랑스 국영 전력회사 EDF가 2038년부터 가동을 시작할 원전 6기 가운데 첫 단계 투자를 확정했다. 프랑스 정부는 이 첫 단계에 1,000억 유로(830억 파운드)를 쓸 계획이다. 가디언은 유럽에서 이번 세기 가장 큰 원자력 부흥이라고 평가했다. 지난 20년 사이 가장 야심 찬 원자력 프로그램이 본격화되는 것이다.",
+      "original": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+      "published": "2026-12-11T03:59+09:00"
+    },
+    {
+      "id": "w109",
+      "region": "유럽",
+      "title": "마세라티 회생 계획…중국 제휴·신차 출시·두바이 투자",
+      "summary": "스텔란티스가 부진한 마세라티 브랜드의 회생 계획을 발표했다. 중국 자동차사 JAC와 중국 기술기업과의 장기적 산업·기술 협력이 포함됐다. 2028년 신형 레반테 SUV와 2030년 크로스오버 출시도 계획돼 있다. 두바이에서는 ‘마세라티 아일랜드’라는 독특한 투자 프로젝트도 추진한다.",
+      "original": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+      "published": "2026-12-11T05:17+09:00"
+    },
+    {
+      "id": "w91",
+      "region": "중국",
+      "title": "SMIC, 엔비디아 사태와 수출규제 수혜 기대…투자자 평가 엇갈려",
+      "summary": "중국 반도체 위탁생산 기업 SMIC에 대한 투자 기대가 높아지고 있다. 엔비디아 사태와 미국의 수출 규제로 중국 내 국산 반도체 수요가 늘고 있기 때문이다. 다만 투자자들의 평가는 엇갈린다.",
+      "original": "China's SMIC lifted by Nvidia woes but divides investors",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/china-s-smic-lifted-by-nvidia-woes-but-divides-investors",
+      "published": null
+    },
+    {
+      "id": "w67",
+      "region": "중국",
+      "title": "중국-한국 항공편 좌석 30% 증가…세계 주요 노선 중 최고 성장",
+      "summary": "중국과 한국은 세계에서 가장 빠르게 성장하는 주요 상업 항공 노선 네트워크다. OAG 집계에 따르면 이번 달 양국 간 예정 항공 좌석 수는 전년 대비 30% 늘었다. 양국 관광 교류가 빠르게 늘면서 나타난 현상이다.",
+      "original": "Tourism tailwind: China-South Korea pairing grows fastest among top global flight markets",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377404/tourism-tailwind-china-south-korea-pairing-grows-fastest-among-top-global-flight-markets",
+      "published": "2026-12-10T11:00+09:00"
+    },
+    {
+      "id": "w59",
+      "region": "중국",
+      "title": "CATL 컨소시엄, 인도네시아 서자바 배터리 공장 개소",
+      "summary": "중국 배터리 기업 CATL과 인도네시아 광업 회사가 참여한 컨소시엄이 서자바주에 6억 7,000만 달러 규모의 배터리 셀 공장을 열었다. 인도네시아의 전기차 생산을 늘리고, 중국이 해외 생산 거점을 다변화하려는 목적이다. 두 나라의 합작 공장이다.",
+      "original": "China-Indonesia consortium opens US$670 million EV battery factory in West Java",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377549/china-indonesia-consortium-opens-us670-million-ev-battery-factory-west-java",
+      "published": "2026-12-10T14:59+09:00"
+    },
+    {
+      "id": "w36",
+      "region": "중국",
+      "title": "중국, 2027년 경제 정책 최우선은 내수 확대·고용",
+      "summary": "중국은 중앙경제공작회의를 마치고 2027년 경제 정책의 최우선 과제로 내수 확대를 꼽았다. 국가안보와 경제 발전을 함께 조율한다는 방침도 강조했다. 고용 시장 지원도 주요 과제로 제시됐다. 국영 언론들은 기술 상용화와 외국인 투자자에 대한 시장 개방을 촉구하는 논평을 내놨다. 소비자와 투자자 신뢰를 높이려는 목적이며, 내년 공산당 지도부 개편을 앞둔 시점이기도 하다.",
+      "original": "China focuses on domestic demand, security amid ‘global shifts’ at key meeting",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting",
+      "published": "2026-12-10T19:18+09:00",
+      "also": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377552/what-chinas-economic-playbook-2027-state-media-offer-clues",
+          "original": "What is China’s economic playbook for 2027? State media offer clues"
+        },
+        {
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities",
+          "original": "China says domestic demand, employment are top 2027 priorities"
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "region": "중국",
+      "title": "중국 “WTO 가입 25년”…무역흑자는 정당, 수출통제가 문제",
+      "summary": "중국의 무역 협상 대표인 Li Chenggang 상무부 부부장은 WTO 가입 25주년을 앞두고 기록적인 무역흑자와 산업정책을 옹호했다. 그는 중국이 사고 싶어도 상대국이 팔지 않는다고 주장했다. 일부 국가가 국가안보를 이유로 수출통제를 남용하고 있다고도 비판했다. 한편 DW는 중국의 WTO 가입이 세계 무역을 어떻게 바꿔놨는지 되짚으며, 서방의 전략적 실수였는지를 두고 논쟁을 소개했다.",
+      "original": "‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377615/we-want-buy-yet-they-refuse-sell-china-defends-trade-surplus-25th-wto-anniversary",
+      "published": "2026-12-10T21:00+09:00",
+      "also": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
+          "original": "How China's WTO membership changed global trade forever"
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "region": "중국",
+      "title": "무역흑자 속 위안화 강세 지속…수출 둔화에도 상승 여력",
+      "summary": "위안화가 올해 달러 대비 약 5% 강세를 보였다. 올해 1~11월 중국의 상품 무역흑자가 1.16조 달러에 이르는 등 대규모 흑자가 위안화를 떠받치고 있다. 분석가들은 내년 중국 수출 증가율이 둔화할 것으로 보면서도 위안화에는 아직 절상 여지가 있다고 본다.",
+      "original": "Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
+      "published": "2026-12-10T22:00+09:00"
+    },
+    {
+      "id": "w11",
+      "region": "아시아",
+      "title": "일본, 전기차 추가 중량세 연 4,000엔(약 25달러) 검토",
+      "summary": "일본 정부가 전기차에 부과하는 중량세 추가분의 하한을 연 4,000엔(25달러) 수준으로 정하는 방안을 마무리하고 있다. 제안된 중량세 추가분 중 낮은 구간을 4,000엔으로 설정하는 방식이다. 세부 금액은 아직 확정 전이다.",
+      "original": "Japan eyes new EV tax of about $25 a year",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-of-about-25-a-year",
+      "published": null
+    },
+    {
+      "id": "w21",
+      "region": "아시아",
+      "title": "메르카리, 글로벌 애니메이션 붐 타고 해외 판매 성장 노려",
+      "summary": "일본 온라인 마켓플레이스 메르카리가 애니메이션과 만화의 세계적 인기를 성장 전략으로 삼고 있다. 해외 팬과 일본 내 판매자를 연결하는 방식이다. 일본 콘텐츠의 인기가 중고거래 플랫폼의 해외 사업 기회로 이어지고 있다.",
+      "original": "Japan's online marketplace Mercari rides global anime boom",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/retail/japan-s-online-marketplace-mercari-rides-global-anime-boom",
+      "published": null
+    },
+    {
+      "id": "w30",
+      "region": "아시아",
+      "title": "방글라데시, 프리랜서 호황 겨냥해 규제 완화",
+      "summary": "방글라데시가 프리랜서 호황을 활용하기 위해 행정 규제를 줄이고 있다. 기사는 이커머스 재고와 주문 처리 시스템을 돕는 프리랜서 Naveed Rahman의 사례로 시작한다. 그에게 고객을 찾는 일은 어렵지 않다고 전했다.",
+      "original": "Bangladesh slashes red tape to capitalize on freelancing boom",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/policy-asia/bangladesh-slashes-red-tape-to-capitalize-on-freelancing-boom",
+      "published": null
+    },
+    {
+      "id": "w38",
+      "region": "아시아",
+      "title": "미쓰이부동산, 도쿄에 양자 산업 네트워킹 허브 조성",
+      "summary": "일본 부동산 개발사 미쓰이부동산이 도쿄에 양자(quantum) 산업 허브를 세운다. 연구자와 기업이 교류하며 첨단 기술을 상용화하는 공간이 될 예정이다. 부동산 기업이 신산업 생태계 조성에 나서는 사례다.",
+      "original": "Mitsui Fudosan to launch quantum industry networking hub in Tokyo",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo",
+      "published": null
+    },
+    {
+      "id": "w45",
+      "region": "아시아",
+      "title": "무라타, AI 수요에 맞춰 핵심 전자부품 대규모 투자",
+      "summary": "교토 기반 무라타제작소가 현금흐름을 활용해 주력 전자부품인 소형 콘덴서 생산에 대규모 투자를 한다. 인공지능 수요가 커지면서 내린 결정이다. 소형 부품이 AI 붐 속에서 큰 이익으로 이어지고 있다는 평가다.",
+      "original": "Murata turns tiny capacitors into big profits for latest bet on AI",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai",
+      "published": null
+    },
+    {
+      "id": "w61",
+      "region": "아시아",
+      "title": "일본 아이스크림, 관광객 사이에서 초밥·라멘 제치고 인기",
+      "summary": "미국과 중국 관광객들이 일본에서 가장 먹고 싶어 하는 것은 초밥이나 라멘이 아니라 아이스크림이라는 분석이 나왔다. 소셜미디어를 통해 열광적인 팬층이 생겼다. 일본 식품이 관광 소비 트렌드를 바꾸고 있다는 신호다.",
+      "original": "Japanese ice cream melts hearts of tourists, surpassing sushi and ramen",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/food-beverage/japanese-ice-cream-melts-hearts-of-tourists-surpassing-sushi-and-ramen",
+      "published": null
+    },
+    {
+      "id": "w81",
+      "region": "아시아",
+      "title": "일본 리츠, 해외 매도 끝나고 반등 조짐",
+      "summary": "일본 리츠(REIT)는 올봄 이후 해외 펀드들의 매도 공세에 시달려 왔다. 도쿄증권거래소 데이터는 반등의 시작을 시사한다. 외국인 투자가 회복될 수 있다는 기대를 담은 내용이다.",
+      "original": "Japanese REITs show signs of recapturing global investors",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/japanese-reits-show-signs-of-recapturing-global-investors",
+      "published": null
+    },
+    {
+      "id": "w86",
+      "region": "아시아",
+      "title": "일본, 비상장 기업·비영리단체 실소유자 신고 의무화 추진",
+      "summary": "일본 정부가 비상장 기업과 비영리단체에 실질 소유자의 이름, 주소, 국적 등을 신고하도록 할 방침이다. 금융범죄를 단속하고 경제 안보를 강화하기 위한 조치다.",
+      "original": "Japan poised to tighten money-laundering safeguards at unlisted firms",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/japan-poised-to-tighten-money-laundering-safeguards-at-unlisted-firms",
+      "published": null
+    },
+    {
+      "id": "w101",
+      "region": "아시아",
+      "title": "인도 아삼주, 타타 반도체 공장 앞두고 일본 공급망 투자 유치",
+      "summary": "인도 아삼주가 타타 그룹의 반도체 공장 가동을 앞두고 일본 기업의 공급망 투자를 유치하려 하고 있다. 주 총리가 닛케이와의 인터뷰에서 밝힌 내용이다.",
+      "original": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start",
+      "published": null
+    },
+    {
+      "id": "w105",
+      "region": "아시아",
+      "title": "파나소닉, 엔비디아 협력과 배터리 생산능력으로 AI 데이터센터 수혜",
+      "summary": "파나소닉홀딩스가 인공지능(AI) 데이터센터 붐의 수혜를 입고 있다. 그룹사들이 기존 배터리 생산 능력과 엔비디아 같은 핵심 업체와의 관계를 활용하고 있다는 내용이다.",
+      "original": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
+      "published": null
+    },
+    {
+      "id": "w43",
+      "region": "글로벌",
+      "title": "연말 보너스는 여행에…중국만 외식 선호 (Bain 조사)",
+      "summary": "Bain & Company가 아시아·유럽·미주 16,000명을 대상으로 한 조사에서 일회성 보너스를 어디에 쓸지 물었다. 대부분 지역에서 여행이 1순위로 꼽혔다. 중국만 외식을 가장 선호하는 것으로 나타났다. 연말 보너스 시즌을 앞둔 소비 트렌드 조사다.",
+      "original": "Eating out or travel? Most people prefer to spend on travel – except in China: Bain",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/china-business/article/3377509/eating-out-or-travel-most-people-prefer-spend-travel-except-china-bain",
+      "published": "2026-12-10T19:00+09:00"
+    },
+    {
+      "id": "w106",
+      "region": "글로벌",
+      "title": "크렘린, 선택지가 줄고 있다 (FT)",
+      "summary": "푸틴 대통령은 트럼프 대통령과의 관계 덕분에 우크라이나에 대한 미국의 압박을 확보했을 수 있다. 하지만 지속 가능한 경제적 숨통은 얻지 못했다는 것이 FT의 분석이다. 러시아 경제가 대안을 잃어가고 있다는 진단이다.",
+      "original": "The Kremlin is running out of options",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/43521079-4caa-437e-847c-035d1f059f5e",
+      "published": "2026-12-11T02:26+09:00"
+    },
+    {
+      "id": "w102",
+      "region": "글로벌",
+      "title": "영국은 주택 건설을 채산성 없게 만들고 있다 (FT)",
+      "summary": "FT는 영국 건설 산업이 누적된 세금과 규제 부담으로 흔들리고 있다고 지적했다. 이 때문에 주택 건설의 채산성이 떨어지고 있다는 주장이다.",
+      "original": "Britain is making housebuilding unviable",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9f44f524-8f40-43dc-b05d-025566555309?syn-25a6b1a6=1",
+      "published": "2026-12-11T02:36+09:00"
+    },
+    {
+      "id": "w97",
+      "region": "글로벌",
+      "title": "트럼프의 표적 관세가 필요한 이유 (FT 칼럼)",
+      "summary": "FT 칼럼은 중국만 산업정책 전략을 쓰는 것이 아니라며, 시스템을 왜곡하는 행위에 대응할 필요가 있다고 주장한다. 트럼프 행정부의 표적 관세가 그 대응책이라는 논리다. 원문 본문이 짧아 세부 논거는 확인되지 않는다.",
+      "original": "Why Trump’s targeted tariffs are needed",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
+      "published": "2026-12-11T03:49+09:00"
+    }
+  ]
+}

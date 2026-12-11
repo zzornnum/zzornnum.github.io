@@ -12,22 +12,26 @@
         {
           "title": "11일, 기관 거래소에서 SK하이닉스(-8.12%), 삼성전자(-5.89%) 등 순매도",
           "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "\"또 다시 악재\"…엔스케일 공사 중단에 반도체株 급락",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "이투데이",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JNndZZUdXN1E2NGduSFlQUU5CZ3NPVzJOT2tQS1dtYnJraFZ0S2pwSEcwVGFjck55TGlZRUFxSldhSHRiUDgxcVpObml4V3RGMjJ6bQ?oc=5"
         },
         {
           "title": "최태원 \"AI 에이전트 트래픽 연말엔 최대 100배…메모리 수요 견조할 것\"",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "마켓잉크",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MRlVNVi1Kc2N6V0N1d19Hc2drbE5FT1NMMmRCOWhqMWQxUWZtbHg1UXJHR3NNaE9sOTFhOXRWRmNPOGh6UkJucmNQMWhLSG5nMjJfYl81ZDRMUzJUbzBGZC1TaktReFpHeHFoajZEUQ?oc=5"
         },
         {
           "title": "SK하이닉스, 말레이시아에 '범용 메모리 후공정' 새 둥지…탈중국 공급망 다변화",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "헬스케어N",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WMnhRWVRabFRyYVlmbmJIczljWFJQUmZnOTRXUURkTkdQSEhFOExRaVdSOUo2MmVyZWdEMVdjaDZWV0hqYjhvNjhWMHZkN3JKWjY2M0otQWItWnJVNHZySWpIb2U0bktzR0Z0bjZCSXFVMWRH?oc=5"
         }
       ]
     },
@@ -40,12 +44,14 @@
         {
           "title": "11일, 기관 거래소에서 SK하이닉스(-8.12%), 삼성전자(-5.89%) 등 순매도",
           "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "패닉셀 받아낼 자사주 매입도 끝물…“다시 5000 지지선 시험대”",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "서울경제",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ET190SzRrenFaQ0hrTXpwdTFBUG9rVkhRRG1hQXRsdTJlTHNLZ01HQXhVUFJzeWI2N2ZDaHlaR1dYV1A3Mk9kd1c4U21rSVUwYmfSAVNBVV95cUxPTDVidHNZcUlLZVFxN2sxZkcyczlqMkVhY1JieFhUUllpSms3cHJVTldrUFZ4MVZwU1VWeDFTYUdjVVE2TjlybnBRT0g3Z2c3dUhWaw?oc=5"
         }
       ]
     },
@@ -57,18 +63,21 @@
       "headlines": [
         {
           "title": "메리츠금융그룹, 한정원 부사장 승진…정기 임원 18명 인사",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "아시아경제",
+          "date": "2026-12-11",
+          "url": "https://n.news.naver.com/mnews/article/277/0005855301"
         },
         {
           "title": "증권사 해외부동산 투자 잔액 7.3조…만기 펀드 손실이 연말 실적 변수",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "인베스트조선",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGRGcjJYdjZBa1h2d1hLR0J4QU9SUzFRdXpZVUJ2QW1GSURXcGY0cTlLd01FNmFOR09wdDJyamdNMWhJM0prT3BaTFcwUzdoMEZtbllaNmtPcFRhOFloQURHdVBTREFXUUNsUmhSSnc2OG9zQUV4dURIc0pzQ19BTXlYZw?oc=5"
         },
         {
           "title": "국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "인베스트조선",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVU5penJQaFJaUmV0WjJTaFVWZzlJZ0ZoMHJfUXpLYnBmMGMwMmVVcERFcDF3R0Z3aDEzcnU2UVZ3R0lWQWxkWlFTQWpYQTU0ZUFpaVJWdncxS2lPb1l2Q2JjczBFekhKSlRyUEhzWWJ4c1l3UGVoZmhJWERPNlI0ZnZsaw?oc=5"
         }
       ]
     },
@@ -81,17 +90,20 @@
         {
           "title": "한화갤러리아, 파이브가이즈 350억에 매각",
           "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "한화오션, 록히드마틴과 그리스 차세대 잠수함 사업 진출 추진",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "뉴스핌",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrX3NWZ2dCVXpJSm9RUnZaQnZpOXF0R21XalZuZXFHMHgxNEFfMF8tTFRpanhZVGlJbC1ZLUIwLW5aUXJFd1Y2WE1reUM0ZzQwYVBHd1lXMmMySURP?oc=5"
         },
         {
           "title": "자동차 부품 기술로 美 방산시장 공략…코렌스, 한화에어로와 맞손",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "헤럴드경제",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ejVicFlTcnlUZU9LOWlDeXM1WWpkMUJjQTVKZXVRNUNpRXZaRWM1bTBhRGRDYW1MSTRaSHpzaW12NFNQcXptWV95UW5hUTZpbDliMGNn?oc=5"
         }
       ]
     },
@@ -104,12 +116,14 @@
         {
           "title": "한화머시너리앤서비스홀딩스 주식회사 유상증자결정(자회사의 주요경영사항)",
           "source": "DART 공시",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "한화모멘텀, 700억원 주주배정 유상증자 결정",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "연합뉴스",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
         }
       ]
     },
@@ -122,17 +136,20 @@
         {
           "title": "한솔아이원스(주) (정정)유상증자결정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "한솔아이원스(주) 유상증자1차발행가액결정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "한솔아이원스(주) 권리락(유상증자)",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         }
       ]
     },
@@ -144,18 +161,21 @@
       "headlines": [
         {
           "title": "DL이앤씨 노조 “회장 차 사고, 직원 명의로 처리”…갑질 제보 46건 공개",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "헤럴드경제",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MGRyc3RXdEVCZVFyLW5MbFA4WE5samtMaDRUY1hxQ2xhR0NQYWR5bVdOQnhhRTZGOU54VDgtMFlDYTRSUVBhVjh2eERyN2x4RU5DQzJ3?oc=5"
         },
         {
           "title": "DL이앤씨 재발 방지책 내놨지만…노조 “기업문화 전면 쇄신해야” [종합]",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "이투데이",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wcmhNVTU4bmRnVnI1bVlhZzhVd0xOd3VfMDktVHZGeEJ5c0kzd1pVdHhwRDl3QXRKWlVySG9ORUZNWWdpUlNFdHlvNHNmUXRFTjZVbg?oc=5"
         },
         {
           "title": "박상신 DL이앤씨 대표, 심야 소집 논란 사과",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "한국경제",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tLUJqZG1RTWpBWXREU3NBVlZzcW9WbzVUNGdYcC1JcHB6X0dYMFJEWU12eHUwcUo1X3VPNFQ1bUhzZW4yZC1kWTVfai16cXpRVmctY2NoY0VXZw?oc=5"
         }
       ]
     },
@@ -167,8 +187,9 @@
       "headlines": [
         {
           "title": "원가는 뛰고 약가는 제자리…JW중외제약, 분만 필수약 공급중단 예고",
-          "source": "KIS 뉴스",
-          "date": "2026-12-11"
+          "source": "메디컬투데이",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8teWFDNkc1Slg5dl9TVUl2UTZLNVRwb3k4Q1Bhc2EwRkFiQ2NhZ2dqTkl1WGIyc19kMTM2bUlSWlNJcFRXb3dSbWtSUjBJcVVoMUVaRW93Vnduc2JaQ1hUM0E2LW1kMENmUmdjOA?oc=5"
         }
       ]
     },
@@ -181,12 +202,14 @@
         {
           "title": "(주)E1 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]E1, '중동 영향은 3분기를 끝으로 해소' 목표가 145,000원 - 하나증권",
-          "source": "KIS 뉴스",
-          "date": "2026-12-08"
+          "source": "뉴스핌",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIVTAtU0FxYmZ3RktZZ3M4RFdSTEctOFAteEdfX2pKOW5DLU94NkQ3aEJFbnZ1MjBkRjR3b0h1YXdDMzhQS3ZnZHJDY3VXMVpuLXZtZ1ZuazBCOWdv?oc=5"
         }
       ]
     },
@@ -199,7 +222,8 @@
         {
           "title": "(주)서한 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         }
       ]
     },
@@ -212,7 +236,8 @@
         {
           "title": "(주)휴메딕스 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         }
       ]
     },
@@ -225,12 +250,14 @@
         {
           "title": "(주)바텍 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]바텍, '3Q26 Review: 영업이익 +25.5% YoY' 목표가 28,000원 - LS증권",
-          "source": "KIS 뉴스",
-          "date": "2026-11-12"
+          "source": "뉴스핌",
+          "date": "2026-11-12",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43UnM0M0ZoczNxT1piYVBKNThIU1EySVVjR2t1Vlk3Vjd5Sjd4a2F4bFBuU2VlZEtraG1SblJDRUJacnliVG9CY0NCaWpyM0pRdllBYkhhSFM1T1pL?oc=5"
         }
       ]
     }

@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:54+09:00",
+  "items": [
+    {
+      "id": "w58",
+      "region": "미국",
+      "title": "미 상무부, 배터리 수입 안보 조사…중국·아시아 공급사 압박",
+      "summary": "미 상무부가 수입 배터리와 부품이 국가안보에 미치는 영향을 조사한다고 금요일 발표했다. 중국과 다른 아시아 공급업체를 겨냥한 새로운 경고로 해석된다. 조사 결과에 따라 관세 등 새로운 무역 조치로 이어질 수 있다는 우려가 제기된다.",
+      "original": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+      "published": null
+    },
+    {
+      "id": "w94",
+      "region": "미국",
+      "title": "닛산, 미국 공장 3곳에 14억 달러 투자…하이브리드 증산",
+      "summary": "닛산이 미국 내 공장 3곳에 총 14억 달러를 투자해 하이브리드 등 신모델 생산을 늘린다고 금요일 발표했다. 미국 현지 생산을 키워 신차 라인업을 강화하겠다는 전략이다.",
+      "original": "Nissan to invest $1.4bn to expand production in 3 US plants",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants",
+      "published": null
+    },
+    {
+      "id": "w93",
+      "region": "미국",
+      "title": "코어위브 공포는 과장됐다는 분석",
+      "summary": "CNBC 기고자 마이크 코우는 AI 클라우드 기업 코어위브(CoreWeave)를 둘러싼 공포가 과장됐다고 주장했다. 기사는 과도한 부채, 순환형 자금 조달, 막대한 자본지출, 담보 자산의 내용연수 문제 등을 우려 요인으로 짚었다. 옵션 시장은 가까운 시일 내 재정 파국을 가격에 반영하고 있다는 것이다. 다만 저자는 향후 몇 주간의 생존 문제는 과하게 걱정할 필요가 없다고 봤다. 주가는 2025년 3월 상장 가격인 40달러 근처까지 회복했지만, 회사는 상장 당시보다 부채가 크게 늘었다.",
+      "original": "The CoreWeave panic is overdone. Here's why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+      "published": "2026-12-12T02:21+09:00"
+    },
+    {
+      "id": "w51",
+      "region": "미국",
+      "title": "머스크, 데이터센터 소음 민원에 64피트 장벽 건설",
+      "summary": "일론 머스크가 소음 민원을 줄이기 위해 데이터센터 캠퍼스 둘레에 높이 64피트의 벽을 세우고 있다고 WSJ이 보도했다. 해당 시설은 스페이스X 산하 AI 부문이 운영하는 데이터센터로, 테네시주 멤피스와 미시시피주 사우스해븐에 걸쳐 600에이커 이상 규모다. 주민들은 데이터센터 소음으로 생활이 방해받는다고 불만을 제기해 왔다. AI 인프라 확장이 지역 사회와 마찰을 빚는 사례로 주목된다.",
+      "original": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+      "published": "2026-12-12T02:36+09:00"
+    },
+    {
+      "id": "w92",
+      "region": "미국",
+      "title": "연방 대마 파생제품 금지 발효…THC 젤리·음료 업계 타격",
+      "summary": "금요일 발효된 연방 금지 조치로 THC 함량이 높은 대마 파생제품, 즉 젤리와 음료 같은 제품의 판매가 불법이 됐다. THC는 대마에 들어 있는 취하게 하는 성분이다. 관련 업계는 마지막 순간 법적 대응에 나섰지만 실패했다. 이 금지는 2018년 농업법이 허용한 허점을 막으려는 의회의 노력의 결과다. 급성장 중이던 THC 음료·식품 산업에는 큰 타격이 될 것으로 보인다.",
+      "original": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+      "published": "2026-12-12T02:42+09:00"
+    },
+    {
+      "id": "w97",
+      "region": "미국",
+      "title": "리사 쿡 변호인 “법무부 역할 문제”…청문회 앞두고 반발",
+      "summary": "연준 이사 리사 쿡의 변호인 애비 로웰이 새 서한을 통해 법무부(DOJ)의 역할에 강하게 문제를 제기했다. 트럼프 대통령의 위원회가 쿡의 주택담보대출 사기 의혹을 조사하면서 월요일 아침 백악관에서 청문회를 열 예정이다. 로웰은 케빈 해싯 국가경제위원장이 청문회에서 법무부가 증거를 제시할 것이라고 한 발언을 문제 삼았다. 해싯은 블룸버그 인터뷰에서 절차가 투명하고 공정하다고 말했다. 연준 이사 관련 사안이라 금융시장도 주시할 수 있다.",
+      "original": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+      "published": "2026-12-12T02:46+09:00"
+    },
+    {
+      "id": "w81",
+      "region": "미국",
+      "title": "오픈AI, GPT-6.3 Astra 공개…전작 불만 보완",
+      "summary": "오픈AI가 GPT-6.2 Astra에 대한 사용자 실망이 이어진 지 약 한 달 만에 새 모델 GPT-6.3 Astra를 공개했다. 회사는 코딩, 전문 업무, 시각 디자인에 강하며 이전 버전의 주요 불만이었던 협업 능력을 개선했다고 설명했다. 이번 모델은 처음으로 소리와 움직임을 직접 인식해 오디오, 음성, 행동을 함께 이해할 수 있다. 샘 올트먼 CEO는 6.2에서 사람들이 싫어한 부분이 분명 있었다고 기자들에게 말했다.",
+      "original": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "published": "2026-12-12T04:00+09:00"
+    },
+    {
+      "id": "w89",
+      "region": "미국",
+      "title": "굴즈비 “물가 악화”…월러 “추가 금리 인상 필요”",
+      "summary": "시카고 연은의 오스탄 굴즈비 총재는 금요일 물가 상승 압력이 일부 핵심 분야에서 더 나빠지고 있다고 우려했다. 그는 쉽게 사라지지 않는 서비스 물가가 불안하다며 인플레이션 진전은 멈춰 섰다고 말했다. 인공지능 인프라 투자와 관련된 항목도 우려 대상으로 꼽았다. 연준 이사 크리스토퍼 월러는 물가 압력에 맞서 추가 금리 인상을 주장했다. 연방공개시장위원회(FOMC)는 이틀 전 만장일치로 기준금리를 4~4.25%로 0.25%포인트 올렸고, 9월 이후 두 번째 인상이다.",
+      "original": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published": "2026-12-12T04:52+09:00"
+    },
+    {
+      "id": "w73",
+      "region": "미국",
+      "title": "조용한 금요일 증시, VIX 급등에 대규모 콜옵션 베팅",
+      "summary": "S&P 500이 0.3% 오른 평온한 금요일 장에서 한 트레이더가 변동성지수(VIX) 급등에 베팅하는 대규모 콜옵션을 샀다. 행사가 160, 2월 17일 만기 옵션을 1만 5,000~2만 계약, 평균 약 14센트에 매수했고 금액은 22만 달러가 넘었다. VIX는 금융위기 당시 장중 최고치가 89였는데, 이 거래는 그보다 극단적인 공포를 대비하는 헤지로 보인다. 거래소 플로어에서는 이 옵션이 현실화되면 '아마겟돈'이라는 반응이 나왔다. 이날 하루 옵션 포지션 중 여섯 번째로 큰 규모였다.",
+      "original": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+      "published": "2026-12-12T05:15+09:00"
+    },
+    {
+      "id": "w1",
+      "region": "미국",
+      "title": "공직자 주식 보유 금지, 미국 유권자 최우선 과제로 부상",
+      "summary": "미국 유권자들이 다음 의회의 최우선 과제로 꼽은 것은 정부 공직자의 민간 기업 주식 보유를 금지하는 일이었다. CNBC 올아메리카 경제 조사에 따르면 등록 유권자의 48%가 이를 최우선 과제로 선택했다. 이는 경제 성장(46%), 물가를 낮추는 것(42%), 이란 전쟁 종식(41%)보다 높은 수치다. 조사는 12월 4~8일 전국 등록 유권자 1,000명을 대상으로 했고 오차 범위는 ±3.1%포인트다. 부패 우려가 커지면서 공직자 이해충돌 규제가 정치권의 핵심 의제로 올라갈 수 있다는 점에서 투자자들도 지켜볼 만하다.",
+      "original": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "published": "2026-12-12T05:37+09:00"
+    },
+    {
+      "id": "w52",
+      "region": "미국",
+      "title": "401(k) 운용사 프린서펄 장애…기업 직원들 서비스 차질",
+      "summary": "미국 대형 401(k) 운용사 프린서펄 파이낸셜 그룹의 다일 장애로 아메리칸익스프레스와 맥코믹 등 기업들이 직원들에게 서비스 차질을 알렸다. 회사는 12월 2일 '의심스러운 활동'을 발견한 뒤 일부 백엔드 시스템을 차단했고, 다음 날 고객 대면 시스템도 예방 차원에서 중단했다. 디애나 스트레이블 회장 겸 CEO는 은퇴 자산은 계속 투자 상태이며 콜센터는 열려 있다고 밝혔다. 연금과 연금보험의 자동 전자결제는 복구됐지만 많은 고객이 여전히 접속을 기다리고 있다.",
+      "original": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "published": "2026-12-12T06:41+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+          "original": "Principal outage: What to know as millions of customers can’t access 401(k)s"
+        }
+      ]
+    },
+    {
+      "id": "w69",
+      "region": "미국",
+      "title": "FDA, 릴리의 Foundayo 제2형 당뇨 치료제 승인",
+      "summary": "미국 식품의약국(FDA)이 일라이 릴리의 GLP-1 알약 Foundayo를 2형 당뇨병 치료제로 승인했다. 이 약은 4월 체중 관리용으로 먼저 허가받았으며, 비만 치료용 경구 GLP-1 제제로는 노보 노디스크 제품에 이어 미국에서 두 번째다. 이번 승인으로 환자 범위가 크게 넓어져 처방 확대에 도움이 될 것으로 보인다. 릴리의 켄 커스터 사장은 비만과 당뇨 모두 큰 기회라면서, 당뇨 쪽 수요가 전체의 절반 정도가 될 수 있다고 말했다.",
+      "original": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "published": "2026-12-12T06:43+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "미국",
+      "title": "트럼프의 황 복귀 개입 논란…엔비디아 실적 지연에 압박",
+      "summary": "트럼프 대통령이 젠슨 황의 엔비디아 CEO 복귀를 주도했다고 밝힌 지 18일이 지났고, 이 주장은 워싱턴에서 더 강한 검증을 받고 있다. 엔비디아 주가는 올해 최저치에 가깝고 10월 고점 대비 47% 떨어진 상태다. 회사는 분기 보고서 제출을 늦췄고, 황 CEO는 하원 정보위원회의 비공개 질의를 받았다. 맥신 워터스 하원의원은 회사와 CEO, 백악관을 대상으로 추가 조사를 요구했다. 투자자 입장에서는 정치 리스크와 지배구조 문제가 함께 얽히는 상황이 부담이 될 수 있다.",
+      "original": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "published": "2026-12-12T07:29+09:00"
+    },
+    {
+      "id": "w85",
+      "region": "미국",
+      "title": "넷플릭스, 2030·2034 월드컵 미국 중계권 확보…약 38억 달러",
+      "summary": "넷플릭스가 2030년과 2034년 남자 월드컵의 미국 방송 중계권을 확보했다. 아마존과 폭스·유니비전 연합의 입찰을 제치고 약 38억 달러를 낸 것으로 알려졌다. 넷플릭스는 이미 2027년과 2031년 여자 월드컵 미국 중계권을 갖고 있어 월드컵 콘텐츠를 더 넓히게 됐다. 모든 경기는 모든 구독 요금제에서 볼 수 있으며, 영어와 스페인어 중계권을 함께 확보했다. 스포츠 중계권 경쟁이 스트리밍 업계의 가입자 확보 전략을 바꿀 수 있다는 점에서 의미가 크다.",
+      "original": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "published": "2026-12-12T08:39+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "미국",
+      "title": "미국 소비자, 기술 장애에 사재기·항공편 취소",
+      "summary": "몇 주째 이어진 컴퓨터 장애 사태로 미국 소비자들이 물건을 쟁여 두고 항공편을 취소하고 있다. 기업들은 사재기와 여행 취소가 늘었다고 보고했다. 기술 장애가 소비와 여행 수요에 단기적인 충격을 주고 있다.",
+      "original": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "published": "2026-12-12T20:00+09:00"
+    },
+    {
+      "id": "w54",
+      "region": "미국",
+      "title": "코투 공동대표 사임…1,000억 달러 헤지펀드 개편",
+      "summary": "1,000억 달러 규모 헤지펀드 코투(Coatue)의 공동대표 피터 월리스가 떠나면서 조직 개편이 촉발됐다. 월리스는 블랙스톤에서 거의 30년간 일한 뒤 필리프 라퐁이 이끄는 그룹에 합류했었다. 대형 헤지펀드의 핵심 인력 이탈은 운용 전략과 자금 흐름에 영향을 줄 수 있어 주목된다.",
+      "original": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+      "published": "2026-12-12T20:00+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "기관 자금, 칼시 예측시장에 대형 블록 거래 몰려",
+      "summary": "CNBC 분석에 따르면 예측시장 플랫폼 칼시(Kalshi)에서 기관투자자들이 선거, 유가, 스포츠 경기에 연동된 계약에 수백만 달러 규모의 거래를 하고 있다. 텍사스 주지사 선거 결과가 발표되기 한 시간도 안 된 시점에 기관 거래 5건, 총 200만 달러가 현직 그렉 애벗의 당선에 걸렸다. 블록 거래는 공개 시장 밖에서 가격 변동을 피하려고 사적으로 체결되는 대규모 거래를 뜻한다. 애벗은 결국 민주당 지나 히노호사에게 패했다. 기관들이 사건 위험을 헤지하는 수단으로 예측시장을 쓰고 있다는 점은 이 시장이 금융 상품으로 자리 잡아가는 흐름을 보여준다.",
+      "original": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "published": "2026-12-13T01:28+09:00"
+    },
+    {
+      "id": "w25",
+      "region": "미국",
+      "title": "강세장 후반 신호…연준 금리 딜레마 경고",
+      "summary": "얀 헨더슨 인베스터스의 마이클 콘토풀로스는 강세장이 경기 후기 국면의 모습을 보이고 있다고 진단했다. 그는 기업 이익 증가율이 고점에서 꺾여 내년에는 둔화할 것이라고 말했다. 당장 공포에 떨 상황은 아니지만, 같은 시기 연준이 금리를 올려야 할 수 있어 딜레마에 빠질 수 있다고 경고했다. 연준은 올해 두 번째로 기준금리를 0.25%포인트 올린 상태다. 콘토풀로스는 그래도 물가를 잡기에는 금리가 여전히 낮을 수 있다고 봤다.",
+      "original": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "published": "2026-12-13T03:00+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "미국",
+      "title": "이란 전쟁에 가구당 2,340달러 부담…연준 금리 인상 악재",
+      "summary": "마켓워치는 이란 전쟁이 미국 가구마다 2,340달러의 부담을 주고 있다고 분석했다. 주유소, 식료품점 등 거의 모든 곳에서 전쟁 이후 물가 상승을 체감하고 있다. 여기에 연준의 금리 인상이 상황을 더 악화시킬 수 있다는 우려가 나온다.",
+      "original": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published": "2026-12-13T04:50+09:00"
+    },
+    {
+      "id": "w7",
+      "region": "미국",
+      "title": "트럼프, G20서 베트남과 무역협정 서명…시진핑과도 회동",
+      "summary": "트럼프 대통령은 플로리다에서 열리는 2026 G20 정상회의 기간 월요일 베트남과 무역협정에 서명할 것으로 예상된다. 백악관은 토요일 발표한 일정에서 트럼프 대통령이 정상들을 맞이하고 성장과 규제 완화를 주제로 논의를 이끈다고 밝혔다. 협정의 세부 내용은 아직 공개되지 않았다. 시진핑 국가주석과의 회동은 화요일 저녁 마이애미 인근 골프장에서 만찬 형식으로 열리며, 올해 네 번째 대면 회담이다. 미·중 긴장이 높아진 가운데 열리는 만남이라 무역 관계의 방향이 주목된다.",
+      "original": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "published": "2026-12-13T05:28+09:00"
+    },
+    {
+      "id": "w20",
+      "region": "미국",
+      "title": "트럼프, 셧다운 막는 임시 예산안 서명",
+      "summary": "트럼프 대통령이 토요일 정부 셧다운을 막기 위한 임시 예산안에 서명했다. 이 법은 입법부, 군사건설, 재향군인부 예산에 2027 회계연도 전체 예산을 배정하고, 나머지 대부분 연방기관에는 3월 19일까지 임시 자금을 지원한다. 올해 발생할 수 있었던 세 번째 부분 또는 전면 셧다운을 피한 셈이다. 민주당 상원의원들이 공화당 존 튠 원내대표의 광범위한 '셸 법안'을 막으면서 임시 법안으로 방향을 틀었다. 이란 전쟁과 농업·식품 프로그램을 둘러싼 대립은 계속되고 있어 재차 셧다운 우려가 남아 있다.",
+      "original": "Trump signs funding bill to avoid government shutdown",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "published": "2026-12-13T07:01+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+          "original": "US Senate averts shutdown by passing short-term funding bill"
+        }
+      ]
+    },
+    {
+      "id": "w74",
+      "region": "유럽",
+      "title": "EU 전기차 인센티브 제외 시 도요타 배출규제 벌금 위험",
+      "summary": "EU의 새 전기차 지원 계획이 일본 자동차 업체, 특히 도요타를 배출 목표 위반 위험에 빠뜨릴 수 있다는 지적이 나왔다. 이 위험은 이르면 2030년부터 현실화될 수 있다. 인센티브에서 빠질 경우 배출규제 벌금을 물 수 있다는 의미다.",
+      "original": "Toyota risks emissions fines if excluded from EU incentives for EVs",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs",
+      "published": null
+    },
+    {
+      "id": "w84",
+      "region": "유럽",
+      "title": "힐리 재무장관, 이란 전쟁 틈타 이익 낸 주유소에 인하 지시",
+      "summary": "존 힐리 재무장관은 이란 전쟁으로 추가 이익을 낸 주유소 업체들에 휘발유 가격을 내리라고 지시했다. 경쟁시장청(CMA) 보고서는 일부 업체가 도매 가격 하락을 주유소 가격에 빠르게 반영하지 않았다고 지적했다. 슈퍼마켓의 휘발유 마진은 지난해 리터당 9.8펜스에서 올해 1~9월 11.1펜스로 늘었고, 기타 업체는 12.6펜스에서 13.4펜스로 늘었다. CMA는 의도적인 가격 착취 증거는 찾지 못했지만, 소비자가 시장 혼란의 부담을 떠안았다고 밝혔다. 힐리 장관은 업체들을 불러 경고할 방침이다.",
+      "original": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
+      "published": "2026-12-12T03:00+09:00"
+    },
+    {
+      "id": "w35",
+      "region": "유럽",
+      "title": "버넘 총리 “10년 계획, 다음 총선 전 체감 혜택 주겠다”",
+      "summary": "앤디 버넘 영국 총리는 10년 계획이 다음 총선 전에 서민들에게 '체감할 수 있는 혜택'을 줄 것이라고 약속했다. 생활비 지원을 늘려 단기적으로도 의미 있는 변화를 만들겠다는 것이다. 다음 주 발표될 계획에 앞서 나온 발언으로, 단기 효과가 실제로 가능한지에 대해서는 회의론도 있다. 방송 BBC의 재원 방안과 아동의 인공지능 사용 규제도 정부가 정리 중인 현안으로 소개됐다.",
+      "original": "Burnham promises ‘profound’ change in 10-year plan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "published": "2026-12-12T05:00+09:00"
+    },
+    {
+      "id": "w67",
+      "region": "유럽",
+      "title": "영국 의원 연금기금, 블랙록 주식 운용 철회",
+      "summary": "영국 국회의원 연금기금이 블랙록에 맡겼던 주식 운용 위탁을 철회했다. 이 위탁분은 기금의 18% 이상을 차지했으며 6월에 레그 앤드 제너럴로 이관됐다. 기금 규모는 8억 9,590만 파운드다.",
+      "original": "MPs’ pension fund pulls BlackRock equity investments",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+      "published": "2026-12-12T14:00+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "유럽",
+      "title": "5년 고정금리 만기 차주, 상환액 급등 충격",
+      "summary": "영국에서 5년 고정금리 주택담보대출 만기를 맞는 차주들이 상환액이 크게 오르는 충격을 받을 전망이다. 올해 고정금리가 오르면서 이전에 대출을 받은 시점이 얼마나 중요했는지가 더 뚜렷해졌다. 기사는 이를 '엄청난(massive)' 수준의 상환 충격이라고 묘사했다.",
+      "original": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
+      "published": "2026-12-12T14:00+09:00"
+    },
+    {
+      "id": "w30",
+      "region": "유럽",
+      "title": "비만약 확산에 영국 연말 식품 매출 1억 파운드 감소 우려",
+      "summary": "GLP-1 계열 체중감량제 복용이 늘면서 영국의 연말 장바구니가 바뀌고 있다. 컨설팅사 바링가는 연말 기간 최대 675만 명의 성인이 이 약을 쓸 수 있다고 추정했다. 이로 인해 명절 식품·음료 매출이 최대 1억 파운드 줄어들 수 있다고 분석했다. 술, 초콜릿, 육류 구매가 특히 줄어드는 것으로 나타났다. 바링가의 패디 윈터스는 GLP-1이 음식에 대한 욕구를 낮춰 구매 행태를 바꾸고 있다고 설명했다.",
+      "original": "Weight-loss drugs could trim £100m from UK festive food and drinks sales",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/12/weight-loss-drugs-glp-1-uk-festive-food-drinks-sales",
+      "published": "2026-12-12T15:00+09:00"
+    },
+    {
+      "id": "w36",
+      "region": "유럽",
+      "title": "유럽, AI 전력 수요 겨냥해 에너지 스타트업에 투자 몰려",
+      "summary": "유럽 투자자들이 배터리, 연료, 에너지 저장 기업에 자금을 쏟아붓고 있다. 아시아 공급망 의존을 줄이고 AI발 전력 수요에 대응하겠다는 목적이다. 유럽의 에너지 저장 하드웨어 스타트업에 대한 누적 지분 투자액은 21억 4,000만 유로(약 23억 1,000만 달러)로, 그 절반 가까이가 최근 3년 사이에 몰렸다. 아브넷 실리카 집계에 따르면 중국은 태양광 패널 원료인 폴리실리콘의 90% 이상을 생산한다. 유럽 기업들의 자체 공급망 구축 움직임이 커지고 있다.",
+      "original": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "published": "2026-12-12T15:00+09:00"
+    },
+    {
+      "id": "w18",
+      "region": "유럽",
+      "title": "레고 모기업 키르비, 영국 놀이공원 머린 지분 전량 인수",
+      "summary": "레고 모기업 키르비가 영국 놀이공원 운영사 머린 엔터테인먼트의 나머지 지분 52.5%를 인수해 완전한 지배권을 갖게 됐다. 키르비는 2005년부터 머린의 주주였다. 인수 대상 시설에는 얼턴 타워스, 캐드버리 월드, 워릭 성, 레고랜드, 소프 파크 등이 포함된다. 머린은 20개국에서 연간 6,000만 명 이상이 찾는 놀이공원과 관광 시설을 운영한다. 키르비 회장은 놀이 경험을 더 확장하겠다는 뜻을 밝혔다.",
+      "original": "Lego owner set to take over UK theme park giant",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T16:25+09:00"
+    },
+    {
+      "id": "w38",
+      "region": "유럽",
+      "title": "멜로니, EU 탄소배출권 거래제 연장 무산 주도",
+      "summary": "이탈리아의 조르자 멜로니 총리가 EU 탄소배출권 거래제 연장을 반대하는 진영에 섰다. 이 제도는 탄소 배출 상한을 두고 배출권을 사고파는 방식이다. 제도 연장이 막히면 배출권 가격과 산업계 비용 구조에 변화가 생길 수 있다.",
+      "original": "Meloni scuppers extension of EU carbon trading system",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+      "published": "2026-12-12T20:14+09:00"
+    },
+    {
+      "id": "w42",
+      "region": "유럽",
+      "title": "시장 친화 후보 리나르 부상…프랑스 국채 금리 하락",
+      "summary": "칸 시장 데이비드 리나르의 빠른 부상이 프랑스 대선 판도를 흔들고 있다. 극우와 극좌 후보에 맞설 수 있는 도전자로 평가되면서 이번 주 프랑스의 위험 프리미엄이 완화됐다. 10년물 프랑스 국채 금리는 금요일 약 16.05bp 하락했고, 독일 국채와의 스프레드는 10월 초 이후 가장 좁혀졌다. 금리 하락에는 2027년 예산안 통과 진전과 채권 발행 등 기술적 요인도 반영됐다. 리나르는 '머스크식 도끼'로 국가 기구를 줄이겠다고 밝힌 친시장 후보로, 시장은 그의 승산을 저울질하고 있다.",
+      "original": "A pro-business mayor is shaking up France’s presidential race",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "published": "2026-12-12T20:17+09:00"
+    },
+    {
+      "id": "w60",
+      "region": "유럽",
+      "title": "독일 작센안할트 극우 집권…녹색 정책 후퇴 우려",
+      "summary": "독일 작센안할트주에서 극우 정당 AfD가 주정부를 이끌게 되면서 녹색 정책 후퇴 우려가 커지고 있다. AfD는 신규 풍력 발전 금지, 녹색 보조금 중단, 러시아산 가스 수용, 석탄 회귀를 공약했다. 올해 10월 문을 연 핀란드 제지기업의 13억 유로 규모 바이오정제 투자는 지역 에너지 전환의 상징으로 꼽힌다. 다만 AfD가 주장만큼 나아가지 못할 수도 있다는 분석도 나온다.",
+      "original": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+      "published": "2026-12-12T22:00+09:00"
+    },
+    {
+      "id": "w12",
+      "region": "유럽",
+      "title": "수도회사 부채 900억 파운드, 정부 부채로 편입 검토",
+      "summary": "영국 통계청(ONS)이 잉글랜드와 웨일스 수도회사들이 진 900억 파운드 이상의 부채를 공공부채로 재분류하는 방안을 검토하고 있다. ONS는 10월 발표한 업무계획에서 규제 변화에 따라 수도회사를 공공부문으로 봐야 하는지 질문을 던졌다. 수도회사의 부채가 정부 장부 밖에 있다는 점은 수도 산업을 완전히 국유화하지 않는 이유 중 하나로 꼽혀 왔다. 시민단체는 이번 조치가 정부의 반쪽짜리 수도 개혁 논리를 약화시킨다고 비판했다. 버넘 총리가 수도 부문 계획을 발표하기 전에 나온 움직임이라 주목된다.",
+      "original": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "published": "2026-12-12T22:30+09:00"
+    },
+    {
+      "id": "w56",
+      "region": "유럽",
+      "title": "영국인의 주택담보대출 도박…변동금리 부담 해법은",
+      "summary": "칼럼니스트 필립 인먼은 영국 가계가 주택담보대출 금리를 두고 도박을 하듯 선택하고 있다고 지적했다. 변동금리 대출의 부담을 줄이려면 정부와 영국은행(BoE)의 공동 조치가 필요하다는 주장이다. 고정 에너지 요금과 주택대출 등 여러 산업이 소비자들이 '다음 금리 움직임'에 베팅하는 구조에 기대어 있다. 가계가 비교 사이트와 인공지능을 참고해도 시간과 돈을 잃을 위험이 크다는 것이다.",
+      "original": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "published": "2026-12-13T01:00+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "유럽",
+      "title": "맨시티, 8시즌간 최대 5,800만 파운드 세금 회피 의혹",
+      "summary": "싱크탱크 Tax Policy Associates는 맨체스터 시티가 8개 시즌 동안 최대 5,800만 파운드의 세금을 회피했을 수 있다는 분석을 내놨다. 이 분석은 프리미어리그가 이달 공개한 독립위원회의 958쪽짜리 결정문을 바탕으로 했다. 구단은 선수들에게 '초상권' 명목으로 연 1,000만 파운드를 지급했는데, 구단 임원은 이 권리가 연 100만 파운드의 가치만 낼 것으로 예상했다고 분석은 지적했다. 싱크탱크는 이 지급금 대부분이 사실상 위장된 임금이었다고 주장했다. 구단은 재정 전반에 대한 조사를 받고 있다.",
+      "original": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+      "published": "2026-12-13T01:17+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "유럽",
+      "title": "벨기에 정부 붕괴…예산 위기에 드 베버 총리 사임",
+      "summary": "벨기에 정부가 예산 위기 끝에 무너졌다. 바르트 드 베버 총리의 사임을 국왕 필리프가 받아들였다. 재정 문제를 둘러싼 갈등이 정권 붕괴로 이어졌다.",
+      "original": "Belgian government collapses over budget crisis",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+      "published": "2026-12-13T03:50+09:00"
+    },
+    {
+      "id": "w13",
+      "region": "중국",
+      "title": "중국 양돈업 침체 장기화…소규모 농가 퇴출",
+      "summary": "중국 양돈업은 과잉 설비와 가격 하락에 오랫동안 시달리고 있다. 지난에서 농장을 운영하던 장쉰자오는 전성기에 연 7만 마리의 흑돼지를 생산했지만, 1억 위안(약 1,500만 달러)의 손실을 보고 올해 초 농장을 닫았다. 세계 최대 돼지고기 생산·소비국인 중국에서 중소 민간 농가들이 시장에서 밀려나고 있다. 내년에 업계가 반등할 수 있을지가 관건이라는 질문이 던져졌다.",
+      "original": "No longer living high on the hog, can China’s pork farmers bring home the bacon next year?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377787/no-longer-living-high-hog-can-chinas-pork-farmers-bring-home-bacon-next-year",
+      "published": "2026-12-12T14:00+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "중국",
+      "title": "중국, 49개국 무비자 입국 2028년 말까지 연장",
+      "summary": "중국은 해외 관광객 유치로 세계 2위 경제를 떠받치겠다는 방침이다. 외교부는 이달 49개국 국민을 대상으로 한 무비자 입국 제도를 2028년 말까지 연장한다고 밝혔다. 올해 1~9월 무비자 입국자는 2,680만 명으로, 2025년 한 해 약 3,010만 명에 가까운 수준이다. 비자 발급에는 복잡한 서류, 100달러 이상의 비용, 며칠의 처리 기간이 필요해 무비자 제도가 여행 수요를 끌어올리고 있다. 관광 소비가 늘면 내수 회복에 도움이 될 수 있다.",
+      "original": "5 ways to enter China without a visa – by land, sea or air",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377763/5-ways-enter-china-without-visa-land-sea-or-air",
+      "published": "2026-12-12T21:00+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "아시아",
+      "title": "일본, 에콰도르와 경제동반자협정 논의 첫발",
+      "summary": "일본이 다음 달 안에 에콰도르와 경제동반자협정(EPA)을 향한 첫 단계를 밟을 계획이다. 목표는 남미 시장에서 교역을 넓히는 것이다. 기사에 따르면 이 지역의 경제 규모는 동남아시아에 맞먹는다. 일본의 남미 경제 관계 확대 흐름의 일부다.",
+      "original": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties",
+      "published": null
+    },
+    {
+      "id": "w26",
+      "region": "아시아",
+      "title": "미·중 AI 안전 회담 난항…첨단 칩 수출통제 여파",
+      "summary": "미국과 중국의 고위급 인공지능(AI) 안전 회담이 교착 상태에 빠졌다. 워싱턴의 최신 수출통제와 엔비디아 및 젠슨 황 CEO에 대한 의회 조사가 배경으로 꼽힌다. 소식은 닛케이 아시아가 소식통을 인용해 전했다.",
+      "original": "US-China AI safety talks falter under fresh chip export curbs",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+      "published": null
+    },
+    {
+      "id": "w31",
+      "region": "아시아",
+      "title": "오아시스, 니데크 전 경영진 상대 약 27억 달러 소송",
+      "summary": "홍콩 기반 행동주의 펀드 오아시스 매니지먼트가 곤경에 처한 일본 모터 제조사 니데크의 창업자와 전 임원 두 명을 상대로 주주대표소송을 냈다. 소송 금액은 약 4,416억 엔(약 27억 4,000만 달러)으로, 회사가 공동으로 배상받아야 할 손해액이다. 닛케이는 이 소식을 토요일 처음 보도했다. 행동주의 펀드의 법적 대응이 니데크의 경영 문제를 더 키울 수 있다는 관측이 나온다.",
+      "original": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives",
+      "published": null
+    },
+    {
+      "id": "w43",
+      "region": "아시아",
+      "title": "BYD 미니밴 Racco, 일본 전기차 시장 진입 고전",
+      "summary": "중국 BYD의 전기 미니밴 Racco가 일본 시장에서 고전하고 있다. 제한된 판매 네트워크와 효과가 떨어지는 할부 금융 프로그램이 발목을 잡고 있다. 중국 완성차 브랜드가 일본 전기차 시장에서 자리를 잡기 어렵다는 점을 보여준다.",
+      "original": "BYD's Racco struggles to break into Japan's EV market",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market",
+      "published": null
+    },
+    {
+      "id": "w78",
+      "region": "아시아",
+      "title": "일본, 안보 중요 토지 거래 규제 강화…허가제 도입",
+      "summary": "일본 정부가 안보상 중요한 토지의 매각 통제를 강화하고 있다. 해당 토지를 거래할 때 허가제를 도입하고 실소유자 공개를 의무화하는 방식이다. 외국 자본의 토지 취득을 더 촘촘히 감시하려는 조치다.",
+      "original": "Japan tightens controls on purchases of security-sensitive land",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land",
+      "published": null
+    },
+    {
+      "id": "w82",
+      "region": "아시아",
+      "title": "AI 붐에 일본 유니콘 기업 19곳…역대 최다",
+      "summary": "일본의 유니콘 기업과 유망 스타트업 수가 1년 전보다 5곳 늘어난 19곳으로 역대 최고치를 기록했다. AI 분야로 유입된 자금이 기업가치를 끌어올리면서 나타난 현상이다. 일본 벤처 생태계에도 AI 투자 열기가 확산되고 있음을 보여준다.",
+      "original": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+      "published": null
+    },
+    {
+      "id": "w86",
+      "region": "아시아",
+      "title": "중국인 도쿄 콘도 수요 감소…일본 비자 규제 강화 여파",
+      "summary": "도쿄 콘도미니엄에 대한 중국인 수요가 약해지고 있다. 부동산 중개업자들은 일본 정부가 지난해 외국인 비자 요건을 강화한 이후 거래가 줄었다고 전했다. 외국인 수요에 기대던 도쿄 부동산 시장에 부담이 될 수 있다.",
+      "original": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
+      "published": null
+    },
+    {
+      "id": "w90",
+      "region": "아시아",
+      "title": "SK하이닉스, 말레이시아에 칩 패키징 공장 건설 계획",
+      "summary": "SK하이닉스가 말레이시아에 후공정(패키징) 시설을 짓는 계획을 세웠다. 중국에 크게 의존해 온 글로벌 생산 기지를 다변화하고, AI 수요에도 대응하기 위한 것이다. 반도체 공급망을 분산하려는 국내 기업의 해외 투자 방향을 보여준다.",
+      "original": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia",
+      "published": null
+    },
+    {
+      "id": "w98",
+      "region": "아시아",
+      "title": "소지츠, 미국 식품·음료 플랜트 설계사 데니스 인수 추진",
+      "summary": "일본 종합상사 소지츠가 미국 엔지니어링 그룹 데니스 그룹을 인수할 계획이라고 닛케이가 전했다. 데니스는 식품·음료 생산시설의 설계와 시공을 전문으로 하는 기업이다. 식음료 생산 설비 분야로 사업을 넓히려는 움직임이다.",
+      "original": "Japan's Sojitz to buy US food, beverage plant builder Dennis",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-sojitz-to-buy-us-food-beverage-plant-builder-dennis",
+      "published": null
+    },
+    {
+      "id": "w88",
+      "region": "아시아",
+      "title": "모디 총리, 토론토 집회서 “인도·캐나다 관계 새 모멘텀”",
+      "summary": "나렌드라 모디 인도 총리가 토론토 로저스센터에서 1만 5,000명이 넘게 모인 집회를 열고 인도와 캐나다의 새 관계를 강조했다. 모디 총리는 이 변화에 마크 카니 총리의 리더십이 크다고 치켜세웠다. 두 정상은 토요일 오타와에서 만나 무역협정을 최종 확정할 것으로 예상된다. 협정은 양국 교역액을 2030년까지 700억 캐나다 달러로 늘리는 것을 목표로 한다. 시크교 분리주의 활동가 살해 사건으로 틀어졌던 외교 관계가 경제 협력으로 복원되는 흐름이다.",
+      "original": "Modi hails ‘new momentum’ in Canada-India relations at Toronto rally",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
+      "published": "2026-12-12T16:53+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
+          "original": "Modi hosts rally in Toronto as India and Canada seek trade deal"
+        }
+      ]
+    },
+    {
+      "id": "w61",
+      "region": "글로벌",
+      "title": "미 해군 봉쇄에 이란 석유 수입 막혀…호르무즈 긴장 고조",
+      "summary": "이란이 미국 해군의 봉쇄를 뚫으려 시도하고 있지만 원유 수출이 막혀 수입이 바닥나고 있다. 트럼프 행정부 관계자와 독립 분석가들은 이란의 원유 수익이 이달 말이면 끊길 것으로 전망했다. 미국은 7월 봉쇄를 재가동했고, 이후 이란은 원유 수출을 하지 못했다고 Kpler의 Homayoun Falakshahi가 말했다. 이란은 호르무즈 해협에서 선박 공격을 강화하고 있으며, 분석가들은 향후 몇 달 안에 확전 가능성을 경고했다. 확전되면 공급 전망이 무너져 최근 낮아진 유가가 다시 오를 수 있다.",
+      "original": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "published": "2026-12-12T05:23+09:00"
+    },
+    {
+      "id": "w59",
+      "region": "글로벌",
+      "title": "한국·대만 증시, 미국 반도체주의 대리 지표",
+      "summary": "FT 주간 차트는 한국과 대만 주식시장이 미국 반도체 주가와 매우 강하게 움직이는 현상을 보여준다. 상관관계가 워낙 높아 두 시장의 다른 투자 요인이 가려진다는 분석이다. 국내 증시가 미국 반도체 주가에 크게 좌우되고 있다는 점을 보여준다.",
+      "original": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+      "published": "2026-12-12T19:30+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "글로벌",
+      "title": "이란, 걸프 원유 수출 차단 공격 확대",
+      "summary": "이란이 걸프 지역의 원유 수출을 옥죄기 위해 공격 범위를 넓히고 있다. 오만만의 푸자이라 인근에서 선박이 피격되면서 해운사들이 중계 운송 체계를 다시 검토하고 있다. 원유 운송 차질은 국제유가 변동성을 키울 수 있다.",
+      "original": "Iran expands attacks to throttle Gulf oil exports",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+      "published": "2026-12-12T23:00+09:00"
+    }
+  ]
+}

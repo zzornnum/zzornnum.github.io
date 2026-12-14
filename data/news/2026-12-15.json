@@ -11,18 +11,21 @@
       "headlines": [
         {
           "title": "반도체 투톱 엇갈린 하락 베팅…삼전 공매도 33% 줄고 하이닉스 386% 늘었다",
-          "source": "머니투데이/한경 계열",
-          "date": "2026-12-15"
+          "source": "이투데이",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9adHRtVWVobkxzNlJZRHhhMnhyS0VlaUpXQzEwMlZ1SWFDVmt1bGU5Q3NsQUo3MEJaQ04xMS1QOHR2Q0MwVmk2UnRDc240V1lNQXFvMQ?oc=5"
         },
         {
           "title": "SK하이닉스, 日 미야기현에 첫 반도체 공장 추진...후공정 거점 구축",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-15"
+          "source": "뉴스핌",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkS0Q5Y3BYTGZwc285YXZaMDdTVGtUWDM5WE1VcUJMcjQ4TklJeWc1bzdVZGxJQjhFTkVId21KWmxnbFprVTJIc2JwLS1TWl9zQ05HWTRXbWZ1WDd4?oc=5"
         },
         {
           "title": "삼전·SK하닉, 7월 대비 목표가 반 토막에도 실적 전망은 견조",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "이투데이",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84bHNOVUtzRnlfT2E0VTJZQ0V6TUZ4UXJSb2Jpc3F3N2tZRUVqNTktcG1wbFFSSWticHJNTDlhSzExcXloaGZGb1FTazAtZUR1ejlGbg?oc=5"
         }
       ]
     },
@@ -34,18 +37,21 @@
       "headlines": [
         {
           "title": "\"삼성전자, 4분기 영업이익 기대치 하회 예상…목표주가 하향\"[클릭e종목]",
-          "source": "클릭e종목",
-          "date": "2026-12-15"
+          "source": "아시아경제",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxSE5iQmpTd1JWMkJTMC0yR0tlUkVSeVJFOTdyV0VTdWs5djlGbmVQaHBMbXhRUmhqVDlybEtvVEtnY2dnMHR0cFZFdEdIeFVNQlVjSmlzYThtRGVZQ0FfeA?oc=5"
         },
         {
           "title": "HBM4E 양산 3개월 앞당기고 캐파는 1.5배…삼성전자, AI 메모리 날개 달았다",
           "source": "뉴스(KIS 제공)",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "삼전닉스 달릴까…\"내년 326조 주주환원\"",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "한국경제",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53VXBRSVVsbmdDSnkycGdhX0MzTWhOcUJhUGRHcVdacWp3WWZ1b01jNzZoSHpZS0ZZODBXNUZiM1g3cERfMjNscHE4SU9TS01GZkRxbl85NnJ4dw?oc=5"
         }
       ]
     },
@@ -57,13 +63,15 @@
       "headlines": [
         {
           "title": "아바코, 아바텍·中 고객사 MLCC 장비 수주",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "전자신문",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/030/0003496730"
         },
         {
           "title": "아바코, 국내외 MLCC 장비 수주 '지속'…\"글로벌 설비투자 확대 수혜 기대\"",
           "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "date": "2026-12-14",
+          "urlChecked": true
         }
       ]
     },
@@ -75,13 +83,15 @@
       "headlines": [
         {
           "title": "한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "한국경제",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/015/0005365217"
         },
         {
           "title": "한솔아이원스(주) (정정)유상증자결정",
           "source": "공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         }
       ]
     },
@@ -93,13 +103,15 @@
       "headlines": [
         {
           "title": "자디앙 빗장 풀리자 당뇨 복합제 맞불 놓은 JW중외·동아ST",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "메디칼타임즈",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UOWh4bEVCdUhJbGFISGVqZlpkNTRkU1VLS2hyZzMyY1dscTB4ak1vQUpKQ2M4Tmh1M2RiVVZFODZVcU9NZHhMeFpDV2RLV1R4S3RRWnhoS0x0aG50eFYxR0k5X2xiQkg3d3J2QTJVVWI?oc=5"
         },
         {
           "title": "JW중외 ‘분만 필수약’ 공급중단 위기는 넘겼다...낮은 약가에 생산 부담 여전",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "조선비즈",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/366/0001211352"
         }
       ]
     },
@@ -111,13 +123,15 @@
       "headlines": [
         {
           "title": "공정위, 대형 건설사 9곳 전격 현장조사…재건축·재개발 '담합·리베이트' 정조준",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "메디컬투데이",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xWlRwYVFKQ0tWSEtYbGlUdkVzbFEtTTRmRGw4RmhUbVZqWkZFQlFLSVRiOHI5dnlIMk4zdFZaZWotaEZ6ZnJheWppU1l4MTVLNjl6UXU0YWdkbzBjZ2NQMFE1MUl2Ujl1RTlRNQ?oc=5"
         },
         {
           "title": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "연합인포맥스",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44TnZ6VW9hTm54OG8xclR6WkFrNWJDNDgzQWVsMTViZ2pxUDQxVjdKb2wtZ3FRSTB5UjIzR0ktNWhVOWV5MU0tMXlBOHNiVEx6MFZrX20tVWZJSUc0bHlWMlNnbkpCbXJjV0NHMWZiX20?oc=5"
         }
       ]
     },
@@ -129,13 +143,15 @@
       "headlines": [
         {
           "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVjdudzJSVUJFNUFIT3pEc1RGTjFxTVdLczNHU082UlZIakctdVlmRFNBRFZ0UXVYQTdfUHlvZlRYMWZpVkg0aks4RENBY292Z2ZJag?oc=5"
         },
         {
           "title": "E1, 12월 국내 LPG 공급가격 동결",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-11-30"
+          "source": "디지털데일리",
+          "date": "2026-11-30",
+          "url": "https://n.news.naver.com/mnews/article/138/0002250388"
         }
       ]
     },
@@ -148,12 +164,14 @@
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항",
           "source": "뉴스(KIS 제공)",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "urlChecked": true
         },
         {
           "title": "세방전지, 기업가치제고계획",
           "source": "공시",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "urlChecked": true
         }
       ]
     },
@@ -165,8 +183,9 @@
       "headlines": [
         {
           "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-04"
+          "source": "마켓인",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SSFNfNDJiOTIyUTU0NTlLb3JUaXVzamlOVmtfVTJfcy0xcEY3eUJNb0d6N1VORGlBTjJRSkgzblhXUlROSzlHaXhHRHBvWTFkVG9aelJUNDMtTnh0azR0T1Qzd29Ea1dURlRTUW5KQmVmOUk?oc=5"
         }
       ]
     },
@@ -178,13 +197,15 @@
       "headlines": [
         {
           "title": "한화머시너리앤서비스홀딩스, 자회사 한화모멘텀(주), 700억원 규모 주주배정 유상증자 결정",
-          "source": "공시",
-          "date": "2026-12-11"
+          "source": "CBC뉴스",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QT0xLUnVVSGFzeTd5TG5sWUd6OThiN2VldzlrZE9QaHpyTG9xRzhSc2owVVNLLVQyMUhKUHNwMVM5NkxHVEo5cWdOOTBBb3JlcFZHSHhXNUhsNDZkWklsVzhOOWpMcklu?oc=5"
         },
         {
           "title": "한화갤러리아, 부동산 신사업 확장에…자회사 지원 부담 지속",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "톱데일리",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BbEdWMUU5QjVMZnFJaTdWQUdXT1pNOTJxMTNkNkhxa3lXQ0RzZEpaYlN0T0pIRjY3VDBKMlpYWXJ5Z0R2TzNOaG44OFYteS11?oc=5"
         }
       ]
     },
@@ -196,13 +217,15 @@
       "headlines": [
         {
           "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-15"
+          "source": "인베스트조선",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5"
         },
         {
           "title": "[장중수급포착] DN오토모티브, 기관 16일 연속 순매수행진",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-07"
+          "source": "뉴스핌",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbFNjazFfeFp2dHJtUEhkRUxLM0FXSVhrVWk0NEREdmU4SGlNWnZwV3JtTUVwek11T1cwWm5aSWpYNFdOVVJqUUtVZFVPcDlrek0taldTQkdVY1RF?oc=5"
         }
       ]
     },
@@ -214,13 +237,15 @@
       "headlines": [
         {
           "title": "IMA·발행어음 '분리' 주문했지만…\"서류상 근거만 남기면 돼\" 실효성 논란",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "인베스트조선",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMEJHQy00aDFpejcyb2tEbVVoWDJURXNURGMyOExwRk1VNXRrUzVYWDZaVVZ1SnhpSlNtRmhzYzB3Q1R0TWxYaXpCNnd4Y0FLUm5IQlZiX3NSd1lCM3RDR0stZmNNMDJLZk9KN1RXWXJvMHloR3RzT18tdU5jYVZUaVIxdw?oc=5"
         },
         {
           "title": "메리츠금융그룹, 한정원 부사장 승진…정기임원 18명 인사",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-11"
+          "source": "아시아경제",
+          "date": "2026-12-11",
+          "url": "https://n.news.naver.com/mnews/article/277/0005855301"
         }
       ]
     },
@@ -232,8 +257,9 @@
       "headlines": [
         {
           "title": "휴젤, 코리아더마서 톡신·필러 전시…글로벌 CEO 고객 면담",
-          "source": "뉴스(KIS 제공)",
-          "date": "2026-12-14"
+          "source": "데일리팜",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VSmxUa0NEYnkzVm0wcUtwYjRlazhPZW12b2Y0X0ZsbkNvTEREZkRrRVlHVlExYS1pcDRVUHBQTlkwanBnREV3bVNOcXVRWThZ?oc=5"
         }
       ]
     },
@@ -246,7 +272,8 @@
         {
           "title": "(주)지오엘리먼트 수시공시의무관련사항(공정공시)(2026년(제22기) 사업연도 현금 배당 계획)",
           "source": "공시",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "urlChecked": true
         }
       ]
     }

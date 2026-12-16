@@ -11,18 +11,21 @@
       "headlines": [
         {
           "title": "애플, 마이크론과 11.5조원 美반도체 동맹…삼전·SK하닉도 촉각",
-          "source": "언론",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52YjY4cUtoQXAtMDUzSk1vTXBGOWY1V1hQcG1mSFVZNXJ0RnQ3ejhzeDgxZ1hLckNYNzNXYjRyR3huODcxaW9XLVAxZjVZWW5zdlN6ZTQ2Yw?oc=5"
         },
         {
           "title": "美 증시, 반도체 훈풍에 일제히 반등…마이크론 7.87%·SK하이닉스 ADR 9.27% 급등",
-          "source": "언론",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://n.news.naver.com/mnews/article/016/0002738095"
         },
         {
           "title": "SK하이닉스 日 반도체 공장 성사... 韓 정부 설득과 日 보조금에 달려",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-16",
+          "url": "https://n.news.naver.com/mnews/article/014/0005620362"
         }
       ]
     },
@@ -35,17 +38,20 @@
         {
           "title": "DS證 “삼성전자, 메모리 가격 하락 우려 과도…내년 역대 최대 이익·주주환원 기대”",
           "source": "언론",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         },
         {
           "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
-          "source": "언론",
-          "date": "2026-12-17"
+          "source": "한국경제",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMllXMnJNamRnUU5kQ2JuNWFJd3Y2MURyLTVZV3hxbVkxRVVoOFRLYURXc2hlMGNQUTRMaVdYcHF4eVlWbGkzajlkMEFSc0VSZG5KRHNyd0RIUQ?oc=5"
         },
         {
           "title": "또 '삼성 지분 요구설'…김정관·러트닉, 공동 강력반박으로 조기 진화",
-          "source": "언론",
-          "date": "2026-12-17"
+          "source": "파이낸셜포스트",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uSnFHZXVPVEpBOENEN0tqS3A2YU5GdVFPY2h5YUNHZmlibmloakVvLVRFbWdiZlN3UDdQVnhlQl9IUm9ITGJsWUtTa2EyWGszQjlYS3ZuZVItT0V3TGFDcXJUaWpWeHpkNW13N1MxTVBCbnlQ?oc=5"
         }
       ]
     },
@@ -57,18 +63,21 @@
       "headlines": [
         {
           "title": "JW홀딩스, AI·로봇 자율실험실 국내 독점 사업권 확보",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aU2xGTFpWakVuNTJXTEJJeG1GQlBSTFBkWkVxelYxWTl1Q01fX0tuSG14ZlVZeUVLZnB5SEJXZDVqcXQyVVhIRXpSb0ROSTVFcVlEVG5oY25sQQ?oc=5"
         },
         {
           "title": "연구원 퇴근해도 로봇이 밤새 실험…JW, ‘자율실험실’ 사업 나선다",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "매일경제",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SempDZVdiaTZfR3NmY0tfd0VEQ2drZGpKcEF0VEJrYThTSVRuRWtHeUZsVEUwRmJ3Ynd6Z1d3VGhWX1dHVGc?oc=5"
         },
         {
           "title": "JW중외제약(주) 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -80,18 +89,21 @@
       "headlines": [
         {
           "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
-          "source": "언론",
-          "date": "2026-12-17"
+          "source": "인베스트조선",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGh3cnZFYURtVDY3aXBWaGdHWVNmTGd0UXM2aHRHcTRIZlFTVUROZF9SMUVOTFlnYWNkc096WnFaaGtsWS1IV2tMeXpVMm51WlRRSXk4LVFBOS1GNS1FazhNOGwzaUZnZFFiQ0VDT2VHcW5uaDZ1cHpvUVVLVVMzQzBRNA?oc=5"
         },
         {
           "title": "[리포트 브리핑]메리츠금융지주, '원칙에 충실한 회사. 27년 이익 개선에 주목' 목표가 149,000원 - iM증권",
-          "source": "언론",
-          "date": "2026-12-15"
+          "source": "뉴스핌",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NW01ZFdHWmgybVlvMjA4Y005UXpmQlZib0RiNHZjRmlBbE9XY3dRQ3pjUkdjRzh3ejJsT1dQVTFSNDBxLWt4ODM0MXI3SlBMcDFNQmpKb093cWx6?oc=5"
         },
         {
           "title": "(주)메리츠금융지주 기타 경영사항(자율공시)(배당기준일 관련 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -103,18 +115,21 @@
       "headlines": [
         {
           "title": "아바코, 주당 500원 현금배당 추진",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "뉴스핌",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYUVTbWdJcFpvUEJ4YWpEZ05DQ284S1JaX1ZlNXE5UG5GbldfdGczVmFwVG1NZFBMZTZCdVBFc3ozWV9BN1JWSzRzTzRPaEtVSl9nS05iREs1VXdp?oc=5"
         },
         {
           "title": "아바코, 아바텍·中 고객사 MLCC 장비 수주",
-          "source": "언론",
-          "date": "2026-12-14"
+          "source": "전자신문",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/030/0003496730"
         },
         {
           "title": "(주)아바코 수시공시의무관련사항(공정공시)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -126,13 +141,15 @@
       "headlines": [
         {
           "title": "국제유가 4개월 만에 최저…정유株 동반 약세",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "TradingView",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKV0xWcnMwOTllSmJ3dk1RazZ5S0hXelA0ektfZEh5aS03SnVWX0NERHFneGZGVENJbFlFWXB5dmhIUFBmS2RaR1BNbG43bGRkbDBZMHpvM01jR0dYQmc2b2VWN2xtakNn?oc=5"
         },
         {
           "title": "(주)GS 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -144,18 +161,21 @@
       "headlines": [
         {
           "title": "원바이오젠, 주당 150원 현금배당 결정",
-          "source": "언론",
-          "date": "2026-12-15"
+          "source": "데이터투자",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9scjdieUpBV3pFLVVpYmtqeGhuT3M3eHdIeG0zVDNZTHZVQlNOcVNZSUJtdUNwODhKVFVhc2t2RXhLUTBkUkR3allXdU9lMGpjZWtnU21Uekdhc0tGWHZwX3NjYy03eDFPaWs3WHBJTXVTS00?oc=5"
         },
         {
           "title": "(주)원바이오젠 현금ㆍ현물배당 결정",
           "source": "DART 공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "원바이오젠, 할랄 인증 획득…글로벌 수출 시장 다변화 추진",
-          "source": "언론",
-          "date": "2026-11-25"
+          "source": "메디컬투데이",
+          "date": "2026-11-25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ea2M3S1Q0cUlHWTN1ZEFUUTJpREY0RDBIQzZEdEtkMEpjSmJHaWd5VjR1ZnJHWVRKWkp6TTdEZzlvVUxmSEI2eFU0cktUeXllaTVCYnlhem9la05tSXNvOHVCNDc3UU1Gb01HOA?oc=5"
         }
       ]
     },
@@ -167,13 +187,15 @@
       "headlines": [
         {
           "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화",
-          "source": "언론",
-          "date": "2026-12-15"
+          "source": "인베스트조선",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5"
         },
         {
           "title": "(주)디엔오토모티브 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -185,13 +207,15 @@
       "headlines": [
         {
           "title": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-          "source": "언론",
-          "date": "2026-12-14"
+          "source": "한국경제",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/015/0005365217"
         },
         {
           "title": "한솔아이원스(주) 대표이사변경",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -204,12 +228,14 @@
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항…",
           "source": "언론",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "urlChecked": true
         },
         {
           "title": "세방전지(주) 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -222,12 +248,14 @@
         {
           "title": "(주)한화 기타 경영사항(자율공시)(배당기준일 변경 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         },
         {
           "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 개발",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "머니투데이",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MaVY1ekh5ck1VN3VFMThlME9IeFI0dk9UVWVONnNpSWdTZUZJc2lJRVJrSWhKUjN2S1ZWa05EVFFYYmp1Q1p0VmdFQWUwZGhhZVdqcTVzczJqOWpGYnJUUk9WcnFSeEc1MVHSAW9BVV95cUxQX25DZUIyQ3psRGdqbHd0djZmTW9CaEdPUURDd2ZBQVR5ak0wNzdwbmQzd3YzSFlZS2xBYm5WOWlZZ1NzSDV1WHRPNFNfV1FMaTRUMGxfMnB1Nzd6MVRYUTR6WHFYdzFrVTBtYUtWeU0?oc=5"
         }
       ]
     },
@@ -240,12 +268,14 @@
         {
           "title": "제이에스코퍼레이션, 최대주주등 소유주식수 40,255주 증가",
           "source": "DART 공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "(주)제이에스코퍼레이션 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
           "source": "DART 공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         }
       ]
     },
@@ -257,13 +287,15 @@
       "headlines": [
         {
           "title": "휴젤, 미국 LRM과 협력…'아리에센스' 국내 독점권 확보",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "데일리팜",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uSzBleHZKcWZzSVk3SG1DU2IzdDBORnJYU3BtZS1COHV2b211WXJjeHU2MG11MUl6T0trTGNyRTduWEF2VmFLWU1IeC1UU1FT?oc=5"
         },
         {
           "title": "휴젤, 재생 에스테틱 사업 진출…美 LRM과 전략적 제휴",
-          "source": "언론",
-          "date": "2026-12-16"
+          "source": "메디컬투데이",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXTl9tbVRGa0xKQ2dCYnR4ZzBNMlhMR1Y1c3dNZmp3V2RITE92N2U3a2s2Zl9ENzlscVN0UFpIVDNoWTFDRlIzRXBMeDBfTkViMWJKajhyQlBYNUhKN19VemlDd0pCUE1xejFMYQ?oc=5"
         }
       ]
     }

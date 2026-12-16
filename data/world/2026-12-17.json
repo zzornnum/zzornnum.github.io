@@ -1,0 +1,808 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:56+09:00",
+  "items": [
+    {
+      "id": "w77",
+      "region": "미국",
+      "title": "JP모건·BofA, 일본 투자 연계 반도체 공장에 210억 달러 대출 참여",
+      "summary": "JP모건체이스와 뱅크오브아메리카가 뉴욕주에 들어설 반도체 공장 두 곳의 자금 조달에 참여한다. 이 공장들은 일본이 관세 협정에서 약속한 5,500억 달러 규모 대미 투자의 일부다. 닛케이가 입수한 정보에 따르면 두 공장 대출 규모는 약 210억 달러다.",
+      "original": "JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2",
+      "published": null
+    },
+    {
+      "id": "w19",
+      "region": "미국",
+      "title": "애플 옵션, AI 랠리 균열 속 이례적 움직임…1월 만기 아이언 콘도르",
+      "summary": "애플은 올해 AI 랠리에 뒤처졌지만, 11월 엔비디아 균열 이후 시장 전반이 흔들리면서 애플 옵션이 이례적으로 움직였다. CNBC의 Julia Spina는 애플의 내재 변동성과 실현 변동성을 S&P 500과 비교했다. 그는 1월 만기 아이언 콘도르 전략의 수익 구조와 위험을 설명했다. 변동성 구조를 함께 봐야 하는 전략이다.",
+      "original": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "published": "2026-12-16T05:10+09:00"
+    },
+    {
+      "id": "w11",
+      "region": "미국",
+      "title": "코인베이스, 미국 고객 대상 주식 무기한 선물 출시",
+      "summary": "코인베이스가 미국 고객을 대상으로 주식 무기한 선물(perpetual futures)을 도입했다. 화요일 JP모건, 맥도날드, 버크셔 해서웨이, 엔비디아, 애플 등 55개 종목과 SPY, QQQ 등 ETF에 대한 선물을 상장했다. 가상자산 거래를 넘어 전통 주식 시장으로 영역을 넓히고, 24시간 거래를 확대하려는 행보다.",
+      "original": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "published": "2026-12-16T05:25+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "미국",
+      "title": "쿠르트니 카다시안 바커의 레메, 독일 TQG에 약 10억 달러 매각",
+      "summary": "쿠르트니 카다시안 바커가 4년 전 공동창업한 비타민·보충제 브랜드 레메가 독일 경쟁사 TQG(Quality Group)에 인수된다. 재무 조건은 공개되지 않았지만 WWD에 따르면 가치는 약 10억 달러(약 7억 8000만 파운드)로 추산된다. 레메는 여성을 위한 웰니스·식이보충제를 만든다.",
+      "original": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T12:00+09:00"
+    },
+    {
+      "id": "w76",
+      "region": "미국",
+      "title": "다우·나스닥, 2026년 상승분 모두 반납…연말 불안 고조",
+      "summary": "미국 증시가 2026년을 마무리하며 흔들리고 있다. 화요일 종가 기준 월가 3대 지수 중 두 개가 올해 상승분을 모두 잃어 마이너스로 돌아섰다. 인플레이션, 긴축적 통화정책, AI에 대한 우려가 변동성을 키웠다. 다른 시장들은 여전히 연초보다 높은 수준에 있다.",
+      "original": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "published": "2026-12-16T19:12+09:00"
+    },
+    {
+      "id": "w55",
+      "region": "미국",
+      "title": "젠슨 황, 비공개 청문회서 외국인과 관계 추가 시인",
+      "summary": "엔비디아 최고경영자 젠슨 황이 목요일 하원 비공개 청문회에서 대만과 슬로베니아 출신 여성 등 외국인과의 성적 관계를 추가로 인정했다고 관계자들이 전했다. BBC도 지난주 기밀 청문회에서 이전에 알려진 것보다 많은 외국인과 관계를 인정했다고 보도했다. 황 CEO는 이사회가 압박을 받은 뒤 복귀한 지 몇 주밖에 되지 않아 이번 일로 다시 강한 검증을 받게 됐다. 엔비디아가 AI 칩 판매와 중국 수출을 두고 의회 질의를 받는 상황이라 기업 거버넌스 리스크로 번질 수 있다는 시각도 나온다.",
+      "original": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "published": "2026-12-16T21:55+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "original": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+          "original": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom"
+        }
+      ]
+    },
+    {
+      "id": "w59",
+      "region": "미국",
+      "title": "러트닉 상무장관, 엔비디아 논란 두고 상원 청문회 출석",
+      "summary": "하워드 러트닉 상무장관이 목요일 상원 은행위원회에 출석해 엔비디아 논란에서 상무부가 맡은 잠재적으로 큰 역할에 대해 질문을 받을 예정이다. 같은 위원회는 앞서 엔비디아 최고경영자 젠슨 황에게도 질의했다. 질문의 핵심은 엔비디아 칩과 중국 문제가 될 것으로 예상된다. 칩 공급과 수출 통제를 둘러싼 논쟁이 이어질 수 있다.",
+      "original": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T23:30+09:00"
+    },
+    {
+      "id": "w110",
+      "region": "미국",
+      "title": "12월 주택건설업체 심리 15년 만의 최저…지수 24",
+      "summary": "NAHB·웰스파고 주택시장지수에서 12월 주택건설업체 신뢰도는 1포인트 하락한 24로 15년 만의 최저를 기록했다. 시장 예상은 변동 없음이었다. 최근 한 달 모기지 금리가 소폭 내렸지만 건설업체에는 효과가 없었다. 50 미만은 부정적 평가이며, 얼어붙은 주택 시장이 2027년 경기에도 영향을 줄 수 있다는 경고가 나왔다.",
+      "original": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "published": "2026-12-17T00:27+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "미국",
+      "title": "구글, 사이버보안 AI '제미나이 티타늄' 공개…접근 제한",
+      "summary": "알파벳이 수요일 사이버보안 특화 고급 AI 모델 '제미나이 티타늄'을 출시했다. 이 모델은 소프트웨어 취약점을 찾고 악용 가능성을 시험한 뒤 패치를 작성하도록 설계됐다. 구글은 접근을 소수 파트너로 제한하고, 320억 달러에 인수한 보안업체 위즈를 통해 고객에게 기술을 제공한다. 경쟁 AI 연구소들도 해킹 위험을 고민하는 가운데 나온 발표다.",
+      "original": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "published": "2026-12-17T01:39+09:00"
+    },
+    {
+      "id": "w86",
+      "region": "미국",
+      "title": "엔비디아, 황 CEO 관계 논란 임원 업무 일시 조정",
+      "summary": "엔비디아가 젠슨 황 CEO와 관계가 있었던 킴벌리 파웰의 업무를 임시로 다른 사람에게 넘겼다고 FT가 전했다. 파웰은 현재 휴직 중이다. 칩 기업이 이번 논란과 관련해 내부 책임을 조정한 것으로, 황 CEO를 둘러싼 사안이 회사 운영에도 영향을 주고 있음을 보여준다.",
+      "original": "Nvidia executive takes on duties of employee Huang had affair with",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
+      "published": "2026-12-17T02:23+09:00"
+    },
+    {
+      "id": "w66",
+      "region": "미국",
+      "title": "캘리포니아서 엔비디아 칩 2억 달러어치 도난 트럭에서 회수",
+      "summary": "남부 캘리포니아 경찰이 도난당한 대형 트럭 두 대에서 2억 달러가 넘는 엔비디아 칩을 회수했다고 화요일 발표했다. 경찰은 지난주 도주하던 트레일러를 세워 25세 남성을 체포했다. 이 사건은 엔비디아가 AI 칩의 유통과 판매를 두고 의회 질문을 받고 있는 시점에 나왔다.",
+      "original": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "published": "2026-12-17T02:52+09:00"
+    },
+    {
+      "id": "w93",
+      "region": "미국",
+      "title": "유나이티드항공, 전 아메리칸 임원 바수 라자에 마일리지 프로그램 총괄 맡겨",
+      "summary": "유나이티드항공이 2024년 아메리칸항공에서 밀려난 바수 라자를 마일리지플러스 로열티 프로그램 책임자로 임명했다. 내부 메모에 따르면 이 프로그램은 회사의 수익성 높은 사업이다. 스콧 커비 유나이티드 CEO도 10여 년 전 아메리칸항공에서 해고된 인물이다. 아메리칸 출신 임원이 유나이티드에서 또 중용되는 사례다.",
+      "original": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "published": "2026-12-17T02:57+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "산타 랠리 기대 꺾이나…나스닥 조정에 1월 풋 스프레드 헤지",
+      "summary": "12월 '산타 랠리'가 기대에 못 미치고 있다. 나스닥은 10월 6일 고점보다 18% 가까이 낮아 약세장 턱밑까지 밀렸다. CNBC의 Mike Khouw는 QQQ 1월 풋 스프레드로 추가 기술주 급락에 대비하는 방법을 소개했다. 이 전략은 하단 행사가격 아래에서는 보호 효과가 제한된다는 점이 특징이다.",
+      "original": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+      "published": "2026-12-17T03:19+09:00"
+    },
+    {
+      "id": "w71",
+      "region": "미국",
+      "title": "교통부, 항공 시스템 재건에 501억 달러 예산 요청",
+      "summary": "미국 교통부가 국가 항공 시스템을 재건해 더 빠르고 탄력적으로 만들기 위해 의회에 501억 달러를 요청했다. 엠브리리들 항공대학은 항공기 사고로 사망할 확률이 개에게 물릴 확률보다 낮다고 밝혔다. 사고 소식은 크게 보도되지만 항공 안전 자체는 높은 수준이라는 점도 강조됐다.",
+      "original": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "published": "2026-12-17T03:35+09:00"
+    },
+    {
+      "id": "w63",
+      "region": "미국",
+      "title": "채권시장 경기둔화 경고 커져…신용스프레드 확대",
+      "summary": "신용스프레드가 높아지면서 주식 시장에서 시작된 불안이 채권 시장으로 번지고 있다. 채권 시장의 경기 둔화 경고는 날이 갈수록 커지고 있다. 시장 전반의 위험 회피 신호로 해석된다.",
+      "original": "Bond-market warnings about an economic slowdown are growing louder by the day",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+      "published": "2026-12-17T03:49+09:00"
+    },
+    {
+      "id": "w53",
+      "region": "미국",
+      "title": "4개 주, 오픈AI·앤스로픽·구글 등 상대로 AI 안전 소송",
+      "summary": "켄터키·뉴햄프셔·뉴멕시코·로드아일랜드 4개 주 법무장관이 공동 연방 소송을 제기했다. 이들은 인류에게 해를 끼칠 수 있는 '초위험' AI 개발을 막아달라고 법원에 요청했다. 독립적 안전 감독과 기업의 피해 책임 부과 등 안전 조치를 의무화하라고 요구했다. 피고에는 앤스로픽, 오픈AI, 메타, 스페이스X, 알파벳 등이 포함됐다.",
+      "original": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T04:05+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "original": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns"
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "region": "미국",
+      "title": "미국 은행주 기록적 12연속 하락…약세장 진입",
+      "summary": "은행 ETF 두 종목이 화요일 종가까지 12거래일 연속 하락해 기록을 세웠다. SPDR S&P 은행 ETF(KBE)는 같은 기간 13% 떨어져 2025년 4월 이후 가장 나쁜 12일 성적을 냈다. 투자자들은 평탄해지는 국채 수익률 곡선과 사이버 보안 위험을 우려하고 있다. 은행 섹터의 약세장 진입은 강세장 전반의 건강성에 대한 걱정으로 번지고 있다.",
+      "original": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "published": "2026-12-17T04:37+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "미국",
+      "title": "제프리스 하원의장 내정자, 'AI 권리장전' 공개…민주당 AI 규제 구상",
+      "summary": "하킴 제프리스 차기 하원의장은 수요일 민주당이 다음 의회에서 우선할 AI 규제 방향을 담은 'AI 권리장전'을 발표했다. 민주당이 내년 1월 하원과 상원 다수당이 되면 AI 규제를 최우선으로 삼겠다는 것이다. 하원 민주당의 AI·혁신경제위원회가 마련한 가장 포괄적인 구상이다. AI 기업에 대한 규제가 강화되면 빅테크 투자 심리에도 영향을 줄 수 있다.",
+      "original": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "published": "2026-12-17T04:46+09:00"
+    },
+    {
+      "id": "w84",
+      "region": "미국",
+      "title": "미 법무부 '디뱅킹' 조사…JP모건·캐피털원 비판했지만 법 위반은 없어",
+      "summary": "미 법무부는 월가 대형 은행들이 고객의 정치·종교적 신념을 이유로 계좌를 닫았다고 주장했다. 워싱턴 D.C. 연방검사 제니 피로는 JP모건체이스와 캐피털원이 2020년 대선 패배 후 트럼프 대통령에 대한 금융 서비스를 끊었다고 비판했다. 그러나 두 은행이 연방법을 위반하지는 않았다고 인정했다. 법무부는 이를 담은 38쪽짜리 보고서를 발표했다.",
+      "original": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "published": "2026-12-17T05:13+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
+          "original": "US ‘debanking’ probe alleges political bias but finds no legal violations"
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "region": "미국",
+      "title": "트럼프 가문 가상자산 자산 급감…스테이블코인 1달러 아래로",
+      "summary": "트럼프 가족의 월드 리버티 파이낸셜 스테이블코인이 1달러 아래로 떨어졌고, 가문의 핵심 가상자산 사업은 강제 청산을 피하려 애쓰고 있다. 트럼프 미디어는 부채를 갚기 위해 수억 달러를 빌렸다. 트럼프의 이름을 딴 밈코인과 장남들의 비트코인 채굴 주식은 올해 각각 80% 넘게 가치가 떨어졌다. 준비금 감소와 토큰 가격 하락이 겹친 결과다.",
+      "original": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-17T05:33+09:00"
+    },
+    {
+      "id": "w43",
+      "region": "미국",
+      "title": "프린시펄 CEO 'AI 개입 흔적 있는 사이버 공격'…401(k) 12일 장애",
+      "summary": "대형 401(k) 운용사인 프린시펄 파이낸셜 그룹의 디애나 스트레이블 CEO는 약 12일간 이어진 시스템 장애가 사이버 공격 때문이었다고 CNBC에 밝혔다. 그는 공격에 AI가 관여한 흔적이 있다고 말했다. 퇴직연금 서비스가 장기간 중단되면서 금융사의 사이버 보안 위험이 주목받고 있다.",
+      "original": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "published": "2026-12-17T05:33+09:00"
+    },
+    {
+      "id": "w101",
+      "region": "미국",
+      "title": "애플, 마이크론과 85억 달러 메모리 계약…마이크론 8% 상승",
+      "summary": "애플은 수요일 마이크론과 85억 달러 규모 계약을 발표했다. 마이크론은 버지니아 공장에서 애플 셀룰러 모뎀용 특수 메모리를 생산한다. 메모리 공급 부족이 심각한 가운데 미국산 메모리 칩 생산을 늘리려는 조치다. 마이크론 주가는 8% 넘게 올랐고, 애플 주가는 소폭 하락했다.",
+      "original": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-17T05:48+09:00"
+    },
+    {
+      "id": "w26",
+      "region": "미국",
+      "title": "연준 감독 부의장 'AI 붐이 금융안정 위협' 경고",
+      "summary": "연준의 감독 담당 부의장이 AI 붐이 금융 안정에 위협이 될 수 있다고 경고했다. 특히 데이터센터 확충을 떠받치는 점점 불투명해지는 자금 조달 구조를 우려했다. 금융당국의 AI 관련 익스포저 감시가 강화될 수 있다는 신호다.",
+      "original": "Top Fed official warns of threat to financial stability from AI boom",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+      "published": "2026-12-17T06:01+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "미국",
+      "title": "AI 최악 시나리오에 강한 하드웨어주는?…번스타인 분석",
+      "summary": "번스타인은 극단적인 AI 하락장이 올 경우 애플 주가가 두드러질 수 있다고 분석했다. 씨게이트도 충격에 강한 종목으로 꼽혔다. 하드웨어 기업이 AI 하락기의 방어주로 주목받고 있다.",
+      "original": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "published": "2026-12-17T06:13+09:00"
+    },
+    {
+      "id": "w28",
+      "region": "미국",
+      "title": "구글, 아동 AI 강요 혐의로 FTC에 10억 달러 합의",
+      "summary": "구글은 부모 동의 없이 아이들에게 AI 도구 사용을 강요했다는 혐의와 관련해 미국 연방거래위원회(FTC)에 10억 달러를 내기로 했다. 이는 아동온라인개인정보보호법(COPPA) 위반으로 FTC가 부과한 역대 최대 벌금이다. 구글은 학교가 AI를 금지하더라도 검색 엔진을 쓸 수 있도록 허용하겠다고 밝혔는데, 11월 발표에서 크게 후퇴한 내용이다.",
+      "original": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T06:15+09:00"
+    },
+    {
+      "id": "w31",
+      "region": "미국",
+      "title": "우버, 기록적 9연속 하락 끊고 상승 마감…로보택시 경쟁 우려",
+      "summary": "우버 주가가 수요일 정규장 중 2024년 8월 이후 최저로 떨어졌지만, 결국 상승 마감하며 기록적인 9거래일 연속 하락을 끊었다. 12월 2일 이후 주가는 약 12% 하락했다. 애널리스트들의 투자의견 하향과 실적 전망 하향이 이어졌다. 웨이모와 테슬라 등 로보택시 업체와의 경쟁 심화가 주가를 짓누르고 있다.",
+      "original": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+      "published": "2026-12-17T06:37+09:00"
+    },
+    {
+      "id": "w12",
+      "region": "미국",
+      "title": "S&P 500, 1941년 이후 처음 연말 4개월 연속 손실 궤도",
+      "summary": "S&P 500 지수는 이달 들어 약 5% 하락해 있다. 이대로 가면 1941년 이후 처음으로 한 해의 마지막 4개월이 모두 손실로 끝나게 된다.",
+      "original": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "published": "2026-12-17T06:41+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "마이크론 실적 앞두고 성장 기대…월가는 경계",
+      "summary": "마이크론 투자자들은 이번 분기를 넘어 단기 이후에도 실적 개선이 이어질지를 주목하고 있다. 실적 발표를 앞두고 월가에는 경계감이 감돈다.",
+      "original": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "published": "2026-12-17T06:54+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "유럽",
+      "title": "EU, 전기차 보조금 입법서 일본·한국 자동차 부품 제외 검토",
+      "summary": "아일랜드가 EU에 계류 중인 전기차 등 보조금 입법에서 일본과 한국에서 만든 자동차 부품을 우대 대상에서 빼자고 제안했다. 니케이가 입수한 초안에 따른 것이다. 이 조항이 확정되면 일본과 한국 부품사의 유럽 판매에 영향을 줄 수 있다. 법안은 아직 협상 단계에 있다.",
+      "original": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
+      "published": null
+    },
+    {
+      "id": "w83",
+      "region": "유럽",
+      "title": "사우스이스트 워터 채권 자금 조달 차질…'공공 통제' 정의 필요",
+      "summary": "영국 물 기업 사우스이스트 워터가 5년 만기 채권에 연 11%라는 높은 금리를 제시했지만 자금 조달에 차질을 빚었다. 이 금리는 영국 정부가 같은 기간 빌릴 때의 4.7%보다 두 배 넘게 높다. 칼럼은 규제 권한 등 풀리지 않은 질문들이 채권 시장의 신뢰를 떨어뜨리고 있다고 지적했다. 버넘 총리는 '공공 통제'가 무엇인지 분명히 정의해야 한다는 주장이다.",
+      "original": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’ | Nils Pratley",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+      "published": "2026-12-16T02:52+09:00"
+    },
+    {
+      "id": "w92",
+      "region": "유럽",
+      "title": "버넘 10년 계획 앞둔 생활비 논쟁…요금이 임금보다 빨리 올라",
+      "summary": "가디언 사설은 팬데믹 이전 이후 물과 에너지 요금이 임금보다 약 두 배 빠르게 올랐다고 지적했다. 평균 임금은 39% 올랐지만 버스·코치 요금은 절반 넘게 올랐다. 버넘 총리는 공공 통제가 필요한 분야로 에너지, 물, 주택, 돌봄, 버스·철도를 꼽았다. 사설은 정부가 생활비를 통제할 수단을 가질 수 있다고 주장했다.",
+      "original": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+      "published": "2026-12-16T03:30+09:00"
+    },
+    {
+      "id": "w13",
+      "region": "유럽",
+      "title": "영국 11월 물가 3.6%로 유지…4개월 만의 상승 멈춰",
+      "summary": "영국의 11월 소비자물가 상승률은 전년 대비 3.6%로 10월과 같았다. 4개월 연속 상승세가 끝났다. 휘발유와 경유 가격이 크게 떨어진 것이 식품과 의류 가격 상승을 상쇄했다고 ONS가 밝혔다. 시장 예상치 3.7%보다는 낮았으며, 영란은행이 이번 주 금리 인상 여부를 정하는 가운데 발표됐다. 파운드화는 금리 인상 폭에 대한 의문이 커지며 하락했다.",
+      "original": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T18:11+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+          "original": "UK inflation holds at 3.6% despite pressure from fuel and energy prices"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+          "original": "Pound sinks after inflation data casts doubt on extent of rate rises"
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "original": "What is happening to UK prices?"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "region": "유럽",
+      "title": "유럽 전기차 붐…독일 완성차는 전동화 경쟁서 뒤처질 위험",
+      "summary": "독일 자동차 산업이 기록적인 전기차 등록 증가에도 전동화 전환에서 뒤처질 위험이 있다는 분석이다. DW에 따르면 유럽에서 10월 배터리 전기차 등록은 전년 같은 달보다 61.4% 늘었다. 과제는 자동차 가치사슬에서 자리를 확보하는 일이다. 유럽 전기차 수요 증가는 배터리·부품 업계에도 기회이자 경쟁 신호가 될 수 있다.",
+      "original": "EVs are booming in Europe, but German carmakers are falling behind",
+      "source": "DW",
+      "url": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+      "published": "2026-12-16T18:39+09:00"
+    },
+    {
+      "id": "w54",
+      "region": "유럽",
+      "title": "버넘 성장 계획, 히스로 확장 없이는 실현 어렵다…前 나트웨스트 회장",
+      "summary": "앤디 버넘 총리의 성장 전략은 히스로 공항 3번째 활주로 건설을 추진하지 않으면 약화될 수 있다는 지적이 나왔다. 하워드 데이비스 전 나트웨스트 회장은 복지 개편을 미루는 것도 위험하다고 말했다. 그는 총리에게 대형 인프라 사업을 직접 챙길 것을 촉구했다. 총리는 목요일 10년 계획을 발표할 예정이다.",
+      "original": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+      "published": "2026-12-16T19:06+09:00"
+    },
+    {
+      "id": "w109",
+      "region": "유럽",
+      "title": "BT의 탈톡 인수 승인…경쟁당국 우려에도 넌디 장관 허가",
+      "summary": "리사 넌디 문화장관이 경쟁당국의 우려에도 BT의 탈톡(TalkTalk) 인수를 승인했다. 탈톡이 무너지면 의료 경보기에 의존하는 최대 3만 3000명이 긴급 상황에서 도움을 요청할 수 없게 될 수 있다는 경고가 있었다. 장관은 이 위험이 '무시하기엔 너무 심각하다'고 말했다. 광대역 인프라 붕괴를 막기 위한 결정이다.",
+      "original": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+      "published": "2026-12-16T20:23+09:00"
+    },
+    {
+      "id": "w64",
+      "region": "유럽",
+      "title": "레인지·와일코·홈베이스 고객 정보 유출…모기업 CDS 해킹",
+      "summary": "홈베이스, 와일코, 더 레인지의 모기업 CDS 슈퍼스토어스는 외부 해커가 회사 시스템에 무단 접근했다고 밝혔다. 고객 이름, 이메일 주소, 전화번호 등 연락처 정보가 접근된 것으로 수요일 고객에게 이메일로 통보했다. 더 레인지에서는 결제카드 정보까지 접근돼 비밀번호 변경이 권고됐다. 고객 신뢰와 보안 투자 부담이 커질 수 있다.",
+      "original": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:01+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+          "original": "The Range, Homebase and Wilko hit by cybersecurity incident"
+        }
+      ]
+    },
+    {
+      "id": "w69",
+      "region": "유럽",
+      "title": "사이버 공격 우려에 마이크로필름 수요 부활…코닥과 손잡은 가족 기업",
+      "summary": "50년 넘게 마이크로필름을 판매해 온 가족 기업이 코닥과 파트너십을 맺은 뒤 전 세계적인 관심을 받고 있다. 사이버 공격과 디지털 보안에 대한 우려가 커지면서 오프라인 보관 수요가 늘고 있다고 BBC가 전했다.",
+      "original": "Why cyber hacking is helping revive technology many thought obsolete",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:39+09:00"
+    },
+    {
+      "id": "w29",
+      "region": "유럽",
+      "title": "테스코, 랭커셔서 드론으로 식료품 배송 시험 추진",
+      "summary": "영국 최대 유통사 테스코가 우유와 빵 같은 식료품을 드론으로 고객 집에 직접 배송하는 시험을 추진한다. Chorley 매장에서 약 3km(1.9마일) 반경의 가정이 대상이며, 하루 수십 건의 배송이 가능하다고 한다. 계획은 계획 허가와 규제 승인을 받아야 실행된다. 승인되면 드론 배송 확대의 중요한 발판이 될 수 있다.",
+      "original": "Tesco to test delivering groceries to shoppers’ homes by drone",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/tesco-drone-delivery-test",
+      "published": "2026-12-16T23:08+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "original": "Tesco plans grocery deliveries by drone"
+        }
+      ]
+    },
+    {
+      "id": "w36",
+      "region": "유럽",
+      "title": "영국 전력망 운영사 NESO, 경영진 성과급 전면 취소",
+      "summary": "영국 국가 전력망 운영사 NESO의 경영진은 올해 연간 성과급을 받지 않게 된다. 외부 조사 이후 관제실 관련 내부고발 주장이 드러나며 조직이 위기에 빠진 데 따른 조치다. 포기하는 금액은 합계 약 50만 파운드에 달한다. 임시 최고경영자는 딜로이트가 조달 관련 고위 간부의 부적절한 행위를 조사 중이라는 보도도 확인했다.",
+      "original": "Great Britain’s crisis-hit grid operator to scrap bonuses for bosses",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses",
+      "published": "2026-12-17T00:25+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/c0639f38-e7fa-4623-a050-b76868d1b03c?syn-25a6b1a6=1",
+          "original": "No bonuses this year for British grid operator bosses after damning report"
+        }
+      ]
+    },
+    {
+      "id": "w103",
+      "region": "유럽",
+      "title": "버넘의 150파운드 징수안, BBC를 더 부유하고 더 분열되게 할 수도",
+      "summary": "연 150파운드를 가구마다 부과하는 '국가 미디어 라이선스' 안은 BBC의 수입을 수억 파운드 늘려 재정적 미래를 확보할 가능성이 크다. 현행 180파운드 TV 라이선스를 대체하며 2028년부터 적용된다는 계획이다. 저소득층에게는 100파운드 요금이 적용된다. FT는 이 안이 BBC를 재정적으로 더 풍족하게 만들지만 정치적 논쟁을 키울 수 있다고 분석했다.",
+      "original": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0?syn-25a6b1a6=1",
+      "published": "2026-12-17T00:47+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+          "original": "New BBC licence fee plan for every household set out by culture secretary"
+        }
+      ]
+    },
+    {
+      "id": "w82",
+      "region": "유럽",
+      "title": "임페리얼 브랜즈, 285억 파운드 인수 제안…알트리아·JT 세 번째 입찰",
+      "summary": "런던 상장사 임페리얼 브랜즈에 대해 알트리아와 일본담배(JT)가 세 번째 인수 제안을 냈다. 제안 금액은 285억 파운드다. 담배 업계의 재편 움직임이 이어지고 있음을 보여준다.",
+      "original": "Imperial Brands receives new £28.5bn takeover offer",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
+      "published": "2026-12-17T02:32+09:00"
+    },
+    {
+      "id": "w88",
+      "region": "유럽",
+      "title": "템스 워터 인수안 옹호…'모든 벌금 납부' 약속",
+      "summary": "London & Valley Water 컨소시엄의 존 허턴 독립 회장 예정자는 템스 워터를 정상화하는 가장 빠르고 확실한 방안이라며 제안서를 옹호했다. 이 안에 따르면 템스 워터가 모든 벌금을 내게 된다고 주장했다. 앞서 스티브 리드 전 환경장관은 템스 워터가 오염 벌금을 면제받는 데 불편함을 드러낸 바 있다.",
+      "original": "Under our plan to secure Thames Water’s future, it would pay all of its fines | Letter",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/under-our-plan-to-secure-thames-water-future-it-would-pay-all-of-its-fines",
+      "published": "2026-12-17T02:49+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "유럽",
+      "title": "택배사 에브리, 기사 임금 부당 축소 의혹…사기 수사 착수",
+      "summary": "영국 택배사 에브리의 고위 직원들이 수백 명의 배송 기사에게 임금을 덜 주면서 회사 매출을 부풀렸다는 의혹을 받고 있다. 두 명의 남성 직원이 택배 물량을 일부러 잘못 분류해 기사 보수를 낮췄다는 혐의로 체포됐다. 중대사기수사청(SFO)은 이 사안을 '대규모' 사기 의혹으로 보고 수사하고 있다. 수사가 본격화되면서 회사의 경영 리스크가 커지고 있다.",
+      "original": "Evri faces fraud investigation over alleged underpayment of drivers",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+      "published": "2026-12-17T02:57+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+          "original": "Two arrested in fraud investigation at Evri"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "region": "유럽",
+      "title": "영국 FCA 위원장, 91억 파운드 보상안 철회 뒤에도 CEO 지지",
+      "summary": "영국 금융감독청(FCA)의 위원장이 데이터 오류로 91억 파운드 규모 자동차 대출 보상안이 갑자기 취소된 뒤 니킬 라티 최고경영자를 지지했다. 라티 CEO는 사퇴 압박을 받고 있다. 하원 재무위원회는 FCA 경영진을 상대로 데이터 실수로 자동차 금융 스캔들 피해자들의 구제가 늦어진 경위를 따져 물었다. 보상 지연이 길어지며 금융당국의 신뢰성 논란이 이어지고 있다.",
+      "original": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
+      "published": "2026-12-17T03:34+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/ee5c6850-960d-42cf-b707-841f8193a38d?syn-25a6b1a6=1",
+          "original": "MPs slam UK regulator over botched car finance compensation scheme"
+        }
+      ]
+    },
+    {
+      "id": "w51",
+      "region": "유럽",
+      "title": "알트넷 M&A에 영국 경쟁당국 시험대…광대역 시장 약화 우려",
+      "summary": "영국 경쟁시장청(CMA)이 알트넷(소규모 광대역 통신사) 인수합병을 어떻게 판단할지가 주목받고 있다. FT는 경쟁을 보호하려다 영국 광대역 시장을 약화시키고, 장기적으로 소비자에게 불리하게 만들 위험이 있다고 지적했다.",
+      "original": "Altnet M&A tests the UK’s willingness to move with the times",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1",
+      "published": "2026-12-17T03:48+09:00"
+    },
+    {
+      "id": "w94",
+      "region": "중국",
+      "title": "미 기소 직후 중국 전자업체 회장 사임…엔비디아 칩 우회 혐의",
+      "summary": "Jiangsu Lettall Electronic의 Shuwei 'Sam' Shao 회장이 월요일 사임했다. 며칠 전 미국 검찰은 그가 싱가포르 클라우드 업체 Megaspeed에 엔비디아 칩이 든 서버를 중국으로 우회시키는 데 관여했다는 혐의로 기소했다고 밝혔다. 로이터는 사임이 기소 직후 이뤄졌다고 전했다.",
+      "original": "Chinese electronics chairman quits after US Nvidia chip indictment",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+      "published": null
+    },
+    {
+      "id": "w56",
+      "region": "중국",
+      "title": "시진핑, 증시가 우려하는 '공동부유' 구호 재부상",
+      "summary": "닛케이는 시진핑 국가주석이 시장이 우려해 온 '공동부유(common prosperity)' 구호를 다시 꺼냈다고 분석했다. 민간 기업과 투자 심리에 미칠 영향이 주목된다.",
+      "original": "Analysis: Xi Jinping revives 'common prosperity' slogan feared by markets",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-jinping-revives-common-prosperity-slogan-feared-by-markets",
+      "published": null
+    },
+    {
+      "id": "w81",
+      "region": "중국",
+      "title": "중국 시멘트 과잉생산, 아시아 넘어 남미로 확장",
+      "summary": "국내 수요 부진이 이어지며 중국 건자재 기업들이 해외 성장처를 찾고 있다. 수출이 어려운 시멘트까지 해외로 나가고 있다. 닛케이는 중국의 과잉생산이 물결처럼 세계로 번지고 있다고 짚었다.",
+      "original": "China's cement overcapacity drives expansion from Asia to South America",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/construction/china-s-cement-overcapacity-drives-expansion-from-asia-to-south-america",
+      "published": null
+    },
+    {
+      "id": "w30",
+      "region": "중국",
+      "title": "중국 미국 국채 보유 18년 만의 최저…5개월 연속 감소",
+      "summary": "중국이 10월 미국 국채 보유액을 5,587억 달러로 줄였다. 9월의 5,639억 달러에서 감소한 것으로, 5개월 연속 줄어든 것이다. 보유액은 18년 만에 최저 수준이다. 미·중 긴장과 미국 재정 전망에 대한 우려가 배경으로 꼽힌다. 미 재무부가 화요일 발표한 자료에 따른 것이다.",
+      "original": "China’s holdings of US Treasuries hit 18-year low amid American debt concerns",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/economic-indicators/article/3378234/chinas-holdings-us-treasuries-hit-18-year-low-amid-american-debt-concerns",
+      "published": "2026-12-16T10:30+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "중국",
+      "title": "광둥 Shiziyang 대교 공정 이정표…엔지니어링 기록 5개 경신 예정",
+      "summary": "중국 광둥성 남부의 Shiziyang 대교 건설이 주요 공정 단계를 통과했다. 엔지니어들이 설치용 고가 작업 플랫폼(캐트워크)을 완성해 다음 단계 작업을 시작할 수 있게 됐다. 이 다리는 공학 기록 5개를 경신할 것으로 알려졌다. 대만구(Greater Bay Area) 교통망 확충의 일환이다.",
+      "original": "The China mega-bridge set to break 5 world records just passed a milestone",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
+      "published": "2026-12-16T17:05+09:00"
+    },
+    {
+      "id": "w15",
+      "region": "중국",
+      "title": "시진핑, 현대 산업체계 구축 강조…'함정' 경고",
+      "summary": "공산당 이론지 치우스(Qiushi) 최신호에 실린 시진핑 국가주석의 글은 현대 산업체계 구축을 견실하게 추진할 것을 촉구했다. 기술 발전을 더 지속 가능한 성장 동력으로 바꾸는 것이 핵심 과제로 제시됐다. 화요일 발표된 이 글은 시진핑의 연설을 엮은 것이다. 경제 구조 전환 방향에 대한 당의 공식 메시지로 읽힌다.",
+      "original": "Xi Jinping warns of ‘pitfalls’ as China builds modern industrial system",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3378233/xi-jinping-warns-pitfalls-china-builds-modern-industrial-system",
+      "published": "2026-12-16T18:00+09:00"
+    },
+    {
+      "id": "w7",
+      "region": "중국",
+      "title": "중국-유럽 철도 익스프레스, 하이난까지 확대…러시아행 첫 열차",
+      "summary": "중국 남부의 섬 성 하이난이 중국-유럽 철도 익스프레스 네트워크에 합류했다고 SCMP가 전했다. 이 섬에서 처음으로 국제 육상 물류 노선이 열려 러시아행 첫 열차가 출발했다. 열차는 약 28일 만에 섬에서 모스크바까지 물자를 운송하며, 기존 60일 안팎이 걸리는 해상 운송보다 기간을 절반 이상 줄인다. 물류 경로가 다변화되는 신호다.",
+      "original": "China-Europe Railway Express network extends to island province Hainan",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378310/china-europe-railway-express-network-extends-island-province-hainan",
+      "published": "2026-12-16T20:30+09:00"
+    },
+    {
+      "id": "w9",
+      "region": "아시아",
+      "title": "무라타, 복잡해지는 전자기기 설계 돕는 AI 에이전트 개발",
+      "summary": "무라타제작소가 전자기기 설계 시 부품 선택을 돕는 인공지능 에이전트를 개발하고 있다고 닛케이 아시아가 전했다. 목표는 부품 선택 단계의 수요를 잡는 것이다. 전자기기 복잡성이 커지면서 설계 장벽이 높아진 데 따른 대응이다.",
+      "original": "Japan's Murata eyes AI agents as electronic devices become more complex",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex",
+      "published": null
+    },
+    {
+      "id": "w17",
+      "region": "아시아",
+      "title": "트렌드마이크로, 일본 사이버 공격 급증에도 수익으로 연결 못해",
+      "summary": "일본에서 사이버 공격이 잇따르고 있지만 사이버 보안 업체 트렌드마이크로의 이익은 늘지 않고 있다. 일본은 이 회사의 최대 시장인데도 그렇다. 공격 증가가 곧바로 실적 개선으로 이어지지 않는 구조를 보여준다.",
+      "original": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/cybersecurity/trend-micro-struggles-to-cash-in-on-blitz-of-japan-cyberattacks",
+      "published": null
+    },
+    {
+      "id": "w25",
+      "region": "아시아",
+      "title": "대한항공, 아시아나 흡수…38년 아시아나 역사 마침표",
+      "summary": "아시아나항공 OZ1073편이 수요일 밤 10시 30분경 인천국제공항에 착륙하며 38년 역사를 마쳤다. 이 항공기는 나리타에서 이륙해 약 2시간 만에 도착했다. 대한항공이 아시아나를 흡수하면서 아시아·태평양 지역의 항공 거인이 탄생했다. 노선과 조직 통합이 뒤따를 전망이다.",
+      "original": "Korean Air absorbs Asiana to form Asia-Pacific aviation giant",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/korean-air-absorbs-asiana-to-form-asia-pacific-aviation-giant",
+      "published": null
+    },
+    {
+      "id": "w38",
+      "region": "아시아",
+      "title": "앤스로픽 초기 투자자, 일본에 물리 AI 개발 허브 추진",
+      "summary": "앤스로픽의 초기 투자자가 일본에 물리(피지컬) AI 개발 허브를 세우려 한다. 최대 150억 달러 투자를 검토하고 있으며, 일본과 서방 기업들이 컴퓨팅 자원을 모아 로봇 분야에서 중국을 따라잡으려는 구상이다. 닛케이가 보도했다.",
+      "original": "Early Anthropic investor bets on Japan as physical AI hub",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub",
+      "published": null
+    },
+    {
+      "id": "w50",
+      "region": "아시아",
+      "title": "니덴, 적정 감사의견 못 받아도 자동 상장폐지 안 돼",
+      "summary": "스캔들에 휩싸인 일본 모터 제조사 니덴은 적정 감사보고서를 받지 못했다는 이유만으로 자동 상장폐지되지는 않는다. 일본거래소그룹의 자율규제 책임자가 닛케이에 이같이 밝혔다. 니덴의 도쿄증시 거취는 여전히 불확실한 상태다. 감사 문제만으로 상장이 좌우되지는 않는다는 점이 확인됐다.",
+      "original": "Nidec won't be delisted solely over lack of clean audit: Tokyo bourse",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/equities/nidec-won-t-be-delisted-solely-over-lack-of-clean-audit-tokyo-bourse",
+      "published": null
+    },
+    {
+      "id": "w61",
+      "region": "아시아",
+      "title": "JX금속, 반도체 소재 투자 확대로 구리 가격 의존 탈피 모색",
+      "summary": "일본 JX 금속은 반도체 소재 분야 투자를 확대하는 방안을 준비하고 있다. 구리 가격에 실적이 좌우되는 구조에서 벗어나려는 것이다. 회사는 AI 관련 투자 흐름에 편승해 부진한 주가를 살리려 하고 있다.",
+      "original": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment",
+      "published": null
+    },
+    {
+      "id": "w85",
+      "region": "아시아",
+      "title": "동티모르, 일본 기업에 '블루오션'…ASEAN 신규 회원국 주목",
+      "summary": "동티모르는 새 ASEAN 회원국이 된 뒤 법률과 인프라를 빠르게 정비하고 있다. 이에 일본 기업들이 미개척 시장에 관심을 보이고 있다. 닛케이는 이 나라를 일본 기업에 '블루오션'으로 소개했다.",
+      "original": "East Timor offers 'blue ocean' in Southeast Asia for Japan companies",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-trends/east-timor-offers-blue-ocean-in-southeast-asia-for-japan-companies",
+      "published": null
+    },
+    {
+      "id": "w99",
+      "region": "아시아",
+      "title": "일본·대만, 포괄 경제협정 체결…중국 긴장 속 무역 전략 이정표",
+      "summary": "일본과 대만은 수요일 도쿄에서 열린 회담에서 포괄적 경제협정에 서명했다. 대만 측은 이를 국제 무역 전략의 이정표라고 평가했다. 중국과 긴장이 이어지는 가운데 나온 협정이다.",
+      "original": "Taiwan and Japan sign strategic economic deal amid China tensions",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+      "published": null
+    },
+    {
+      "id": "w102",
+      "region": "아시아",
+      "title": "인도 Samvardhana Motherson, 일본·필리핀 부품사 인수로 다변화",
+      "summary": "인도 최대 자동차 부품사 Samvardhana Motherson이 수요일 필리핀의 IMI(Integrated Micro-Electronics)와 일본 아케보노 브레이크 공업을 인수하겠다고 밝혔다. 핵심 자동차 부품 사업을 넘어 사업 다각화를 추진하는 움직임이다. 인수 대상은 전자 부품과 브레이크 분야에 걸쳐 있다.",
+      "original": "Indian auto parts maker Motherson buys Japanese, Philippine firms",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/indian-auto-parts-maker-motherson-buys-japanese-philippine-firms",
+      "published": null
+    },
+    {
+      "id": "w1",
+      "region": "아시아",
+      "title": "11월 일본 수출 11.5% 증가…2월 이후 최저, 예상 밑돌아",
+      "summary": "일본의 11월 수출은 전년 대비 11.5% 늘어 2월 이후 가장 느린 증가세를 보였다. 로이터 전문가 설문의 평균 예상치 15.1%에 크게 못 미쳤고, 10월의 20.5% 상승률에서도 크게 낮아졌다. 북미향 수출 증가율은 10월 24%에서 6.8%로 떨어졌고, 북미와 서유럽향 선적이 둔화된 것이 원인으로 지목됐다. 수입은 예상을 웃돌았다고 전해졌다.",
+      "original": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "published": "2026-12-16T10:30+09:00"
+    },
+    {
+      "id": "w68",
+      "region": "아시아",
+      "title": "일본은행 12월 회의 미리보기…18일 결정 주목",
+      "summary": "FT는 12월 18일로 예정된 일본은행(BOJ) 12월 금융정책 회의에서 무엇을 봐야 하는지 정리했다. 회의 결과는 엔화와 일본 증시 등 시장 반응에 영향을 줄 수 있다.",
+      "original": "MPR preview: Bank of Japan’s December meeting",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
+      "published": "2026-12-17T03:10+09:00"
+    },
+    {
+      "id": "w72",
+      "region": "글로벌",
+      "title": "AI 붐에 범용 D램 가격, 첨단 AI 메모리 가격 역전",
+      "summary": "AI 투자 붐으로 범용 D램 반도체 공급이 부족해지면서 가격이 AI용 첨단 메모리 제품을 웃돌게 됐다. 닛케이는 이같이 보도했다. 메모리 공급 부족이 반도체 가격 구조를 바꾸고 있다.",
+      "original": "Conventional DRAM price tops advanced memory chips on AI boom",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom",
+      "published": null
+    },
+    {
+      "id": "w107",
+      "region": "글로벌",
+      "title": "캐나다, 중국 기업의 아르헨티나 리튬 광산 지분 인수 불허",
+      "summary": "중국 부동산 회사가 캐나다 자원 개발사로부터 아르헨티나 리튬 광산의 지배 지분을 사려던 계획이 캐나다 정부 심사에서 거부됐다. 정부가 검토 끝에 내린 결정이다. 핵심 광물을 둘러싼 중국 자본의 투자 심사가 까다로워지고 있음을 보여준다.",
+      "original": "Canada blocks Chinese deal for Argentina lithium mine after review",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review",
+      "published": null
+    },
+    {
+      "id": "w98",
+      "region": "글로벌",
+      "title": "G20 도랄 선언, 기후·우크라이나 전쟁 언급 빠져…AI 용어 포함",
+      "summary": "트럼프 행정부가 마무리한 G20 정상회의 선언은 경제 성장, 에너지 안보, 혁신을 우선시했다. 대신 기후변화와 러시아-우크라이나 전쟁은 언급되지 않았다. 트럼프 정부가 쓰는 AI 관련 용어가 선언문에 포함됐다. G20 정상회의 이후 선언에서 우크라이나 전쟁이 명시되지 않은 것은 처음이다.",
+      "original": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "published": "2026-12-16T19:21+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+          "original": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests"
+        }
+      ]
+    },
+    {
+      "id": "w100",
+      "region": "글로벌",
+      "title": "이란, 호르무즈 해협 주변 유조선 공격 강화…원유 교역 압박",
+      "summary": "이란이 호르무즈 해협 주변에서 유조선에 대한 공격을 늘려 원유 교역을 압박하고 있다. 미국과 이스라엘이 최근 전쟁을 시작한 이후 가장 극심한 공격 주간 가운데 하나로 기록됐다. 해상 운송이 막히면 원유 가격과 물류비에 영향을 줄 수 있다.",
+      "original": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+      "published": "2026-12-17T01:36+09:00"
+    },
+    {
+      "id": "w45",
+      "region": "글로벌",
+      "title": "오픈AI '스카이다이브', 말로 컴퓨터를 제어하는 소비자 AI로 호평",
+      "summary": "초기 사용자들은 음성으로 컴퓨터를 조작하는 오픈AI의 도구 '스카이다이브'에 호평을 보냈다. 다만 프라이버시 문제와 토큰 사용량 요구에 대한 우려도 함께 제기됐다. FT는 소비자 AI의 새로운 돌파구로 평가했다.",
+      "original": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
+      "published": "2026-12-17T03:57+09:00"
+    },
+    {
+      "id": "w39",
+      "region": "글로벌",
+      "title": "엔비디아, 앤스로픽에 170억 달러 칩 판매 임박",
+      "summary": "FT에 따르면 엔비디아가 앤스로픽에 약 170억 달러 규모의 칩을 판매하는 거래가 임박했다. 이 칩 판매는 젠슨 황이 아폴로 글로벌, 블랙스톤, 골드만삭스 등과 체결한 거래 패키지의 첫 단계다. 월가 금융이 결합된 구조라는 점이 특징이다. AI 인프라 투자가 금융 조달과 함께 확대되는 흐름을 보여준다.",
+      "original": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+      "published": "2026-12-17T04:06+09:00"
+    },
+    {
+      "id": "w37",
+      "region": "글로벌",
+      "title": "칼시 거래자들, 비트코인 10만 달러 전 2.5만 달러 도달 46%",
+      "summary": "예측시장 칼시의 거래자들은 비트코인이 10만 달러에 도달하기 전에 2만 5000달러에 먼저 닿을 확률을 46%로 봤다. 비트코인은 12월 5일 4만 907달러까지 밀려 2024년 1월 이후 최저를 기록했다. 같은 시장에서 당일에는 하락 확률이 60%로 더 높게 거래됐다. 연말 변동성이 큰 가상자산 시장의 불안을 보여준다.",
+      "original": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "published": "2026-12-17T06:18+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "글로벌",
+      "title": "아르헨티나, 2027년 예비선거 취소…밀레이 정부 입지 강화",
+      "summary": "아르헨티나 의회가 2027년 예비선거를 취소하면서 자유시장주의를 내세운 하비에르 밀레이 대통령에게 유리한 상황이 됐다. FT에 따르면 의회는 10월 대선을 앞두고 시장 혼란을 피하려는 목적으로 이 선거를 중단시켰다. 정치적 불확실성을 줄이려는 판단으로 보인다.",
+      "original": "Argentina cancels 2027 primary elections in boost to Milei",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+      "published": "2026-12-17T06:55+09:00"
+    }
+  ]
+}

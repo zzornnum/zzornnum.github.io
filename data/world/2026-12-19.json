@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T07:55+09:00",
+  "items": [
+    {
+      "id": "w1",
+      "region": "미국",
+      "title": "일본은행, 기준금리 1.5%로 인상…31년 만의 최고치",
+      "summary": "일본은행(BOJ)이 기준금리를 0.25%포인트 올려 1.5%로 인상했다. 31년 만의 최고 수준이며 표결은 7대 2로 가결됐고, 반대표를 던진 위원은 아사다 도리이치로와 사토 아야노였다. 11월 근원 소비자물가(신선식품 제외)는 2.6%로 1년 만에 가장 높았고, 식품과 에너지를 모두 뺀 기준은 2.2%로 보합이었다. 에너지 가격이 7.7% 올라 물가 상승을 가장 크게 끌어올렸다. 일본은행은 기업의 임금 인상분이 판매 가격에 전가되면서 물가가 오르고 있다고 밝혔다.",
+      "original": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published": "2026-12-18T12:58+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "original": "Japan lifts interest rate again, ending the year with most hikes since 1989"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "앤스로픽, 나스닥100 편입 예정…지수 자금 유입 기대",
+      "summary": "앤스로픽이 금요일 장 마감 후 나스닥100 지수에 편입될 전망이다. AI 대형주를 빠르게 지수에 넣는 최근 흐름의 연장선이다. JP모건은 나스닥100을 추종하는 인베스코 QQQ 트러스트에서 약 187억 달러의 ETF 자금 유입이 있을 것으로 추정했고, 앤스로픽의 지수 비중은 약 2.4%가 될 것으로 전해졌다. 주가는 12월에만 29% 올랐다. 보호예수 해제와 헤지펀드 매도 우려에도 편입 효과로 주가가 오를 수 있다는 분석이다.",
+      "original": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "published": "2026-12-19T00:00+09:00"
+    },
+    {
+      "id": "w38",
+      "region": "미국",
+      "title": "중국 ‘충동구매 방지’ 앱 인기…이용자 100만 명 돌파",
+      "summary": "중국에서 소비자가 충동구매를 참도록 돕는 새로운 앱이 늘고 있다. 바지 한 벌이나 테이크아웃 커피 같은 지출을 막기 위해 낯선 사람에게 지출 거부권을 주는 방식이다. 가입자는 100만 명을 넘었다고 MarketWatch가 전했다. 이 앱 운영사들은 이런 서비스로 수익을 낼 방법을 모색하고 있다.",
+      "original": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "published": "2026-12-19T03:25+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "미국",
+      "title": "페렐라 와인버그 주가 급락…핵심 인력 이탈 위험 부각",
+      "summary": "페렐라 와인버그 주가가 급락하면서 월가 투자은행의 ‘레인메이커(핵심 영업 인력)’ 이탈 위험이 드러났다. 칼럼은 은행 예금 인출을 뜻하는 ‘뱅크런’에 빗대 ‘레인메이커 런’을 올해 월가 기업의 가장 큰 위협 중 하나로 꼽았다.",
+      "original": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "published": "2026-12-19T05:47+09:00"
+    },
+    {
+      "id": "w17",
+      "region": "미국",
+      "title": "대마 관련주 급락…판사, 기호용 대마 재분류 반대 권고",
+      "summary": "미국 마약단속국(DEA) 행정판사가 기호용 대마의 약물 분류 변경에 반대한다고 권고하자 대마 관련주가 급락했다. 한 대마 ETF는 금요일 하루 25% 떨어져 마감했다.",
+      "original": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "published": "2026-12-19T06:37+09:00"
+    },
+    {
+      "id": "w11",
+      "region": "미국",
+      "title": "엔비디아, AI 대장주에서 부진주로 전락",
+      "summary": "엔비디아 주가는 올해 주요 반도체 지수에서 두 번째로 낮은 성과를 보이고 있다. 한때 시장에서 가장 뜨거웠던 AI 거래가 부진한 종목으로 바뀐 흐름을 보여준다.",
+      "original": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "published": "2026-12-19T06:47+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "BofA “AI 반대 매매”로 사이버보안주 주목",
+      "summary": "BofA 애널리스트는 사이버보안 수요가 AI 투자 속도와 무관하게 유지된다고 분석했다. 강력한 AI 모델이 공격자의 손에 머무는 한 AI 지출이 가속하든 둔화하든 보안 수요는 살아 있다는 논리다. 이른바 ‘AI 반대 매매(contra-AI trade)’로서 대부분의 시나리오에서 수익을 낼 수 있는 구조라는 평가다.",
+      "original": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "published": "2026-12-19T07:01+09:00"
+    },
+    {
+      "id": "w89",
+      "region": "유럽",
+      "title": "버넘 계획, 일자리 잃은 사람에게 더 높은 복지급여",
+      "summary": "앤디 버넘 총리는 10년 계획에서 일자리를 잃은 사람에게 한 번도 일해 본 적 없는 사람보다 더 높은 급여를 주겠다고 밝혔다. 기존 보험료 납부 이력이 있는 사람에게 일시적으로 급여를 더해 주는 새로운 유형의 급여를 도입한다. 장애급여 개편과 함께 10년 넘게 이어진 영국 복지제도의 가장 큰 변화 중 하나다. 정부는 복지 전체 비용을 줄이고 더 많은 사람을 일터로 보내려 한다고 설명했다.",
+      "original": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+      "published": "2026-12-18T07:52+09:00"
+    },
+    {
+      "id": "w39",
+      "region": "유럽",
+      "title": "아마존·월마트, 더 빠른 배송 경쟁에 수십억 달러 투입",
+      "summary": "아마존과 월마트가 배송 속도를 높이기 위해 수십억 달러를 투자하고 있다. 연말 쇼핑 시즌을 맞아 두 회사는 더 많은 상품에 대해 당일 및 수시간 배송을 홍보하고 있다. 미국 온라인 소매 시장 점유율은 아마존이 약 40%, 월마트가 9%로 각각 1위와 2위다. 이 경쟁은 미국 유통 시장 지배력 싸움의 일부다.",
+      "original": "Amazon versus Walmart – the race for faster delivery",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T09:02+09:00"
+    },
+    {
+      "id": "w60",
+      "region": "유럽",
+      "title": "가상자산 도난액 90억 달러 돌파…사상 최고치",
+      "summary": "올해 가상자산 도난액이 최소 90억 달러(약 70억 파운드)로 전년보다 두 배 넘게 늘어 사상 최고치를 기록했다고 두 시장정보업체가 밝혔다. 이 가운데 상당액은 10월 바이낸스 거래소에서 발생한 63억 달러 규모의 해킹과 관련이 있다. 블록체인 분석업체 체이널리시스는 올해 40건 이상의 공격으로 거의 80억 달러가 털렸다고 집계했고, 북한 연계 해커들이 배후로 지목됐다. 북한은 관련 의혹을 부인하고 있다.",
+      "original": "Crypto thefts soar past $9bn to new high, researchers say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T11:13+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "유럽",
+      "title": "중국계 영국 물류창고서 임금 체불·무급 노동 의혹",
+      "summary": "가디언의 잠입 취재에 따르면 쉬인과 틱톡샵에 상품을 공급하는 중국계 물류업체 슈퍼 스마트 서비스(Super Smart Service)의 영국 미드랜즈 창고에서 임금 체불이 이어지고 있다. 대행사 소속 노동자들은 주 6일, 하루 12시간씩 일하면서도 임금·휴가 수당·병가 수당을 제대로 받지 못하는 것으로 나타났다. 신규 입사자들은 정식 채용 전 몇 시간씩 무급으로 일해야 하는 경우도 있었다. 고용법 위반 여부를 조사하는 기관이 살펴볼 만한 사안이라는 전문가 의견도 나왔다.",
+      "original": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+      "published": "2026-12-18T15:00+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "유럽",
+      "title": "ECB 임금 추적지표, 2027년 임금 상승률 2.7% 전망",
+      "summary": "ECB의 헤드라인 임금 추적지표는 2027년 협상 임금 상승률이 2.7%가 될 것으로 나타났다. 단체협약이 적용되는 근로자의 30.6%를 포괄한 추정치다. 2026년 상승률 2.3%는 2024년 하반기 일회성 지급금이 2025년 기준선을 높인 기저효과 때문에 낮았으며, 이 효과는 2027년에 사라진다. 새 협약이 반영되면서 2027년 1분기 전망은 0.1%포인트, 3분기 전망은 0.3%포인트 상향 수정됐다.",
+      "original": "ECB wage tracker at 2.7% in 2027",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "published": "2026-12-18T18:00+09:00"
+    },
+    {
+      "id": "w40",
+      "region": "유럽",
+      "title": "영국 11월 자동차 생산 16.1% 감소…1952년 이후 최저",
+      "summary": "영국의 11월 자동차·상용차 생산량은 전년 대비 16.1% 줄어 5만 5,369대를 기록했다. 승용차 생산은 17.4% 감소한 5만 2,176대로, 1952년 이후 가장 낮은 11월 수준이다. BMW 미니 옥스퍼드 공장이 부품 부족으로 2주간 가동을 멈춘 것이 영향을 줬다. 11월 대EU 승용차 수출은 13.4%, 미국 수출은 8.8% 줄었다.",
+      "original": "UK car production slumps to lowest November level since 1952",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+      "published": "2026-12-18T19:25+09:00"
+    },
+    {
+      "id": "w12",
+      "region": "유럽",
+      "title": "GTA VI 출시 효과에 영국 11월 소매판매 증가",
+      "summary": "영국 11월 소매판매량은 전월 대비 0.3% 늘어 예상보다 나은 결과를 기록했다고 영국 통계청(ONS)이 발표했다. 블랙프라이데이 할인이 수요를 끌어올린 가운데 지난달 출시된 GTA VI가 큰 역할을 했다. GTA VI는 첫 전체 판매일에 38억 달러(29억 파운드)의 기록적인 소매 매출을 올리며 역대 가장 큰 엔터테인먼트 출시로 평가됐다. 11월 출시된 ‘젤다: 오카리나 오브 타임’ 리메이크도 게임·게임기 판매 호조에 기여했다.",
+      "original": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:28+09:00"
+    },
+    {
+      "id": "w4",
+      "region": "유럽",
+      "title": "영국 건설업체 카르텔 적발…학교·병원 입찰 담합",
+      "summary": "영국 경쟁시장청(CMA)은 건설업계 카르텔이 공공 사업 입찰을 대규모로 담합했다는 잠정 결론을 내렸다. 13개 계약업체와 건물 감정사가 불법 카르텔을 형성해 학교·병원·요양시설·대학·주택 등 1,100건 이상의 입찰을 조작한 것으로 추정됐다. 업체들은 해외 여행, 스포츠 행사, 식사 모임 등을 통해 네트워크를 유지했고, 메신저와 대포폰으로 활동을 숨겼다. 납세자가 공공 프로젝트에서 과다 청구 피해를 입었다는 판단이며, 이번 결론은 잠정 판정이다.",
+      "original": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:20+09:00",
+      "also": [
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "original": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "region": "유럽",
+      "title": "ECB, 디지털 유로 파일럿 준비 진행 보고서 발표",
+      "summary": "ECB는 12월 2일 디지털 유로 프로젝트 보고서를 발표하고, 잠재적 도입을 위한 준비가 상당히 진전됐다고 밝혔다. 기술 기반 구축과 파일럿 준비가 이뤄지고 있으며 파일럿은 2027년 하반기에 시작될 예정이다. 같은 기간 ECB 정책이사회는 그리스 중앙은행의 내부 신용평가 시스템을 2027년 1월 1일부터 유로시스템 신용평가 체계에 수용하기로 결정했다.",
+      "original": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "published": "2026-12-18T23:00+09:00"
+    },
+    {
+      "id": "w33",
+      "region": "유럽",
+      "title": "앤스로픽 영국 직원 1인당 평균 보수 120만 파운드",
+      "summary": "가디언 보도에 따르면 앤스로픽의 영국 직원들은 지난해 평균 120만 파운드의 보수를 받았다. 전년 평균 56만 파운드의 거의 두 배다. 영국 내 인건비는 1억 2,080만 파운드로, 런던 사무소 직원 103명에 해당한다. 회사는 영국 인력을 1년 사이 거의 두 배로 늘렸고, 최대 800명을 수용할 새 런던 사무실을 계획하고 있다. 11월 기업공개로 회사 가치가 1.5조 달러로 평가되면서 많은 직원이 이른바 ‘종이 백만장자’가 됐을 것으로 추정된다.",
+      "original": "Anthropic paid UK staff £1.2m on average last year",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "published": "2026-12-18T23:57+09:00"
+    },
+    {
+      "id": "w26",
+      "region": "유럽",
+      "title": "영국 크리스마스 ‘패닉 주말’ 지출 사상 최대 36억 파운드 전망",
+      "summary": "영국에서 크리스마스 직전 마지막 주말인 ‘패닉 주말’ 지출이 사상 최대인 36억 파운드에 이를 것으로 예상된다. 이는 지난해 같은 주말보다 4% 많은 규모다. 패션 소매업체들이 가격을 낮춰 막판 쇼핑객을 끌어들이고 있다. 리서치업체 GlobalData에 따르면 오프라인과 온라인을 합쳐 5,070만 명이 쇼핑에 나서 지난해보다 2.2% 늘어날 전망이다. 온라인 소매의 증가폭은 상대적으로 완만할 것으로 보인다.",
+      "original": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+      "published": "2026-12-19T01:07+09:00"
+    },
+    {
+      "id": "w62",
+      "region": "중국",
+      "title": "중국 청년 실업률 3개월 연속 하락…11월 16.7%",
+      "summary": "중국의 16~24세 도시 청년(학생 제외) 실업률이 11월 16.7%로 3개월 연속 하락했다. 10월 17.2%에서 낮아졌고, 전년 같은 달보다도 0.2%포인트 낮은 수준이다. 베이징은 고용 안정을 정책 우선순위로 내세우고 있다. 이 지표는 올해 8월 18.9%를 기록해 통계 방식 변경 이후 최고치를 찍은 바 있다.",
+      "original": "China’s youth unemployment rate falls again as Beijing steps up jobs push",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
+      "published": "2026-12-18T12:04+09:00"
+    },
+    {
+      "id": "w55",
+      "region": "중국",
+      "title": "상하이 당서기, 반도체 기업 화훙 방문…기술 육성 지속 신호",
+      "summary": "상하이 신임 당서기 장궈칭 부총리는 취임 2주도 안 돼 반도체 파운드리 화훙(Hua Hong)을 방문하며 기술 산업 육성 기조를 이어가겠다는 신호를 보냈다. 그는 집적회로, 바이오의약, 인공지능을 도시의 ‘3대 선도 산업’으로 꼽고 핵심 기술의 돌파구를 마련하라고 강조했다. 이날 푸둥 시찰에서는 로슈 제약 등 기업도 함께 방문했다.",
+      "original": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
+      "published": "2026-12-18T16:00+09:00"
+    },
+    {
+      "id": "w48",
+      "region": "중국",
+      "title": "중국 수출 급증…서방 경쟁사를 고객으로 바꾸는 법",
+      "summary": "SCMP 칼럼은 서방 제조업체들이 중국 수출 공세에서 숨 돌릴 틈을 기대했지만 최근 무역 지표는 더 나빴다고 짚는다. 중국의 11월 달러 기준 수출은 전년 대비 30.2% 늘었고, 1~11월 누적 수출액이 처음으로 4조 달러를 넘었다. 무역흑자는 1조 1,600억 달러로 작년 기록(1조 1,800억 달러)에 근접했다. 필자는 중국 제조업체가 경쟁사에 부품·설비·노하우를 팔아 그들을 고객으로 바꿀 수 있다고 제안한다.",
+      "original": "How China’s exporters can turn foreign rivals into customers",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378247/how-chinas-exporters-can-turn-foreign-rivals-customers",
+      "published": "2026-12-18T17:30+09:00"
+    },
+    {
+      "id": "w34",
+      "region": "중국",
+      "title": "중국, 원자력 핵심 기술 돌파 목표…2030년 국내 공급 확보",
+      "summary": "중국 정부 13개 기관이 목요일 발표한 지침에서 핵심 원자력 기술과 첨단 제품의 돌파구를 마련하고 세계적 경쟁력을 갖춘 선도 기업을 키우겠다고 밝혔다. 2030년까지 핵심 원자력 제품과 기술의 국내 공급을 확보하는 것이 목표다. 2035년까지는 성숙한 원자력 응용 산업을 구축하고 공급망을 더 탄력적이고 자급자족하게 만들겠다고 했다. 원자력 기술은 신에너지, 신소재, 고급 장비, 항공우주로 확산되고 반도체 기술 돌파도 이끌 것으로 전망된다.",
+      "original": "China sets out ambitions for nuclear technology breakthroughs in guidelines",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378612/china-sets-out-ambitions-nuclear-technology-breakthroughs-guidelines",
+      "published": "2026-12-18T18:02+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "중국",
+      "title": "중국, EU 외국보조금 규정 완화 요구…투자 일부 제외 원해",
+      "summary": "중국이 진행 중인 무역 협상에서 EU가 중국 투자를 조사하는 외국보조금규정(FSR)을 조정해 달라고 요구하고 있다고 SCMP가 소식통을 인용해 보도했다. 중국은 그린필드 투자, 이미 필요한 절차를 마친 기존 투자, 회원국 외국인직접투자(FDI) 심사를 통과한 투자를 조사에서 빼 달라고 요구하고 있다. 또 하이브리드 차량 쿼터 제도를 화학 등 다른 분야로 넓히는 논의보다 EU 규정 전반을 논의하길 원한다고 전해졌다. 분석가들은 EU가 입장을 쉽게 바꾸지 않을 것으로 본다.",
+      "original": "Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
+      "published": "2026-12-18T19:00+09:00"
+    },
+    {
+      "id": "w20",
+      "region": "중국",
+      "title": "중국, 2027년 식량 안보 강화…엘니뇨에 농업 대책",
+      "summary": "중국은 연례 농촌공작회의에서 내년 최우선 과제로 재해 완화, 곡물 안정 공급, 농자재 가격 안정을 내세웠다. 강력한 엘니뇨가 2027년 수확에 불확실성을 더하고 있어서다. 신화통신에 따르면 주요 농산물의 안정 공급을 보장하고, 농업 기술 활용과 종자 산업 육성, 농기계 보급 가속화를 추진하기로 했다.",
+      "original": "China steps up food security push as strong El Nino threatens 2027 harvest",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378641/china-steps-food-security-push-strong-el-nino-threatens-2027-harvest",
+      "published": "2026-12-18T21:00+09:00"
+    },
+    {
+      "id": "w15",
+      "region": "중국",
+      "title": "중국, 송전선 제빙에 AI 로봇·드론 투입…전력 수요 사상 최고",
+      "summary": "폭설과 어는 비가 중국 일부 지역을 덮치면서 고압 송전선의 얼음을 제거하는 데 지능형 로봇과 드론이 투입되고 있다. SCMP는 최소 9개 성이 제빙 로봇을 배치했다고 공식 문서와 보도를 토대로 전했다. 우한의 국가전망(State Grid) 현지 공급회사는 10분 안에 500미터 구간의 얼음을 제거하는 신형 로봇을 배치했다. 잇따른 한파로 겨울철 전력 수요가 기록적인 수준에 이르러 전력망 안정성이 위협받고 있다.",
+      "original": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records",
+      "published": "2026-12-18T22:00+09:00"
+    },
+    {
+      "id": "w7",
+      "region": "중국",
+      "title": "세계 투자 3분의 1 증가, 중국은 감소",
+      "summary": "SCMP 칼럼은 올해 1~8월 세계 투자 거래액이 3분의 1 늘어 4조 달러를 넘었다고 짚는다. 미국 기술 분야와 대서양 횡단 매수가 주도했지만 아시아로 가는 투자는 18.1% 줄었고, 중국으로 가는 거래액은 5분의 1 넘게 감소했다. 다만 FII 연구소의 자본이동지수는 173개국 약 5만 2,000건의 거래를 분석해 다른 그림을 보여준다고 밝혔다. 대부분의 국가에서는 거래 건수가 줄고 거래 규모가 커진 해였지만, 중국은 이와 다른 흐름을 보였다는 설명이다.",
+      "original": "China isn’t losing the investment race – it’s running a different one",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one",
+      "published": "2026-12-19T06:30+09:00"
+    },
+    {
+      "id": "w81",
+      "region": "아시아",
+      "title": "우에다 일본은행 총재, 2027년 추가 인상 변수로 임금 제시",
+      "summary": "우에다 가즈오 일본은행 총재는 금요일 임금과 물가 전망, 소비세 인하의 경제적 효과가 앞으로 금리 추가 인상 여부를 판단할 핵심 요소라고 말했다. 일본은행이 2027년 추가 금리 인상을 저울질하는 가운데 나온 발언이다.",
+      "original": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
+      "published": null
+    },
+    {
+      "id": "w9",
+      "region": "아시아",
+      "title": "혼다 49세 신임 CEO 시카마 마히토 취임 예정",
+      "summary": "혼다의 차기 사장 겸 글로벌 CEO로 내정된 49세 시카마 마히토는 엔진 개발부터 자율주행, 소프트웨어 정의 차량까지 기술 경력이 풍부하다. 그는 경영진이 자기 실수를 인정해야 한다고 말해 온 인물이다. 이제 그가 직접 경영 책임을 맡게 된다.",
+      "original": "Honda's young new CEO says bosses own mistakes. Now he's the boss",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-now-he-s-the-boss",
+      "published": null
+    },
+    {
+      "id": "w29",
+      "region": "아시아",
+      "title": "엘니뇨·에너지 위기에 베트남 메콩델타 쌀 농사 위협",
+      "summary": "닛케이아시아는 베트남 메콩델타 농가가 기록적인 엘니뇨 기상 현상과 에너지 위기 속에서 쌀 농사에 타격을 입고 있다고 전했다. 메콩델타에서 40년 넘게 벼농사를 지어 온 농민도 이상기후 피해를 걱정하고 있다. 엘니뇨는 아시아 여러 지역에 큰 피해를 주고 있다.",
+      "original": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
+      "published": null
+    },
+    {
+      "id": "w36",
+      "region": "아시아",
+      "title": "도요타 노조, 7년 만에 기본급 1만 5,000엔 인상 목표",
+      "summary": "도요타 노조는 도요타 자동차와 그룹사 36만 명 이상 조합원을 대표해 내년 봄 노사협상에서 기본급 1만 5,000엔(92달러) 인상을 목표로 한다고 밝혔다. 노조가 구체적인 숫자로 기본급 인상 목표를 제시한 것은 7년 만에 처음이다.",
+      "original": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
+      "published": null
+    },
+    {
+      "id": "w50",
+      "region": "아시아",
+      "title": "간사이전력, 오사카 리가로열호텔 부지 인수…재개발 검토",
+      "summary": "일본 전력사 간사이전력이 투자자 BGO로부터 오사카 리가 로열 호텔과 부지를 인수했다. 회사는 부지를 재개발하고 호텔을 새 건물로 옮기는 방안을 검토하고 있다.",
+      "original": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo",
+      "published": null
+    },
+    {
+      "id": "w57",
+      "region": "아시아",
+      "title": "일본, 2027년 해상풍력 특구 지정…재정 지원 확대",
+      "summary": "일본 정부가 해상풍력 발전을 키우기 위해 재정 지원을 제공하는 방안을 내놓았다. 2027년 해상풍력 개발 특구를 새로 지정할 계획이다. 이는 안정적 에너지 공급을 확보하고 중동산 화석연료 의존도를 줄이기 위한 종합 에너지 전략의 일환이다.",
+      "original": "Japan to boost offshore wind power with financial support",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support",
+      "published": null
+    },
+    {
+      "id": "w64",
+      "region": "아시아",
+      "title": "소프트뱅크·소니 지원 스타트업, 일본형 로봇 AI 모델 개발",
+      "summary": "소프트뱅크와 소니가 지원하는 스타트업 노에트라(Noetra)가 로봇 등 물리 AI용 기반 모델을 개발했다고 일본 국가 AI 컨소시엄이 발표했다. 이 회사는 미국·중국과 최전선 AI에서 정면으로 경쟁하기보다 국내에서 널리 쓸 수 있는 선택지를 제공하는 데 초점을 맞춘다. 일본의 ‘주권 AI’ 흐름의 하나로 볼 수 있다.",
+      "original": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+      "published": null
+    },
+    {
+      "id": "w70",
+      "region": "아시아",
+      "title": "르네사스, 미국 아라스 22억 5,000만 달러에 인수",
+      "summary": "일본 반도체 기업 르네사스 일렉트로닉스가 반도체 기업용 소프트웨어를 만드는 미국 아라스(Aras)를 22억 5,000만 달러에 인수하기로 합의했다. 반도체 업계에서 경쟁력을 높이는 것이 목적이라고 밝혔다.",
+      "original": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
+      "published": null
+    },
+    {
+      "id": "w73",
+      "region": "아시아",
+      "title": "닛신오일리오, 미국 유지종자 업체 인수·이탈리아 공장 건설",
+      "summary": "일본 식용유 제조사 닛신오일리오그룹이 해외 사업 확장을 위해 미국 유지종자 가공업체 보이드 스테이션(Boyd Station)을 인수할 계획이다. 또 이탈리아에 공장을 짓는다. 식용유 및 관련 제품을 만드는 이 회사는 해외 생산 기반을 넓히고 있다.",
+      "original": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory",
+      "published": null
+    },
+    {
+      "id": "w99",
+      "region": "아시아",
+      "title": "싱가포르 기술 허브 지위, 미·중 경쟁 속 시험대",
+      "summary": "닛케이아시아의 에디터스 초이스는 미·중 기술 경쟁과 그로 인한 글로벌 분열 속에서 싱가포르가 긴장을 비교적 잘 헤쳐 왔다고 짚는다. 인구 600만여 명의 이 섬나라는 영어와 중국어에 능통한 인재 덕분에 미국과 중국 양측 기업을 위해 일할 수 있는 독특한 위치를 활용해 왔다. 두 나라 기술 기업 사이에서 인재가 자유롭게 오가는 점이 강점으로 꼽힌다.",
+      "original": "Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry",
+      "published": null
+    },
+    {
+      "id": "w103",
+      "region": "아시아",
+      "title": "키옥시아, 도시바 필리핀 SSD 공장 인수…AI 수요 대응",
+      "summary": "일본 키옥시아 홀딩스가 도시바의 필리핀 반도체 조립 사업을 약 300억 엔(1억 8,600만 달러) 이상에 인수한다. 그동안 외부에 맡겨 온 생산을 내재화해 공급 능력을 강화하려는 것이다. AI 주도의 수요 증가에 대응하기 위한 조치다.",
+      "original": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+      "published": null
+    },
+    {
+      "id": "w109",
+      "region": "아시아",
+      "title": "FDA, 노보 노디스크 차세대 비만 주사제 ‘글렘웨이’ 승인",
+      "summary": "미국 FDA가 노보 노디스크의 차세대 비만 치료 주사제 ‘글렘웨이(Glemway)’를 승인했다. 위고비 성분인 GLP-1에 아밀린 경로를 겨냥한 카그릴린타이드를 결합한 제품으로, 이런 조합이 승인된 것은 처음이다. 노보는 내년 1월 초 미국에서 출시할 계획이다. 월가는 이 약이 일라이 릴리의 젭바운드(Zepbound)에 밀린 시장 점유율을 되찾는 데 도움이 될지 주목하고 있다.",
+      "original": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "published": "2026-12-18T08:15+09:00"
+    },
+    {
+      "id": "w90",
+      "region": "아시아",
+      "title": "한국은행 설립 후 첫 파업 가능성…지방 이전 반발",
+      "summary": "한국은행을 서울 밖으로 옮길 수 있다는 방안에 직원들이 강하게 반발하며 파업 가능성이 거론되고 있다. 한국은행은 1950년 설립 이후 파업을 한 번도 겪지 않았다. 이재명 정부는 수도권 밖으로 공공기관을 옮겨 균형발전을 꾀하고 있다. 신현송 총재는 직원들에게 보낸 서한에서 한국은행은 행정기관이 아니므로 이전 논의에서 그렇게 취급돼서는 안 된다고 강조했다. 중앙은행 독립성과 한국의 국제 신뢰도에 대한 우려도 함께 제기되고 있다.",
+      "original": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "published": "2026-12-18T15:19+09:00"
+    },
+    {
+      "id": "w35",
+      "region": "아시아",
+      "title": "엔비디아, 클라우드 업체에 ‘고객의 고객’ 수출통제 감시 요구",
+      "summary": "CNBC가 입수한 문서에 따르면 엔비디아는 AI 컴퓨팅 제공업체(네오클라우드)에 신규 미국 수출통제 위반 의심 사례를 직접 보고하라고 요구하고 있다. 또 직접 고객의 하위 고객까지 점검하고, 그 기록을 요청 시 엔비디아에 제출하도록 했다. 젠슨 황 CEO는 12월 3일 상원 청문회에서 공급망 여러 단계 아래 칩 사용처를 파악하는 것은 ‘거의 불가능하다’고 말한 바 있다. 칩이 중국으로 흘러간 논란이 워싱턴에서 확산하는 가운데 나온 구체적인 사업 조치다.",
+      "original": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "published": "2026-12-18T22:49+09:00"
+    },
+    {
+      "id": "w63",
+      "region": "아시아",
+      "title": "항공사, 고가 승객 공략 가속…프리미엄 좌석 확대",
+      "summary": "유나이티드와 델타 등 미국 항공사들은 프리미엄 여행이 앞으로 수년간 안정적 수익의 핵심이라고 말한다. 두 배 넘는 요금을 내는 승객을 위해 일반석 공간을 줄이고 있다. 유나이티드는 항공기 좌석 중 일반석 비중을 2022년 약 76.5%에서 올해 74% 가까이로 줄여 주요 미국 항공사 가운데 가장 크게 줄였다. 유나이티드 CFO는 항공기 구성을 그만큼 빨리 바꿀 수 없다고 말했다.",
+      "original": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "published": "2026-12-19T00:21+09:00"
+    },
+    {
+      "id": "w56",
+      "region": "아시아",
+      "title": "아마존, 집라인과 드론 배송 제휴…일부 지역 당일 배송",
+      "summary": "아마존이 드론 배송 일부를 경쟁사인 집라인(Zipline)에 맡기기로 했다. 내년부터 집라인의 드론이 일부 지역에서 당일·초고속 배송 물량을 나른다. 그동안 아마존은 자체 드론 서비스 프라임 에어(Prime Air)에 의존해 왔는데, 이번 제휴로 드론 배송을 미국 더 많은 지역으로 넓히려 한다.",
+      "original": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "published": "2026-12-19T04:25+09:00"
+    },
+    {
+      "id": "w80",
+      "region": "아시아",
+      "title": "이란 유조선 공격 확산에 국제유가 주간 5% 상승",
+      "summary": "이란이 중동 유조선 여러 척을 공격하면서 공급 차질 우려가 커져 국제유가가 주간 5% 넘게 올랐다. 이란 혁명수비대 해군은 수요일 호르무즈 해협 관리에 ‘새로운 단계’에 들어갔다고 선언했다. 24시간 동안 중동 전역에서 최소 8척의 유조선이 공격당한 것으로 알려졌다. 브렌트유는 36센트 오른 배럴당 90.02달러로 마감했고, 서부텍사스산원유(WTI)는 26센트 내린 81.25달러였다. 2월 28일 미국·이스라엘과 이란의 전쟁이 시작된 이후 하루 공격 건수로는 가장 많았다.",
+      "original": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "published": "2026-12-19T05:06+09:00"
+    },
+    {
+      "id": "w21",
+      "region": "아시아",
+      "title": "마이크론, 매출 거의 3배 전망에도 주가 6% 하락",
+      "summary": "마이크론은 올해 마지막으로 실적을 발표한 주요 인프라 기업으로, 예상을 웃도는 실적과 가이던스를 내놓았다. 이번 분기 매출은 전년 대비 거의 세 배가 될 것으로 전망했다. 산제이 메로트라 CEO는 CNBC에 “공급이 수요를 따라잡는 시점이 보이지 않는다”고 말해 AI 투자 둔화 우려를 일축했다. 그러나 주가는 금요일 약 6% 떨어졌고, 이번 분기 24% 하락했지만 연간으로는 180% 넘게 올랐다.",
+      "original": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "published": "2026-12-19T06:27+09:00"
+    },
+    {
+      "id": "w16",
+      "region": "아시아",
+      "title": "미 상무부, 엔티티 리스트에 47곳 추가…메가스피드 포함",
+      "summary": "미 상무부가 국가안보를 이유로 47개 기업을 무역 제재 명단(엔티티 리스트)에 추가했다. 여기에는 싱가포르 기반 클라우드 기업 메가스피드(Megaspeed)의 인도네시아 법인이 포함됐다. 이번 조치는 러트닉 상무장관이 상원 청문회에서 증언한 다음 날 발표됐다. 상무부는 엔비디아의 첨단 칩이 중국으로 흘러 들어가는 문제로 비판을 받아 왔으며, 명단에 오른 일부 기업은 중국에 있다. 메가스피드는 미국 당국의 조사를 받고 있다.",
+      "original": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "published": "2026-12-19T06:38+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "아시아",
+      "title": "앤스로픽 시총 2조 달러 돌파…주가 12% 급등",
+      "summary": "앤스로픽 주가가 금요일 12% 올라 시가총액이 처음으로 2조 달러를 넘었다. 11월 사상 최대 규모로 기업공개(IPO)를 했지만 나스닥 데뷔 후 거래는 순탄하지 않았다. AI 투자에 대한 월가의 회의론이 있었으나 최근 AI 거래에 대한 신뢰가 회복되면서 주가가 힘을 받았다. 11월 25일 이후 하락 마감한 날은 두 번뿐이었다. 기업용 시장에서의 입지와 AI 기반 사이버 공격에 대응하는 기업 보안 역량도 투자자들의 관심을 끌고 있다.",
+      "original": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "published": "2026-12-19T07:13+09:00"
+    },
+    {
+      "id": "w108",
+      "region": "글로벌",
+      "title": "밴스 미 부통령 ‘세계화 시대 종언’ 선언…답 없는 질문 남겨",
+      "summary": "JD 밴스 미국 부통령이 G20을 앞두고 한 연설에서 ‘세계화 시대의 종언’을 선언했다. 다만 FT는 그가 중요한 질문에 답하지 않았다고 지적했다.",
+      "original": "JD Vance calls time on the ‘era of globalism’",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a878faf3-84d3-47aa-9819-83034144e807?syn-25a6b1a6=1",
+      "published": "2026-12-18T23:00+09:00"
+    },
+    {
+      "id": "w104",
+      "region": "글로벌",
+      "title": "2026년 해운 ‘수십 년 만에 가장 위험한 해’…500척 피격",
+      "summary": "FT는 2026년이 걸프 지역부터 흑해까지 분쟁이 이어지며 수십 년 만에 글로벌 해운에 가장 위험한 해였다고 짚었다. 올해 500척이 넘는 선박이 공격을 받았다.",
+      "original": "2026 was the most dangerous year for global shipping in decades",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
+      "published": "2026-12-18T23:03+09:00"
+    },
+    {
+      "id": "w96",
+      "region": "글로벌",
+      "title": "분데스방크, 독일 다년 침체 탈출 전망",
+      "summary": "분데스방크는 새 경제 전망에서 유럽 최대 경제국인 독일이 4년 연속 1%씩 성장할 것으로 예측했다. 독일 경제가 여러 해 이어진 침체에서 벗어나고 있다는 평가다.",
+      "original": "Germany is emerging from a multiyear slump, says Bundesbank",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+      "published": "2026-12-18T23:38+09:00"
+    },
+    {
+      "id": "w87",
+      "region": "글로벌",
+      "title": "세계화의 뒤틀린 승리…트럼프-밴스 시대 미국은 더 세계화",
+      "summary": "FT 칼럼은 트럼프-밴스 행정부 아래 미국이 바이든·오바마·부시·클린턴 행정부 때보다 오히려 더 세계화돼 있다고 짚는다. 필자는 이를 세계화의 ‘뒤틀린 승리’로 표현했다.",
+      "original": "The twisted victory of globalisation",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "published": "2026-12-19T01:00+09:00"
+    },
+    {
+      "id": "w78",
+      "region": "글로벌",
+      "title": "2026년 투자자에게 필요한 ‘기본으로 돌아가기’",
+      "summary": "FT는 2026년이 부채가 중요하고, 차분한 기업 지배구조가 중요하며, 유권자의 선택이 영향을 미치고, 과열 투자에는 한계가 있다는 것을 보여줬다고 짚는다. 이에 따라 투자자들은 기본으로 돌아가야 한다는 주장이다.",
+      "original": "It is back to basics for investors",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+      "published": "2026-12-19T03:00+09:00"
+    },
+    {
+      "id": "w74",
+      "region": "글로벌",
+      "title": "FT, 버넘 계획은 국가 주도 향수…성장 전략 부족",
+      "summary": "FT 사설은 버넘 총리의 10년 계획이 국가 주도 기조를 되살리는 향수적 접근이라고 비판한다. 성장이 시급한 영국에 필요한 처방이 부족하다는 지적이다.",
+      "original": "Burnham’s backward-looking plan for Britain",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4d6cc14b-3eec-4c1e-98d9-62803029e600?syn-25a6b1a6=1",
+      "published": "2026-12-19T03:14+09:00"
+    },
+    {
+      "id": "w65",
+      "region": "글로벌",
+      "title": "로빈후드, 그록 AI 거래 이용자에 인간 통제 해제 옵션",
+      "summary": "로빈후드 이용자는 그록(Grok) AI를 활용한 거래에서 인간의 통제 기능을 끌 수 있게 됐다. 소매 투자자 중심 증권사들이 트레이더에게 AI를 제공하려 경쟁하고 있다는 FT 보도다.",
+      "original": "Robinhood users trading with Grok AI can opt out of human controls",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "published": "2026-12-19T03:34+09:00"
+    },
+    {
+      "id": "w51",
+      "region": "글로벌",
+      "title": "미국, 씨티 직원들이 제재 은행 연계 고객에 대출 승인 주장",
+      "summary": "미국 측은 씨티그룹 직원들이 제재 대상 러시아 은행이 소유한 고객사를 떠안도록 속였다고 주장했다. 체코 철강사는 러시아 국영은행 VEB가 비밀리에 소유하고 있었지만, 준법 담당 부서의 경고에도 차주로 승인됐다는 것이다.",
+      "original": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+      "published": "2026-12-19T05:10+09:00"
+    },
+    {
+      "id": "w44",
+      "region": "글로벌",
+      "title": "워시 연준 의장, 월가·트럼프 불만 감수하고 물가 싸움",
+      "summary": "케빈 워시 연준 의장이 월가와 트럼프 대통령의 불만을 사더라도 인플레이션과 싸울 준비가 돼 있음을 보여줬다고 FT가 전했다. 이는 월가에 ‘혹독한 사랑(tough love)’이 될 수 있다는 평가다.",
+      "original": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+      "published": "2026-12-19T05:44+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "글로벌",
+      "title": "프랑스 예산안 채택…연금 확대 합의로 신임 통과",
+      "summary": "프랑스 소수 정부가 국민의회 신임 투표를 통과하며 대선 전 예산안을 확정했다. 국가 연금을 더 넉넉하게 올리는 데 합의한 뒤 신임을 얻었다. 이로써 재정 불안에 따른 시장의 거센 반발은 피하게 됐다.",
+      "original": "France adopts pre-election budget, warding off market backlash",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+      "published": "2026-12-19T06:17+09:00"
+    }
+  ]
+}

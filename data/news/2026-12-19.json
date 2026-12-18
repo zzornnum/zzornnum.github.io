@@ -11,13 +11,15 @@
       "headlines": [
         {
           "title": "스페이스린텍·JW중외제약, 첫 ‘우주 CRO’ 상업계약…230억 우주의약 생태계 구축 나선다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "헤럴드경제",
+          "date": "2026-12-18",
+          "url": "https://n.news.naver.com/mnews/article/016/0002738712"
         },
         {
           "title": "JW중외제약, 우주 미세중력·AI 신약개발 230억 국책과제 선정",
-          "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "source": "전자신문",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwLUFvbE9pYXZvazhBekwzMkYxak1PckVSTENPV3ZJWVZDU19OdGNZRU41SFhSN05HRldEcE9ma0FqbERMamlVMjZZTEdodw?oc=5"
         }
       ]
     },
@@ -30,17 +32,20 @@
         {
           "title": "(주)메리츠금융지주 기타 경영사항(자율공시)(배당기준일 관련 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         },
         {
           "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "source": "인베스트조선",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGh3cnZFYURtVDY3aXBWaGdHWVNmTGd0UXM2aHRHcTRIZlFTVUROZF9SMUVOTFlnYWNkc096WnFaaGtsWS1IV2tMeXpVMm51WlRRSXk4LVFBOS1GNS1FazhNOGwzaUZnZFFiQ0VDT2VHcW5uaDZ1cHpvUVVLVVMzQzBRNA?oc=5"
         },
         {
           "title": "[장중수급포착] 메리츠금융지주, 기관 5일 연속 순매수행진... 주가 +2.52%",
           "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         }
       ]
     },
@@ -53,12 +58,14 @@
         {
           "title": "제이에스코퍼레이션, 최대주주등 소유주식수 49,816주 증가",
           "source": "DART 공시",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         },
         {
           "title": "(주)제이에스코퍼레이션 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
           "source": "DART 공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         }
       ]
     },
@@ -70,18 +77,21 @@
       "headlines": [
         {
           "title": "아바코, 주당 500원 현금배당 추진",
-          "source": "KIS 뉴스",
-          "date": "2026-12-16"
+          "source": "뉴스핌",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYUVTbWdJcFpvUEJ4YWpEZ05DQ284S1JaX1ZlNXE5UG5GbldfdGczVmFwVG1NZFBMZTZCdVBFc3ozWV9BN1JWSzRzTzRPaEtVSl9nS05iREs1VXdp?oc=5"
         },
         {
           "title": "(주)아바코 변경상장(주식소각)",
           "source": "DART 공시",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         },
         {
           "title": "아바코, 국내외 MLCC 장비 수주 '지속'…\"글로벌 설비투자 확대 수혜 기대\"",
           "source": "KIS 뉴스",
-          "date": "2026-12-14"
+          "date": "2026-12-14",
+          "urlChecked": true
         }
       ]
     },
@@ -94,12 +104,14 @@
         {
           "title": "한화머시너리앤서비스홀딩스 주식회사 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         },
         {
           "title": "한화머시너리앤서비스홀딩스 주식회사 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -112,12 +124,14 @@
         {
           "title": "(주)원바이오젠 현금ㆍ현물배당 결정",
           "source": "DART 공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "원바이오젠, 할랄 인증 획득…글로벌 수출 시장 다변화 추진",
           "source": "KIS 뉴스",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "urlChecked": true
         }
       ]
     },
@@ -129,13 +143,15 @@
       "headlines": [
         {
           "title": "석화 불황에 LPG업계, 발전·해외로 눈돌린다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-18",
+          "url": "https://n.news.naver.com/mnews/article/014/0005621492"
         },
         {
           "title": "(주)E1 주주명부폐쇄기간 또는 기준일 설정",
           "source": "DART 공시",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "urlChecked": true
         }
       ]
     },
@@ -148,12 +164,14 @@
         {
           "title": "(주)디엔오토모티브 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         },
         {
           "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화",
-          "source": "KIS 뉴스",
-          "date": "2026-12-15"
+          "source": "인베스트조선",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5"
         }
       ]
     },
@@ -165,18 +183,21 @@
       "headlines": [
         {
           "title": "마이크론 “내년 HBM 물량 완판”…20년 만에 미국 내 패키징 팹 짓는다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "서울경제",
+          "date": "2026-12-18",
+          "url": "https://n.news.naver.com/mnews/article/011/0004694446"
         },
         {
           "title": "AI 특수에…마이크론 분기 영업이익률 83%",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "서울경제",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzS0YwT0NtQnNoTENJQndleG0tUWJIVGdOR3dLc1dRMC1tc3pTeEZoc3BKcXBFdDJvN21YRlNNUXljdzVjX2FIUi15a1YtQm1xM3fSAVNBVV95cUxObjBySGJLRXdRQUVuNi1fc3FpVDZNR0JNc0lFak9aZEQwSDlLeFdjRmhOWVJGNGY2MVpfNXJHWk9LZ2wxN0ljSHBlR0pqQXUxRDJZSQ?oc=5"
         },
         {
           "title": "SK하이닉스, 용인 반도체 클러스터 방류량 10% 줄인다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "뉴스핌",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka1RfNmI3UXg0aWd2cWkxWjBkTmw5NDNyMkU3TmdLU1UzMnhiN1k5eFU3RFY2VTA3MlBWeWlPTkFSSmxyakFnQWhOaGR2MXcwVzdJSndjcDBxZ181?oc=5"
         }
       ]
     },
@@ -189,7 +210,8 @@
         {
           "title": "(주)서한 단일판매ㆍ공급계약체결",
           "source": "DART 공시",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         }
       ]
     },
@@ -202,12 +224,14 @@
         {
           "title": "세방전지(주) 기타 경영사항(자율공시)(배당기준일 안내)",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         },
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항",
           "source": "KIS 뉴스",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "urlChecked": true
         }
       ]
     },
@@ -220,12 +244,14 @@
         {
           "title": "한솔아이원스(주) 대표이사변경",
           "source": "DART 공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         },
         {
           "title": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-          "source": "KIS 뉴스",
-          "date": "2026-12-14"
+          "source": "한국경제",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/015/0005365217"
         }
       ]
     },
@@ -238,12 +264,14 @@
         {
           "title": "(주)와이엠씨 변경상장(주식소각)",
           "source": "DART 공시",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         },
         {
           "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-04"
+          "source": "edaily.co.kr",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXN3U3dEU3F3UkRXNkN5Uy0zLXFhMUpqd1BEeTB0dndmR19ua0xFdVpQTHRRQ0tGN1B3ZHp4YWpVdExyblFNS3hCTDdtZkVlSFhTamdIcV9MYjBlNUNybEM4U2dMUTU4OVBnX1JmcG1SVGlFMV8zRXg4Wll0QzhNVA?oc=5"
         }
       ]
     },
@@ -255,13 +283,15 @@
       "headlines": [
         {
           "title": "DL이앤씨, 7천595억 규모 중동역서측 도심공공복합사업 시공사 선정",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "연합인포맥스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bGhUQUtUN3JacGVzR2x6QXVLRlRQWXhfb1p6a2FLYVpZZHgwdmkxODh3eU9zNkNaczhkS3pKVl9CWmRHajhBZVczMFZXM3AzTklsU0VvMjlsMEhidmpKd3JrRE5ZVXNqaHFhTmt1VWc?oc=5"
         },
         {
           "title": "'도시정비 5조 시대 눈앞' DL이앤씨, 역대 최대 수주 실적",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "프라임경제",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QeWN2clFMUGpiUV9WQVBjZGtNeVpYV2NOaWRDT2dlTXUxOVY5QlB2ZjliMHlOUGx1aDRSSi1yNlNid2VKUXNGVjlsb2JaWXdTS1k5YVplbFJkSEVoZmt5TEJtZHh0U09VajYxVXF3djVBZw?oc=5"
         }
       ]
     },
@@ -273,18 +303,21 @@
       "headlines": [
         {
           "title": "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "헤럴드경제",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XNlJwWkphNGsxQUl6R0MtSXNTWHNnNE1xWGxaVFA4VzhrMWR4V1RBOElINHFOU0VoSnFfdmhuckQ5VVV2TXlpcHJsaVBvSi1vcUhOcmZR?oc=5"
         },
         {
           "title": "삼성전자, 올해 글로벌 D램 매출 1위 탈환 전망…점유율 38%",
           "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         },
         {
           "title": "[삼성 DS노조 해부] ① 10년 無상한 성과급의 역습…주주 소송·전삼노 가처분 부른 '월권 독식'",
-          "source": "KIS 뉴스",
-          "date": "2026-12-18"
+          "source": "Investing.com 한국어",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ib0JWX1lsVjk3Z3FZNTFBazN3NFQ4X2NCSE03aXFjM0lwWUtaR3ZGR3lPM05iTGFZbEtKYy12LXNjT1M1MVRqSWljQmtHQ3JOX1BWTFlZMms4eFV1bFAtVkhaT1R3N3REbkNNcUxYR3o?oc=5"
         }
       ]
     },
@@ -296,13 +329,15 @@
       "headlines": [
         {
           "title": "휴젤, 해외 매출 비중 65%…생산시설?영업망 확충",
-          "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "source": "서울경제",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVlo1bnN6dy15eE1fNWhLZVpTaVYycTRPc29TaGJjODdjMlVnRUdOLV9uU2pUWjNJQmdmbFhmNVhhU2NoSUNUak1ITG1SaWRpZUdV0gFTQVVfeXFMTmhWWjVuc3p3LXl4TV81aEtlWlNpVjJxNE9zb1NoYmM4N2MyVWdFR04tX25TalRaM0lCZ2ZsWGY1WGFTY2hJQ1RqTUhMbVJpZGllR1U?oc=5"
         },
         {
           "title": "휴젤, 인프라 확충·재생 에스테틱 신사업 ‘쌍끌이’…글로벌 성장 가속",
-          "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1icGVVRlRTNEF1X1ZfeVNKLWpXa0hfdHcyYVpDRGFpaWZDem94dFZmNlhaSnA1SXU1SHU4OWdXZ25OUE9ZTi1mb1ZKME5TSkM2c3ZMUzN3?oc=5"
         }
       ]
     },
@@ -315,12 +350,14 @@
         {
           "title": "지오엘리먼트(311320) 상승폭 확대 +15.51%",
           "source": "KIS 뉴스",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         },
         {
           "title": "(주)지오엘리먼트 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
           "source": "DART 공시",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "urlChecked": true
         }
       ]
     }

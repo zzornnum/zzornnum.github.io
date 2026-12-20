@@ -11,13 +11,15 @@
       "headlines": [
         {
           "title": "스페이스린텍·JW중외제약, 첫 ‘우주 CRO’ 상업계약…230억 우주의약 생태계 구축 나선다",
-          "source": "뉴스",
-          "date": "2026-12-18"
+          "source": "헤럴드경제",
+          "date": "2026-12-18",
+          "url": "https://n.news.naver.com/mnews/article/016/0002738712"
         },
         {
           "title": "JW중외제약, 우주 미세중력·AI 신약개발 230억 국책과제 선정",
-          "source": "뉴스",
-          "date": "2026-12-17"
+          "source": "전자신문",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwLUFvbE9pYXZvazhBekwzMkYxak1PckVSTENPV3ZJWVZDU19OdGNZRU41SFhSN05HRldEcE9ma0FqbERMamlVMjZZTEdodw?oc=5"
         }
       ]
     },
@@ -35,13 +37,15 @@
         },
         {
           "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
-          "source": "뉴스",
-          "date": "2026-12-17"
+          "source": "인베스트조선",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGh3cnZFYURtVDY3aXBWaGdHWVNmTGd0UXM2aHRHcTRIZlFTVUROZF9SMUVOTFlnYWNkc096WnFaaGtsWS1IV2tMeXpVMm51WlRRSXk4LVFBOS1GNS1FazhNOGwzaUZnZFFiQ0VDT2VHcW5uaDZ1cHpvUVVLVVMzQzBRNA?oc=5"
         },
         {
           "title": "‘상고하저’ 뚜렷…4분기 주요 증권사 영업익 4000억 밑돌 듯",
-          "source": "뉴스",
-          "date": "2026-12-15"
+          "source": "이데일리",
+          "date": "2026-12-15",
+          "url": "https://n.news.naver.com/mnews/article/018/0006425820"
         }
       ]
     },
@@ -79,13 +83,15 @@
         },
         {
           "title": "아바코, 주당 500원 현금배당 추진",
-          "source": "뉴스",
-          "date": "2026-12-16"
+          "source": "뉴스핌",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYUVTbWdJcFpvUEJ4YWpEZ05DQ284S1JaX1ZlNXE5UG5GbldfdGczVmFwVG1NZFBMZTZCdVBFc3ozWV9BN1JWSzRzTzRPaEtVSl9nS05iREs1VXdp?oc=5"
         },
         {
           "title": "아바코, 국내외 MLCC 장비 수주 '지속'…\"글로벌 설비투자 확대 수혜 기대\"",
           "source": "뉴스",
-          "date": "2026-12-14"
+          "date": "2026-12-14",
+          "urlChecked": true
         }
       ]
     },
@@ -97,13 +103,15 @@
       "headlines": [
         {
           "title": "석화 불황에 LPG업계, 발전·해외로 눈돌린다",
-          "source": "뉴스",
-          "date": "2026-12-18"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-18",
+          "url": "https://n.news.naver.com/mnews/article/014/0005621492"
         },
         {
           "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVjdudzJSVUJFNUFIT3pEc1RGTjFxTVdLczNHU082UlZIakctdVlmRFNBRFZ0UXVYQTdfUHlvZlRYMWZpVkg0aks4RENBY292Z2ZJag?oc=5"
         }
       ]
     },
@@ -115,18 +123,21 @@
       "headlines": [
         {
           "title": "KB證 “메모리 품귀 2028년까지 간다…삼성전자·SK하이닉스 수혜 지속”",
-          "source": "뉴스",
-          "date": "2026-12-21"
+          "source": "이투데이",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWTzg0SHAtWWQxOG43aFNVRFl1LUg1VnAxQUIwRV9BZGJqSUtLdVczeEdDWnBNZVYwbG52YnZOWS1wMEw2bmtzdUJDUFdPUUszbVUtR0FWQ1p5bXRIRy1Pc2pRMEE5LXdpT05XaWFn?oc=5"
         },
         {
           "title": "삼성전자, D램 왕좌 탈환…점유율 38%로 하이닉스 제쳐",
-          "source": "뉴스",
-          "date": "2026-12-19"
+          "source": "서울경제",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkZHQyNDloaFl1Tm44Z0ZqYmxNM2hFUHVHS21wMFZQVjZRNDMzeXhRSDVUWlBkbFVGTG5reUdWazFmTk5oNkNZNkpxR1NDUDNIdEHSAVNBVV95cUxQRXV5WmNhZUxibFpPUFJpaWtKbnhRblJOd3Iya2dUOERtVkltb1o1SXZvZ0lfMHdtUlhEV1pCZVkzZ2FaNE56TDBES3I4YlRsVDFkaw?oc=5"
         },
         {
           "title": "美 상원, ‘中 첨단 칩 수출통제법’ 만장일치 통과?하원도 21일 처리 유력",
-          "source": "뉴스",
-          "date": "2026-12-21"
+          "source": "이투데이",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVRWo5NmpvTVA2aTdpakFaRG5vLXJjTFQwZGg3VW54cDk0TlBlU2ZXdWZkbUJZMlFxek0zWjQ1LVM1dlVGZ2l3MHpQVEIzQjNDQ3VzNA?oc=5"
         }
       ]
     },
@@ -145,7 +156,8 @@
         {
           "title": "서한, 1,202.93억원 규모 공급계약(남양주진접2A-5BL및A-8BL아파트건설공사) 체결",
           "source": "뉴스",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         }
       ]
     },
@@ -157,13 +169,15 @@
       "headlines": [
         {
           "title": "휴온스랩, 인간 히알루로니다제 ‘하이디자임주’ 식약처 품목허가",
-          "source": "뉴스",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://n.news.naver.com/mnews/article/016/0002738578"
         },
         {
           "title": "휴온스랩, 인간 히알루로니다제 국내 허가…SC 제형 전환 사업 탄력",
           "source": "뉴스",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         }
       ]
     },
@@ -175,13 +189,15 @@
       "headlines": [
         {
           "title": "[주末머니]실적 바닥 찍고 신사업 날개…주목받는 자동차 중소형주",
-          "source": "뉴스",
-          "date": "2026-12-20"
+          "source": "아시아경제",
+          "date": "2026-12-20",
+          "url": "https://n.news.naver.com/mnews/article/277/0005858753"
         },
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "파이낸스스코프",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmwtM2pFTUdMS0I3aG1pbnNiZDd0eWZVZEdpbXh6elJfTVc3NTZMRy1HYW55eGEyenhMd3Z2bTFJVU4zVXlXM1NHVWRVcFFPV251SmN5QUVYVVRkeG5oWloyX3NrTGh6Ync?oc=5"
         }
       ]
     },
@@ -199,8 +215,9 @@
         },
         {
           "title": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-          "source": "뉴스",
-          "date": "2026-12-14"
+          "source": "한국경제",
+          "date": "2026-12-14",
+          "url": "https://n.news.naver.com/mnews/article/015/0005365217"
         }
       ]
     },
@@ -218,8 +235,9 @@
         },
         {
           "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "edaily.co.kr",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXN3U3dEU3F3UkRXNkN5Uy0zLXFhMUpqd1BEeTB0dndmR19ua0xFdVpQTHRRQ0tGN1B3ZHp4YWpVdExyblFNS3hCTDdtZkVlSFhTamdIcV9MYjBlNUNybEM4U2dMUTU4OVBnX1JmcG1SVGlFMV8zRXg4Wll0QzhNVA?oc=5"
         }
       ]
     },
@@ -231,13 +249,15 @@
       "headlines": [
         {
           "title": "DL이앤씨, 7천595억 규모 중동역서측 도심공공복합사업 시공사 선정",
-          "source": "뉴스",
-          "date": "2026-12-18"
+          "source": "연합인포맥스",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bGhUQUtUN3JacGVzR2x6QXVLRlRQWXhfb1p6a2FLYVpZZHgwdmkxODh3eU9zNkNaczhkS3pKVl9CWmRHajhBZVczMFZXM3AzTklsU0VvMjlsMEhidmpKd3JrRE5ZVXNqaHFhTmt1VWc?oc=5"
         },
         {
           "title": "'도시정비 5조 시대 눈앞' DL이앤씨, 역대 최대 수주 실적",
-          "source": "뉴스",
-          "date": "2026-12-18"
+          "source": "프라임경제",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QeWN2clFMUGpiUV9WQVBjZGtNeVpYV2NOaWRDT2dlTXUxOVY5QlB2ZjliMHlOUGx1aDRSSi1yNlNid2VKUXNGVjlsb2JaWXdTS1k5YVplbFJkSEVoZmt5TEJtZHh0U09VajYxVXF3djVBZw?oc=5"
         }
       ]
     },
@@ -249,13 +269,15 @@
       "headlines": [
         {
           "title": "KB證 “메모리 품귀 2028년까지 간다…삼성전자·SK하이닉스 수혜 지속”",
-          "source": "뉴스",
-          "date": "2026-12-21"
+          "source": "이투데이",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWTzg0SHAtWWQxOG43aFNVRFl1LUg1VnAxQUIwRV9BZGJqSUtLdVczeEdDWnBNZVYwbG52YnZOWS1wMEw2bmtzdUJDUFdPUUszbVUtR0FWQ1p5bXRIRy1Pc2pRMEE5LXdpT05XaWFn?oc=5"
         },
         {
           "title": "삼성전자, D램 왕좌 탈환…점유율 38%로 하이닉스 제쳐",
-          "source": "뉴스",
-          "date": "2026-12-19"
+          "source": "서울경제",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkZHQyNDloaFl1Tm44Z0ZqYmxNM2hFUHVHS21wMFZQVjZRNDMzeXhRSDVUWlBkbFVGTG5reUdWazFmTk5oNkNZNkpxR1NDUDNIdEHSAVNBVV95cUxQRXV5WmNhZUxibFpPUFJpaWtKbnhRblJOd3Iya2dUOERtVkltb1o1SXZvZ0lfMHdtUlhEV1pCZVkzZ2FaNE56TDBES3I4YlRsVDFkaw?oc=5"
         }
       ]
     },
@@ -274,7 +296,8 @@
         {
           "title": "원바이오젠, 할랄 인증 획득…글로벌 수출 시장 다변화 추진",
           "source": "뉴스",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "urlChecked": true
         }
       ]
     },
@@ -287,12 +310,14 @@
         {
           "title": "휴젤, 해외 매출 비중 65%…생산시설?영업망 확충",
           "source": "뉴스",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         },
         {
           "title": "휴젤, 인프라 확충·재생 에스테틱 신사업 ‘쌍끌이’…글로벌 성장 가속",
-          "source": "뉴스",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1icGVVRlRTNEF1X1ZfeVNKLWpXa0hfdHcyYVpDRGFpaWZDem94dFZmNlhaSnA1SXU1SHU4OWdXZ25OUE9ZTi1mb1ZKME5TSkM2c3ZMUzN3?oc=5"
         }
       ]
     }

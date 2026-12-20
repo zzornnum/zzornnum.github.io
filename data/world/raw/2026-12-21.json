@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-21",
+ "fetchedAt": "2026-12-21T07:35+09:00",
+ "items": [
+  {
+   "region": "미국",
+   "source": "CNBC",
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "published": "2026-12-20T21:45+09:00",
+   "id": "w1",
+   "body": "The fourth quarter has been stormy for the S&P 500 as the artificial intelligence trade grows more volatile, but income-paying stocks can offer portfolios some measure of protection in the new year. Just last week, the S&P 500 came close to turning negative for 2026. But where growth-oriented corners of the market like technology have been touch-and-go this year, dividend payers have offered robust returns and the assurance of portfolio income no matter what else happens. Consider that the S&P 500 has a total return of about 8% this year – that is, including the reinvestment of dividends – while the State Street SPDR Portfolio S&P 500 High Dividend ETF (SPYD) sports a total return of more than 13%. Even now, traditional dividend-paying pockets of the market are on sale. The State Street SPDR S&P Bank ETF (KBE) just suffered an historic 12-day slide ."
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-21T02:05+09:00",
+   "id": "w2"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T09:40+09:00",
+   "id": "w3",
+   "body": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years. But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them. It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions. According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone. The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance. I wanted to give the bot an easy task so I got it to phone my local BBQ restaurant, famous for sticky ribs and sloppy burgers."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+   "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously…",
+   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "published": "2026-12-20T16:00+09:00",
+   "id": "w4",
+   "body": "The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected. The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts. The expected completion of work has been pushed back from 2120 to 2145. Accounts released by the Nuclear Decommissioning Authority (NDA), a taxpayer-owned and funded quango responsible for handling Britain’s oldest nuclear facilities, show the jump in costs. Sellafield has faced sustained criticism over its huge long-term outlays, which have been a source of tension with the Treasury. The job of safely dismantling the two sq mile (six sq km) site in north-west England is seen as one of the most complex operations in the infrastructure industry."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "Gemstones lose their lustre as an investment for Chinese consumers but gold still shines",
+   "summary": "Chinese consumers are paring back purchases of gemstones as store-of-value assets because of price volatility, the rise of synthetic diamonds and an unregulated resale market, sellers said. Although emeralds, rubies and sapphires normally appreciate in the long term, they said,…",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378112/gemstones-lose-their-lustre-investment-chinese-consumers-gold-still-shines",
+   "published": "2026-12-20T21:00+09:00",
+   "id": "w5",
+   "body": "Chinese consumers are paring back purchases of gemstones as store-of-value assets because of price volatility, the rise of synthetic diamonds and an unregulated resale market, sellers said. Although emeralds, rubies and sapphires normally appreciate in the long term, they said, buyers find the resale process fraught with risks compared to more conventional assets such as stocks, property or gold. Gems have lost additional lustre because gold, another store-of-value asset, has become relatively easy to trade by checking online for spot prices recognised by a regulated market and entering a buy or sell order by phone. “Right now I don’t think coloured stone is the main material,” said Tommy Lee, chairman of the Hong Kong Jewelry Manufacturers’ Association. Some of the association’s roughly 400 members sell to mainland Chinese consumers."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published": "2026-12-21T05:06+09:00",
+   "id": "w6",
+   "body": "The Senate unanimously passed chip export controls overnight aimed at choking off China 's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened. The bill, which included language from the closely watched AI Overwatch Act , Chip Security Act and MATCH Act , passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades. Their passage in the Senate sends them to the House, which could take them up as early as next week. \"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,\" said Sen."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner",
+   "published": null,
+   "id": "w7",
+   "body": "TOKYO -- Japan's record-breaking interventions this year may not have delivered lasting relief for the yen, but they proved lucrative for Mrs. Watanabe."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "FirstFT: OpenAI faces harsher demands from lenders",
+   "summary": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
+   "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+   "published": "2026-12-21T06:59+09:00",
+   "id": "w8"
+  },
+  {
+   "region": "미국",
+   "source": "CNBC",
+   "title": "New Berkshire buys push its Delta stake above 10%",
+   "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "published": "2026-12-20T21:30+09:00",
+   "id": "w9",
+   "body": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30. With the additions, valued at roughly $421 million based on Friday's close, Berkshire's new total of 69.6 million shares is worth almost $5.7 billion . Hitting 10% triggers additional regulatory requirements, including an SEC mandate to report any changes in the position within two business days. That prompted the new Berkshire filing reporting it paid more than $308 million for 3.8 million shares on Wednesday, Thursday, and Friday, an average price of $80.83 per share. The filing does not include another 1.3 million shares purchased earlier this quarter, before it hit the 10% trigger, but we can infer that number by subtracting the new total from the almost 64.5 million shares in its third quarter portfolio snapshot."
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "published": "2026-12-21T01:45+09:00",
+   "id": "w10"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T18:37+09:00",
+   "id": "w11",
+   "body": "Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, the country's gaming regulator has said. Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games, said the game also featured sexual content, drug use and \"unconventional relationships\" that were unsuitable for children. Released globally in November, GTA 6 generated record first-day sales of $3.8bn (£2.9bn), making it the biggest entertainment launch in history. Earlier this month, Iraq also banned the game over concerns about \"public morals\", while Jordan is reportedly considering the same move. According to the gaming regulator in Iran, the decision to ban the game was made by the country's Committee for Determining Instances of Criminal Content."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+   "summary": "Salim Patel’s Adhan Group has been more low key than rivals the Issa brothers – but the tough dealer has high hopes With his acquisition of Poundland, Salim Patel is being propelled from low-key Blackburn property investor to UK-wide retail entrepreneur, pitting him against his…",
+   "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+   "published": "2026-12-20T23:00+09:00",
+   "id": "w12",
+   "body": "W ith his acquisition of Poundland , Salim Patel is being propelled from low-key Blackburn property investor to UK-wide retail entrepreneur, pitting him against his billionaire neighbours the Issa brothers, best known for buying Asda. Patel’s Adhan Group, which he co-founded with brother Mushtaq in 2003, appears to have begun with investments in residential properties before moving on to office blocks, industrial sites and then shopping centres. While the family is said to have a background in wholesale, Poundland is Patel’s first retail business and he will be heavily reliant on the chain’s existing management team led by Barry Williams. Patel has set up a new company to buy Poundland and its Irish sister chain, Dealz, which together operate about 600 stores, as well as distribution centres and a head office, suggesting caution about this new strand of investment."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown",
+   "summary": "Chinese badminton world champion Shi Yuqi narrowly defeated a robot in a match in Nanjing on Saturday, saying that recreational players would struggle to keep up with the machine and endorsing the device as a future training tool. The match highlighted a push beyond scripted or…",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown",
+   "published": "2026-12-20T20:00+09:00",
+   "id": "w13",
+   "body": "Chinese badminton world champion Shi Yuqi narrowly defeated a robot in a match in Nanjing on Saturday, saying that recreational players would struggle to keep up with the machine and endorsing the device as a future training tool. The match highlighted a push beyond scripted or choreographed artificial intelligence (AI) performances, forcing the machine to react to an unpredictable opponent in real time. Shi, 30, who won the 2025 Badminton World Federation World Championships men’s singles title, faced a machine that differed sharply from the dancing humanoid robots that often go viral in China. The robot featured a central body supported by four wheeled legs for rapid omnidirectional movement, according to online video footage of the match. It was topped with a mechanical arm designed to grip a standard badminton racquet."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "published": "2026-12-20T22:26+09:00",
+   "id": "w14",
+   "body": "Iran -backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday, as concerns about energy supply disruptions in the Middle East persist. The Saudi-led Coalition to Support Legitimacy in Yemen , where the Houthis are based, said in a post on X that the drone \"attacked\" the Khazeen gas company in the western Saudi port city. Representatives of Khazeen, which specializes in storing and filling liquefied petroleum gas, did not immediately respond to CNBC's request for comment. The Houthis have repeatedly targeted Saudi energy facilities over the last six months as the U.S.-led war on Iran, which began on Feb. 28, spread. Saudi-led forces have, in turn, been maintaining the pressure on Houthi targets."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "The kingmaker, the upstart and Japan's first female leader",
+   "summary": "",
+   "url": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader",
+   "published": null,
+   "id": "w15",
+   "body": "Lefteris Kafatos is a former Japan expert at the U.S. Department of State who researches Japanese foreign policy and defense matters in the Asia-Pacific."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+   "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+   "url": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+   "published": "2026-12-21T05:30+09:00",
+   "id": "w16"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "published": "2026-12-21T00:01+09:00",
+   "id": "w17"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "BBQ was used to heat home, fire service says",
+   "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T16:40+09:00",
+   "id": "w18",
+   "body": "People have taken \"extreme risks\" to save money when heating their homes this winter, a fire service has said. Humberside Fire and Rescue said it was called to a property in Hull in November where a disposable barbecue had been lit indoors. Crews had also seen cases where people had used camping stoves and candles as heat sources. Michael Nicholson, a watch manager in the city, said: \"It raises a massive concern for us, but people do go to extremes. We're asking them not to do it.\" The fire service said there were 18 fires involving portable heaters between April 2025 and April this year, compared with 10 in the previous 12 months. Electrical faults and overheating were among causes of the fires, along with towels and bedding being placed too close to the heat source. Nicholson said: \"Heaters can be safe but only if they're used correctly. Please be careful when you heat your home."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+   "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some…",
+   "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+   "published": "2026-12-21T00:33+09:00",
+   "id": "w19",
+   "body": "Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some types of Jaguar Land Rover’s top-selling I-Pace have been told they need a software update that will reduce the maximum charge of the battery to 90% of its capacity. In the UK about 17,700 I-Paces manufactured between 2019 and 2021 are affected. The limitation will reduce the vehicle’s range, typically cutting up to 25 miles (40km) from the maximum distance it can be driven on a single charge. It will also put a further dent in the resale value. I-Pace owners were first warned in April of the potential for “thermal overload” in the high-voltage battery packs, and were urged to park away from buildings and not to charge their car indoors."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "published": "2026-12-21T06:30+09:00",
+   "id": "w20",
+   "body": "SpaceX aborted an attempt at the 16th test flight of Starship, the largest rocket ever flown, from its spaceport in Starbase, Texas, on Sunday. SpaceX delayed the launch attempt after finding a leak in the rocket's ground-side propellant system, according to a company representative speaking on a livestream of the launch. \"Standing down from today's launch attempt due to a ground side issue,\" the company said in a post on X. Future launch attempts could take place on Dec. 21 and 22, according to the company's website. In a post on X, CEO Elon Musk cited other reasons for the launch delay, including \"questionable weather, some ships too close to flight path and launchpad glitches.\" The aerospace and defense tech conglomerate had been set to try again to catch both the Starship upper stage and Super Heavy booster with flight 16."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network",
+   "published": null,
+   "id": "w21",
+   "body": "TOKYO -- U.S. hotel giant Hyatt will add two properties of Japan's Hotel Keihan to its network, Nikkei has learned, part of a broader trend of Western hotel chains bringing midtier independent hotels around the world under their brands."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Burnham orders inquiry to find source of briefing against King Charles",
+   "summary": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+   "url": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
+   "published": "2026-12-21T05:19+09:00",
+   "id": "w22"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+   "summary": "All investors want for Christmas is to break even in December.",
+   "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "published": "2026-12-20T23:59+09:00",
+   "id": "w23"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "The food banks relieving Christmas anxiety",
+   "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T15:47+09:00",
+   "id": "w24",
+   "body": "Charities across Northamptonshire have worked throughout the year to help many people in their community and have also gone the extra mile this festive season. Angela Gee, a senior pastor, is from church-based group Daventry Food Bank. She said it had \"sadly\" been needed in the town for 16 years. She said: \"It's horrific it really is - and the cases that are coming in are really sad stories.\" This Christmas the food bank had worked with 11 schools and two organisations to give out 115 Christmas food hampers, 238 children's gift bags - each with nine gifts in them - and 116 elderly care packages each with eight gifts. Gee said: \"It's to try and help those that are really struggling to relieve some of their anxiety. \"Statistics show the majority of people that we help are between 25 and 35 and they're working.\" The food bank operates using a referral system."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+   "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across…",
+   "url": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+   "published": "2026-12-20T19:00+09:00",
+   "id": "w25",
+   "body": "C ome Christmas , there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across Britain’s railways, it is the season for the perennial Cinderella service, the coach, to step up. Coach travel will be the only long-distance public transport available across the country on 25 and 26 December and the sole choice in some places for the whole holiday period as engineering works disrupt intercity trains in London, Birmingham and elsewhere. The country’s main scheduled operator, National Express , will run more than 340 services connecting major towns, cities and airports on Christmas Day, and will add more than 50,000 extra seats across its routes through the festive season. Operators describe the coach as the hidden backbone of the transport network – or perhaps more accurately, the backup plan."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published": "2026-12-21T04:30+09:00",
+   "id": "w26",
+   "body": "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI. The company's next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday. Pretraining is the process of creating a new general-purpose AI model by processing large amounts of data. Anthropic's announcement suggests its flagship model will no longer help AI researchers with the math or algorithms needed to build new foundation models. \"I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control,\" McCandlish wrote in the blog post."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
+   "summary": "",
+   "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll",
+   "published": null,
+   "id": "w27",
+   "body": "TOKYO -- The Japanese public's approval rating for Prime Minister Sanae Takaichi's cabinet dropped 2 percentage points to 58% in the latest monthly poll by Nikkei and TV Tokyo, with 64% of respondents saying they did not think a planned consumption tax cut on food would be effective in combating inflation."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+   "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+   "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+   "published": "2026-12-21T04:36+09:00",
+   "id": "w28"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "“I cannot get my head around spending.”",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "published": "2026-12-20T23:00+09:00",
+   "id": "w29"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "How long can organisations keep your data, and should you be concerned?",
+   "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to…",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+   "published": "2026-12-20T21:00+09:00",
+   "id": "w30",
+   "body": "Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere. After Hargreaves Lansdown was hacked , the Guardian heard from a former customer who had moved his Isa last year but had been contacted and told his data was involved. At that point, he realised the company’s privacy notice says it holds on to information for up to seven years after someone leaves. When we investigated, we found there were other organisations that held customer data for even longer."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "published": "2026-12-21T03:18+09:00",
+   "id": "w31",
+   "body": "Moviegoers flocked to cinemas for the box office showdown known as \"Dunesday,\" fueling a record-breaking domestic weekend. The one-two punch of Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros. and Legendary's \"Dune: Part Three,\" alongside a handful of holdover releases, collected $460.2 million between Friday and Sunday, the highest domestic weekend in cinematic history, according to Rentrak data. The previous record came in July when the launch of Sony's \"Spider-Man: Brand New Day\" buoyed the full weekend to $437.4 million. \"The enormity of this box office achievement cannot be overstated,\" Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. Only three weekends have ever generated more than $400 million domestically, he said. However, despite record-shattering ticket sales, both films failed to meet analysts' expectations."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Taiwan's diplomatic scene bustles despite international exclusion",
+   "summary": "",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
+   "published": null,
+   "id": "w32",
+   "body": "TAIPEI -- Over scotch, sparkling wine and beer, Britain's mission in Taipei celebrated King Charles III's birthday in mid-November with an iconoclastic guest: Joseph Wu, the secretary-general of Taiwan's National Security Council."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Spanish corporate chiefs face uncertain future under new PM",
+   "summary": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+   "url": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1",
+   "published": "2026-12-21T04:00+09:00",
+   "id": "w33"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+   "summary": "Contrarian analysts continue to believe the market’s trend is down",
+   "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+   "published": "2026-12-20T22:00+09:00",
+   "id": "w34"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+   "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a…",
+   "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+   "published": "2026-12-20T12:19+09:00",
+   "id": "w35",
+   "body": "Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. A list of flying bans by pilot unions has prompted Qantas to bar pilots who join in the industrial action from flying, leading to cancelled flights. The airline said more than 90% of Qantas customers travelling on Sunday were unaffected, with disruptions possible for some scheduled A220 flights. More than 1,000 customers booked on A220 flights had already moved to other flights, it said in a statement."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "published": "2026-12-20T22:00+09:00",
+   "id": "w36",
+   "body": "A $200 pair of running shoes is no longer just for a jog — it's become common for running errands, too. Sales of sneakers have boomed in recent years, defying higher prices, as consumers break them out for more occasions. Though the category made up just 11% of all sales, running accounted for about 60% of growth for the U.S. footwear industry during the 12 month-period ending September 2026, according to Circana. Dressing in a post-pandemic society has grown more casual. On top of that, run club participation has climbed in recent years , with Gen Z using it to achieve both wellness and connection. Brands like On , Hoka and Brooks have found success with higher-priced assortments compared with legacy players like Nike and Adidas. More than half of these three brands' shoes are priced over $150 in their men's direct-to-consumer product listings, according to Bernstein Research."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "summary": "",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+   "published": null,
+   "id": "w37",
+   "body": ""
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "US intelligence points to Russia in deadly Serbian blast",
+   "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
+   "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+   "published": "2026-12-21T03:28+09:00",
+   "id": "w38"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-20T08:00+09:00",
+   "id": "w39"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+   "summary": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for…",
+   "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+   "published": "2026-12-20T22:07+09:00",
+   "id": "w40",
+   "body": "“People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain. The government will “reject calls for net zero migration or even net minus”, according to the 200-page tome published last week. But more controlled migration will mean that “communities across Britain can genuinely welcome newcomers, without fearing that change will come too quickly”. It felt like a shift in tone from Keir Starmer’s “island of strangers” warning – and steady social integration into communities and workplaces seems the right aim, in place of the boom-bust trajectory of net migration over the past five years."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut",
+   "published": null,
+   "id": "w41",
+   "body": "KUMAMOTO, Japan -- The operator of Japanese noodle chain Ajisen Ramen will start a new ramen restaurant offering a chicken-based broth that the company sees as its recipe for overseas growth."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Serbians to get a new president for Christmas",
+   "summary": "Balkan election, early market closures, US and UK GDP updates",
+   "url": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+   "published": "2026-12-21T03:15+09:00",
+   "id": "w42"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "summary": "“He’s promised to pay me back in full by the end of March.”",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-20T07:00+09:00",
+   "id": "w43"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+   "summary": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other…",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+   "published": "2026-12-20T16:00+09:00",
+   "id": "w44",
+   "body": "T om Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service. If Davison takes a train operated by East Midlands Railway (EMR) or Northern Rail and it is delayed by more than 15 minutes, he will get 25% of the ticket price back. If he does the same journey on the same line but on a service run by Hull Trains, he will get nothing for any delay that is less than 30 minutes. The delay repay scheme gives travellers in Great Britain some money back if they are held up, but as Davison has found, how much you get can vary, sometimes even on the same route. “I find it bizarre that the delay repay rules are completely different when you are on the same route with different operators,” he says."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "summary": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+   "published": "2026-12-21T01:30+09:00",
+   "id": "w45",
+   "body": "I spent most of my adult life trying to make responsible financial decisions. I paid off $300,000 in debt in three years, invested to reach my financial independence goal in my 30s and retired at 40. On the surface, it might seem like hitting that last milestone would solve everything — but it only led to more questions. For 20 years, my goals revolved solely around earning, saving and investing enough money so one day I wouldn't have to work anymore. But when I retired, I felt lost. So much of my identity was bound up in my career. Without it, I didn't really know who I was. The cure to my anxiety came from a surprising place. I started thinking about who I was at 16, before I started worrying so much about productivity, work deadlines and what other people thought about me."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
+   "published": null,
+   "id": "w46",
+   "body": "SEOUL -- LG Group is turning to artificial intelligence for its next act as Chinese competitors close in on the South Korean manufacturer's dominance in home appliances."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "China’s AI industry is in a dark mood",
+   "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+   "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+   "published": "2026-12-21T03:00+09:00",
+   "id": "w47"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-20T05:00+09:00",
+   "id": "w48"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
+   "summary": "",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur",
+   "published": null,
+   "id": "w49",
+   "body": "BANGKOK/KUALA LUMPUR -- BTS fans from across the world traveled to Southeast Asia this month as the K-pop superstars kicked off the latest leg of their \"Arirang\" world tour with sellout shows in Bangkok and Kuala Lumpur. The seven-member South Korean group played three concerts in the Thai capital from Dec. 3, marking their return to the city after seven years. More than 150,000 concertgoers attended those events, followed by nearly 200,000 people across two nights at Kuala Lumpur's Bukit Jalil National Stadium on Dec. 12 and Dec. 13. The crowds reflected the global reach of one of the world's best-known boy bands. Fans came from places such as Turkmenistan, Iraq and Mexico, joining people from Europe, Australia, South Korea, Taiwan and neighboring Southeast Asian countries."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "There are two affordability crises",
+   "summary": "Households can’t afford daily life and governments cannot afford to protect them",
+   "url": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
+   "published": "2026-12-21T01:00+09:00",
+   "id": "w50"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+   "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want…",
+   "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+   "published": "2026-12-20T16:00+09:00",
+   "id": "w51",
+   "body": "Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. AI is making it easier than ever for scammers to impersonate the ones you love to trick you into handing over cash or personal details. Alongside written “Hi mum”-style messages you now have to contend with the prospect of a voice or even video call in which criminals have cloned a relative or friend. Cliff Steinhauer, the director of information security and engagement at the US-based National Cybersecurity Alliance, says AI voice cloning has reached a point where “with just a short clip of someone’s voice, criminals can create a pretty convincing imitation”."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
+   "summary": "",
+   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown",
+   "published": null,
+   "id": "w52",
+   "body": "COLOMBO -- From neon-lit Chinese signboards and supermarkets stocked with imported goods to beauty salons, travel agencies, food delivery platforms, and conspicuous ads for online gambling platforms, a distinctly Chinese commercial ecosystem is taking shape in Colombo -- giving the Sri Lankan capital an increasing Chinatown vibe."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "The economics of Manchester United’s decline",
+   "summary": "The fall of a footballing giant reveals the costs of a broken production function",
+   "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+   "published": "2026-12-20T21:00+09:00",
+   "id": "w53"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "A slow cruise up the Mekong through Laos",
+   "summary": "",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos",
+   "published": null,
+   "id": "w54",
+   "body": "VIENTIANE -- I wanted the best of both worlds: to explore a remote and beautiful region, but also to sleep in a comfortable bed and eat delicious food. After a little research, I decided to join a river expedition on the upper Mekong in Laos."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Is the tech sell-off over?",
+   "summary": "Market Questions is the FT’s guide to the week ahead",
+   "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+   "published": "2026-12-20T21:00+09:00",
+   "id": "w55"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Bali must put limits on its tourism boom",
+   "summary": "",
+   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
+   "published": null,
+   "id": "w56",
+   "body": ""
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Dozens injured in Israel as anti-government protests turn violent",
+   "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+   "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+   "published": "2026-12-20T17:41+09:00",
+   "id": "w57"
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
+   "summary": "An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services",
+   "url": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w58"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Kashmir's iconic chinar trees threatened by development boom",
+   "summary": "",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom",
+   "published": null,
+   "id": "w59",
+   "body": "NEW DELHI -- Infrastructure projects across Indian-administered Kashmir are raising concerns about the loss of big trees and greenery, an important part of the region's natural landscape alongside its mountains and lakes. The chinar tree is no exception."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Gratitude doesn’t have to be a platitude",
+   "summary": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+   "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w60"
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+   "summary": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+   "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w61"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2",
+   "published": null,
+   "id": "w62",
+   "body": "TOKYO (Kyodo) -- Heavy snow is expected in the Kanto region, which includes Tokyo, and nearby Nagano and Yamanashi prefectures, from Sunday, with the weather agency warning of possible traffic disruptions."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+   "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+   "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w63"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Trump hints at possible meeting with North Korea's Kim next year",
+   "summary": "",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+   "published": null,
+   "id": "w64",
+   "body": "SEOUL -- U.S. President Donald Trump said that he might meet next year with North Korean leader Kim Jong Un, as he threatened, in the presence of South Korean President Lee Jae Myung, to pull American troops out of the South."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "National Theatre should try on Wall Street’s methods as well as its money",
+   "summary": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
+   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w65"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Myanmar's mushrooming private schools face tighter regulations",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations",
+   "published": null,
+   "id": "w66",
+   "body": "YANGON -- Myanmar is tightening rules for private education, a sector that some say has grown too rapidly and lacks consistent standards."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+   "summary": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w67"
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+   "summary": "Labels win over Chinese consumers with local designs and lower prices",
+   "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
+   "published": "2026-12-20T14:00+09:00",
+   "id": "w68"
+  }
+ ],
+ "errors": []
+}

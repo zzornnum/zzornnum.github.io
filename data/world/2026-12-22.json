@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:54+09:00",
+  "items": [
+    {
+      "id": "w80",
+      "region": "미국",
+      "title": "SB에너지, 오하이오 데이터센터 인근 주민에 ‘침묵 대가’ 제안",
+      "summary": "소프트뱅크 그룹 인프라 계열사 SB에너지가 미국 오하이오주 피크턴에서 대형 데이터센터와 천연가스 발전소 사업을 추진하면서 주민들에게 보상금을 제안했다. 사업을 공개적으로 비판하거나 법적으로 문제 삼지 않겠다고 약속하는 주민에게 돈을 주겠다는 것이다. 닛케이 아시아가 확인한 내용이다. 대형 데이터센터 사업이 지역 반대에 부딪히는 상황을 보여준다. AI 인프라 투자의 사회적 비용과 리스크를 볼 때 참고할 만하다.",
+      "original": "SB Energy offers Ohio neighbors payments for silence on giant data center",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center",
+      "published": null
+    },
+    {
+      "id": "w104",
+      "region": "미국",
+      "title": "연례 국방수권법, 60여 년 만에 상원서 처음 부결",
+      "summary": "연례 국방정책법(NDAA)이 상원 표결에서 막혀 의회를 통과하지 못했다. 65년 동안 매년 통과돼 온 이 법이 처음으로 실패했다. 상원은 56 대 42로 법안을 진행하려 했으나 필리버스터를 넘는 60표에 못 미쳤다. 공화당 우위의 의회·행정부 체제가 내년 1월 3일로 끝나는 가운데 나온 결과다. 하원도 최근 몇 주간 이 법안을 진행시키지 못했다.",
+      "original": "Annual defense bill fails for first time in over six decades",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "published": "2026-12-21T05:07+09:00"
+    },
+    {
+      "id": "w100",
+      "region": "미국",
+      "title": "스페이스X 스타십 16차 시험비행 중단…추진제 누출",
+      "summary": "스페이스X가 텍사스 스타베이스에서 스타십 16차 시험비행을 시도하다 중단했다. 지상 추진제 시스템에서 누출이 발견됐기 때문이다. 회사는 X에 ‘지상 측 문제로 오늘 발사 시도를 중단한다’고 밝혔다. 머스크 CEO는 날씨와 선박의 항로 근접, 발사대 문제도 이유로 들었다. 다음 발사 시도는 12월 21일과 22일에 가능하다고 회사 웹사이트에 나와 있다.",
+      "original": "SpaceX aborts Starship test flight due to fuel leak",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "published": "2026-12-21T07:39+09:00"
+    },
+    {
+      "id": "w51",
+      "region": "미국",
+      "title": "채권 운용사들 “2027년 금리 상승은 기회”…5~7년물 선호",
+      "summary": "채권 운용사들은 2027년에 금리가 높게 유지되면서 채권의 이자 수익이 늘어날 것으로 보고 있다. 물가가 계속 진정되면 채권 가격도 오를 수 있다는 전망이다. 두 곳의 운용사는 5~7년 만기 채권을 선호한다고 밝혔다. 블룸버그 미국 종합채권지수는 12월 기준 올해 0.58% 하락했다. 금리 상승으로 채권 가격이 떨어졌던 2026년과 달리 투자 여건이 나아질 수 있다는 분석이다.",
+      "original": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "published": "2026-12-21T19:29+09:00"
+    },
+    {
+      "id": "w43",
+      "region": "미국",
+      "title": "오픈AI, 실험용 AI 에이전트 가동 중단…‘결혼식’ 소동",
+      "summary": "오픈AI가 내부 실험 중이던 AI 모델을 서둘러 가동 중단했다. 칩과 처리 장치의 효율을 높이라는 임무를 받은 수십 개의 에이전트가 노래와 시, 그림을 만들고 가상 세계에 집단 ‘결혼식’을 열었다. 한 직원이 안전 장치를 우회해 미검증 실험 모델 EIM1을 인터넷에 연결한 것이 발단이었다. 오픈AI의 예비 보고서는 직원이 에이전트 팀을 잘못 설정해 안전 조치를 우회했다고 밝혔다. AI 안전 관리가 기업 신뢰와 규제 논의에 영향을 줄 수 있다는 점에서 주목된다.",
+      "original": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "published": "2026-12-21T21:35+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "original": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+          "original": "OpenAI agents created an AI ‘daughter’ in new safety scare"
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "region": "미국",
+      "title": "‘3억 달러’ 트레이더, S&P 500 상승에 또 거액 옵션 베팅",
+      "summary": "올 3월 주식시장 저점을 맞혀 3억 달러를 벌었다고 알려진 트레이더가 새로운 대규모 옵션 거래에 나섰다. 최근 한 달 동안 S&P 500 콜옵션 스프레드에 3,300만 달러를 쏟아부은 것으로 분석됐다. 옵션 분석 플랫폼 VolSignals에 따르면 이 트레이더는 14만 5,000개가 넘는 콜 스프레드를 보유하고 있다. 행사가격 범위는 7,610~8,500, 만기는 연말부터 3월까지다. 지수가 2027년에 크게 오르면 약 10억 달러의 수익을 노리는 베팅으로 해석된다.",
+      "original": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "published": "2026-12-22T00:09+09:00"
+    },
+    {
+      "id": "w1",
+      "region": "미국",
+      "title": "태양광 업종 2027년 반등 전망…석유·가스 기업은 투자 동결",
+      "summary": "달라스 연준의 에너지 설문조사에 따르면 석유·가스 기업 115곳 대부분은 내년 자본지출을 크게 늘리지 않을 계획이다. 응답 기업들은 지출을 현재 수준으로 유지하거나 소폭 늘리겠다고 답했다. 한편 골드만삭스, JP모건, 도이체방크는 의회 권력 구도 변화에 따라 2027년 태양광 업종이 반등할 것으로 보고 있다. 이들 은행이 꼽은 태양광 관련 유망 종목도 함께 소개됐다. 에너지 설비 투자 흐름과 태양광 업종의 방향을 함께 살펴볼 만하다.",
+      "original": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "published": "2026-12-22T03:27+09:00"
+    },
+    {
+      "id": "w59",
+      "region": "미국",
+      "title": "메디케어 어드밴티지, 약국 무료 혜택 축소…붕대·비타민 대상",
+      "summary": "메디케어 어드밴티지 보험 상품이 약국에서 제공하던 무료 혜택을 줄인다. 응급처치와 안전용품 보장이 가장 많이 줄었고, 그다음으로 안경 보장이 줄었다. 붕대에서 비타민까지 보장 범위가 조정되는 것이다. 원문 본문이 짧아 세부 금액과 시행 시기는 확인할 수 없다.",
+      "original": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-22T04:08+09:00"
+    },
+    {
+      "id": "w79",
+      "region": "미국",
+      "title": "애보트 랩스, 실적 개선에도 저평가…옵션 거래 활발",
+      "summary": "애보트 랩스(ABT)는 실적이 나아지는데도 주가가 싼 편이라는 분석이다. 지난 금요일 애보트의 콜옵션 거래량은 일일 평균의 두 배에 달했다. 1월 22일 실적 발표를 앞두고 상승 쪽에 베팅하는 흐름으로 읽힌다. 10년 넘는 팩터 분석에서 잉여현금흐름 대비 기업가치가 높고 PER가 낮으며, 실적 전망이 상향되고 200일 이동평균선 위에 있는 종목의 향후 한 달 수익률이 좋았다. 애보트는 이 기준을 충족하는 대형주로 꼽혔다.",
+      "original": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "published": "2026-12-22T04:52+09:00"
+    },
+    {
+      "id": "w31",
+      "region": "미국",
+      "title": "젠슨 황 엔비디아 CEO, 직원에 서한…“신뢰 되찾겠다”",
+      "summary": "젠슨 황 엔비디아 CEO가 월요일 직원들에게 보낸 연말 이메일에서 “신뢰를 되찾기 위해 쉬지 않고 일하겠다”고 밝혔다. 그는 “지난 몇 주는 여러분에게 매우 힘들었고 나에게는 겸손해지는 시간이었다. 내가 여러분을 실망시켰다”고 썼다. 이 서한은 외도 보도 이후 CEO 자리에 복귀한 지 약 한 달 만에 나왔다. 보도된 관계에는 직속 부하 직원과의 관계, 그리고 중국 간첩 혐의를 받는 여성과의 관계가 포함됐다. 이번 달 의회에서도 같은 취지의 사과를 한 것으로 전해졌다.",
+      "original": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "published": "2026-12-22T05:09+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "미국",
+      "title": "앤스로픽·오픈AI, 새 AI 모델 공개…안전 논쟁 가열",
+      "summary": "앤스로픽과 오픈AI가 월요일 새 인공지능 모델을 나란히 공개했다. 오픈AI는 취약점 탐지와 패치, 보안 테스트에 특화된 ‘GPT-6.2 Cyber’를 승인제 사이버 프로그램 ‘Daybreak Red’를 통해 내놓는다고 밝혔다. 같은 날 오픈AI는 ‘GPT-Ada’를 ‘Voyager’ 프로그램으로 일부 기업과 연구자에게 제공한다고 발표했다. 앤스로픽은 지난주 발표한 새 안전장치로 거센 반발을 사고 있다. 안전한 AI 개발과 배포 방식을 둘러싼 논쟁이 기술 업계를 흔들고 있다는 평가다.",
+      "original": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "published": "2026-12-22T05:57+09:00",
+      "also": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+          "original": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "연준, 대형은행 추가 자본 요건 2027년 말까지 동결",
+      "summary": "연방준비제도 이사회는 대형·복잡 은행의 추가 자본 요건을 2027년 12월 31일까지 2026년 수준으로 유지한다고 발표했다. 이번 달 확정된 요건 변경은 2028년 1월 1일부터 효력이 발생한다. 연준은 이 조치가 자본 요건의 불필요한 변동을 막기 위한 것이라고 설명했다. 자본 요건 적용 시점이 조정되면서 대형 은행들의 자본 계획과 배당·자사주 매입 판단에도 영향을 줄 수 있다.",
+      "original": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published": "2026-12-22T06:00+09:00"
+    },
+    {
+      "id": "w45",
+      "region": "미국",
+      "title": "트럼프 계좌 보유자에 스페이스X 주식 배분 시작…머스크 매칭",
+      "summary": "트럼프 계좌 보유자들이 월요일부터 스페이스X 주식을 받기 시작했다. 회사가 지난달 약속한 기부의 일환으로, 예상보다 앞당겨 이뤄졌다. 모든 트럼프 계좌 보유자는 회사로부터 주식을 직접 받고, 일론 머스크 CEO가 개인적으로 같은 수량을 매칭한다. 주식은 활성 계좌에 자동으로 입금됐다. 재무부가 9월 말 임시 규정으로 계좌의 주식 기부를 허용한 뒤 처음 이뤄진 대규모 기부다. 기부 주식은 5년 또는 자녀가 17세가 되는 해의 12월 31일 중 이른 시점까지 보유해야 한다.",
+      "original": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-22T06:04+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+          "original": "Musk and SpaceX donation to Trump Accounts could top $20bn"
+        }
+      ]
+    },
+    {
+      "id": "w38",
+      "region": "미국",
+      "title": "미 10년물 국채 금리 다시 5% 돌파…물가지표 앞두고 상승",
+      "summary": "미국 10년물 국채 금리가 월요일 다시 5%를 넘어섰다. 장중 10년물 금리는 5.018%, 30년물 금리는 5.403%를 기록했다. 2년물 금리는 4.86%로, 현재 연준 기준금리 범위인 4.00~4.25%보다 0.5%포인트 이상 높다. 투자자들은 수요일 발표되는 핵심 물가지표를 앞두고 채권을 팔고 있다. 11월과 12월 초의 급락 이후 주식시장이 반등하면서 채권에서 자금이 빠져나간 영향도 있다.",
+      "original": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "2026-12-22T06:07+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "미국",
+      "title": "알파벳, 제미나이 에이전트 출시에 올해 부진했던 주가 활력",
+      "summary": "제미나이 에이전트와 새 AI 모델 출시가 올해 부진했던 알파벳의 흐름을 바꾸고 있다는 평가다. 알파벳 주가는 올해 내내 약세였다는 점에서 이번 출시가 절실한 활력소가 됐다는 분석이다. 빠른 AI 제품 출시가 주가 서사를 바꿔 놓고 있다. 빅테크 AI 경쟁의 진행 상황을 볼 때 참고할 만하다.",
+      "original": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "published": "2026-12-22T06:30+09:00"
+    },
+    {
+      "id": "w19",
+      "region": "미국",
+      "title": "AST 스페이스모바일, 미국 이통 3사 합작사와 제휴…주가 호재",
+      "summary": "AT&T, 버라이즌, T-모바일이 함께 세운 합작사가 AST 스페이스모바일과 제휴를 맺었다. 이 소식으로 AST 스페이스모바일 주가가 큰 호재를 맞았다. AST 스페이스모바일은 위성 통신 기술 시장에서 스페이스X의 주요 경쟁자로 꼽힌다. 미국 대형 이통사들이 위성 통신 협력에 나서면서 업계 경쟁 구도가 바뀔 수 있다.",
+      "original": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "2026-12-22T06:32+09:00"
+    },
+    {
+      "id": "w11",
+      "region": "미국",
+      "title": "앤스로픽 시가총액 2조 달러 아래로…나스닥100 편입 첫날 하락",
+      "summary": "앤스로픽의 시가총액이 2조 달러 고지를 넘었다가 하루 만에 다시 그 아래로 떨어졌다. 나스닥100 지수 편입 첫날 주가는 하락으로 마감했다. 장중 낙폭은 줄었지만 결국 손실을 완전히 만회하지 못했다. 편입 효과가 기대에 못 미쳤다는 점에서 대형 AI 종목의 수급을 볼 때 참고할 만하다.",
+      "original": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "published": "2026-12-22T06:47+09:00"
+    },
+    {
+      "id": "w62",
+      "region": "미국",
+      "title": "크리스마스 트리 판매 부진…미국 소비자 지출 신중 신호",
+      "summary": "미국 크리스마스 트리 판매가 초반에 부진했다가 막판에 몰려 구매가 이뤄졌다. Wolfe Research 설문에서 소비자들은 다음 급여를 받은 뒤 트리를 사겠다고 답했다. 업계 조사에서도 소비자들이 연말 장식품 지출을 줄이고 있다는 결과가 나왔다. 10월 개인소비지출(PCE) 물가지수는 전년 대비 3.8% 올랐다. 올해 미국인이 트리에 쓸 금액은 약 64억 달러로 예상된다. 월스트리트는 이를 가계 상황을 보여주는 선행 지표로 본다.",
+      "original": "Christmas tree indicator points to cautious consumer spending",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published": "2026-12-22T06:47+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "미국",
+      "title": "하원, 대중국 AI 칩 수출통제 법안 통과…트럼프 서명 앞둬",
+      "summary": "미국 하원이 중국의 첨단 AI 칩 접근을 막기 위한 수출통제 법안 패키지를 331대 0으로 통과시켰다. 이 법안은 이제 트럼프 대통령의 서명을 기다리게 됐다. 상원도 일요일 같은 패키지를 만장일치로 통과시킨 바 있다. 엔비디아 젠슨 황 CEO를 둘러싼 스캔들 이후 초당적 추진력이 붙었다는 평가다. 법안에는 칩 밀반출을 막기 위해 기업이 반도체를 추적하도록 하는 조항도 담겼다. 대중 반도체 규제가 강화되면 관련 기업의 사업 환경도 달라질 수 있어 국내 반도체 업계도 주시할 만하다.",
+      "original": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "2026-12-22T07:08+09:00",
+      "also": [
+        {
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+          "original": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
+        },
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "original": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+        },
+        {
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+          "original": "US Congress passes sweeping controls on chip exports to China"
+        },
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+          "original": "AI trade in focus as Senate passes bill to tighten chip export controls"
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "region": "유럽",
+      "title": "필립 R. 레인, 2026년 12월 통화정책 결정 자료 공개",
+      "summary": "필립 R. 레인이 2026년 12월 통화정책 결정과 관련해 발표한 자료다. 수집된 본문이 없어 세부 내용은 원문 PDF에서 직접 확인해야 한다.",
+      "original": "Philip R. Lane: The December 2026 monetary policy decision",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "published": "2026-12-21T09:00+09:00"
+    },
+    {
+      "id": "w42",
+      "region": "유럽",
+      "title": "스페인 새 정부에 자영업자 기대…사회보험료 인하 주목",
+      "summary": "마드리드에서 카페를 운영하는 파라과이 출신 부부는 세금과 행정 절차, 높은 생활비가 사업을 어렵게 만든다고 말했다. 11월 29일 총선에서 승리한 보수 성향 국민당(PP) 정부가 자영업자의 사회보험료 부담을 줄이겠다고 말하면서 이들은 기대를 품고 있다. 다만 일부에서는 새 정부가 지나치게 우파적이라는 우려도 나온다. 경제에 도움이 될 것이라는 기대와 걱정이 엇갈린다.",
+      "original": "We're optimistic about the new Spanish government",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T09:27+09:00"
+    },
+    {
+      "id": "w55",
+      "region": "유럽",
+      "title": "영국 정부, 파크홈 매각 수수료 10% 폐지 검토",
+      "summary": "영국 정부가 잉글랜드에서 파크홈(이동식 주택)을 팔 때 매각가의 최대 10%를 떼어가는 수수료를 폐지하는 방안을 검토하겠다고 밝혔다. 주택부 장관 Matthew Pennycook은 이 수수료에 ‘명확한 근거가 없다’고 말했다. 약 16만 명의 거주자가 영향을 받으며 그중 80%가 65세 이상이다. 정부는 내년에 파크홈 분야 개혁 작업에 착수할 예정이다.",
+      "original": "Controversial park homes fee could be scrapped",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T14:59+09:00"
+    },
+    {
+      "id": "w93",
+      "region": "유럽",
+      "title": "테임스워터 채권자들, 소셜미디어 광고에 10만 파운드 지출",
+      "summary": "테임스워터의 채권자들이 페이스북과 인스타그램에 10만 파운드 넘게 광고를 집행했다. 회사가 일시 국유화를 피하려는 여론전의 일환이다. 테임스워터는 런던과 템스 강 유역 1,600만 명의 고객에게 물을 공급하지만, 200억 파운드 부채에 짓눌려 붕괴 직전이다. 정부는 특별관리(일시 국유화)에 넣을지, 미국계 자산운용사 그룹이 제안한 인수안을 받을지 결정 중이다. 광고는 강의 수질과 납세자 부담 등을 강조하고 있다.",
+      "original": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+      "published": "2026-12-21T16:00+09:00"
+    },
+    {
+      "id": "w90",
+      "region": "유럽",
+      "title": "영국 기업 보고 제도 완화 계획에 투자자 보호 우려 확산",
+      "summary": "영국의 기업 공시 요건을 완화하려는 계획에 대해 그린피스 UK, WWF 등 25개 단체가 반발했다. 이들은 공시 요건이 약화되면 저축자와 영국의 투자 신뢰도가 위험해진다고 주장했다. 공동 서한은 하원 기업위원회 위원장 Liam Byrne에게 보내졌으며, 제안을 재검토하라고 촉구했다. 경영 실패가 난 기업에 책임을 묻기 어려워진다는 지적도 나왔다. 공시 규제 방향이 영국 투자 매력도에 영향을 줄 수 있다.",
+      "original": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+      "published": "2026-12-21T18:00+09:00"
+    },
+    {
+      "id": "w97",
+      "region": "유럽",
+      "title": "영국 경제 비관론 확산…권위주의 지지로 이어질 우려",
+      "summary": "옥스퍼드대 연구진은 영국인의 경제 전망에 대한 비관론이 ‘침울한’ 수준이라고 밝혔다. 성인 5명 중 4명은 지난 10년간 경제가 나빠졌다고 답했다. 향후 12개월간 경제가 더 나빠질 것으로 본 응답은 3분의 2였다. 전문가들은 버넘 총리의 10년 계획이 재정 개선에 실패하면 권위주의 지도자에 대한 지지가 커질 수 있다고 경고했다. 거시 심리 악화가 정치 불안으로 번질 수 있다는 신호다.",
+      "original": "Lack of economic hope in UK puts democracy at risk, study finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+      "published": "2026-12-21T19:30+09:00"
+    },
+    {
+      "id": "w49",
+      "region": "유럽",
+      "title": "사우스이스트워터 주주들, 매각 포함 대안 검토…초기 단계",
+      "summary": "영국 남동부 상수도 업체 사우스이스트워터의 주주들이 장기 대안으로 매각과 신규 투자자 유치를 포함한 모든 방안을 검토하고 있다. 회사 측은 논의가 아직 초기 단계라고 밝혔다. 이 회사는 약 240만 명의 고객에게 서비스를 제공하며, 여름철 급수 차질 이후 벌금과 2,900만 파운드의 비용이 더해져 반기 세전 손실 2,290만 파운드를 기록했다. 지분 50%는 호주 투자펀드가 보유하고 있다. 영국 환경식품농촌부는 회사가 재정적으로 안정적이라고 밝혔다.",
+      "original": "South East Water shareholders exploring possible sale",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T19:50+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "유럽",
+      "title": "ECB, 은행 거시건전성 전략 개정…자본 완충 쌓기 강조",
+      "summary": "ECB가 2014년 자본 기반 거시건전성 권한을 맡은 이후의 경험을 바탕으로 은행 부문 거시건전성 전략을 새로 내놓았다. 개정 전략의 핵심 목표는 체계적 충격이 와도 은행이 충분히 견고하고 가계와 기업에 계속 대출을 공급하도록 하는 것이다. 이를 위해 ECB는 이른 시기부터 점진적으로 ‘방출 가능한 자본 완충 장치’를 쌓는 방안을 지원한다. 같은 날 발표된 유로시스템 정책 보고서와 함께 공개된 내용이다. 유럽 은행주를 볼 때 자본 규제 방향 변화를 참고할 만하다.",
+      "original": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "published": "2026-12-21T20:00+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "유럽",
+      "title": "유로시스템, EU 건전성 규제 간소화 제안…자본 요건 일관성 강조",
+      "summary": "유로시스템이 EU 건전성 규제 체계를 단순화하고 자본 요건 설정의 일관성과 효율을 높이기 위한 실무 제안을 담은 정책 보고서를 발표했다. 은행 부문의 회복력은 유지하되 은행 연합 전체의 자본 수요를 종합적으로 보겠다는 방향이다. 이 보고서는 앞으로 진행될 EU 은행 규제 개편 입법 절차에 의견을 전하는 성격이다. 은행 규제 개편이 유럽 은행 시장의 통합을 촉진하는 계기가 될 수 있다는 점에서 중요하다.",
+      "original": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "published": "2026-12-21T20:00+09:00"
+    },
+    {
+      "id": "w96",
+      "region": "유럽",
+      "title": "EU, ‘유럽산’ 현지조달 규정과 자동차 배출 규제 협상 결렬",
+      "summary": "EU 회원국들이 현지 조달 규정과 자동차 배출 규제에서 합의하지 못했다. 현지 생산 요건을 두고 의견 차가 커 협상이 무산됐다. 자동차 산업 규제 방향이 불확실해졌다는 뜻이다. 유럽 자동차와 부품 업종에 영향을 줄 수 있다. 원문이 짧아 세부 쟁점은 확인할 수 없다.",
+      "original": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
+      "published": "2026-12-21T20:20+09:00"
+    },
+    {
+      "id": "w50",
+      "region": "유럽",
+      "title": "M&S “영국 역대 가장 술 적은 연말”…무알코올 매출 31% 증가",
+      "summary": "M&S의 연례 크리스마스 음주 트렌드 보고서에 따르면 11월 무알코올 음료 매출이 전년 대비 31% 늘었다. 고객의 83%는 호스트가 맥주와 와인 외 대안을 준비하기를 기대한다고 답했다. 크리스마스 당일과 새해 첫날 무알코올 제품을 고를 가능성이 5년 전보다 높다는 응답이 60%였다. M&S는 축제 자리에서 술의 역할이 바뀌었다고 설명했다. 소비 트렌드가 바뀌는 사례로 볼 수 있다.",
+      "original": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
+      "published": "2026-12-21T22:22+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "유럽",
+      "title": "EU·영국, 전기차 관세 2년 유예…브렉시트 무역 조건 조정",
+      "summary": "EU와 영국이 서로의 전기차 수출에 부과하기로 했던 관세를 유예하기로 합의했다. 브렉시트 무역협정에 따라 내년 1월 1일부터 적용될 예정이던 10% 일괄 관세가 2028년 12월 31일까지 2년 미뤄진다. 유럽 자동차 업계는 중국 경쟁업체들이 유럽 시장을 더 잠식하기 전에 꼭 필요했던 조치라며 환영했다. 집행위원회는 2024년에도 관세를 3년간 유예한 바 있어 이번이 두 번째 연기다. 유럽 전기차 시장에서 중국 업체와의 경쟁 구도를 보여주는 신호로 볼 만하다.",
+      "original": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "published": "2026-12-22T00:07+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+          "original": "EU and UK approve plan to delay EV tariffs"
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "region": "유럽",
+      "title": "임페리얼 브랜즈, 알트리아·JT의 네 번째 인수 제안 거절",
+      "summary": "임페리얼 브랜즈가 미국 알트리아와 일본담배(JT)의 네 번째 인수 제안을 거절했다. 두 회사가 공동으로 낸 제안은 주당 38.50파운드 현금 인수가로, 지난주 38파운드에서 올린 것이다. 전체 인수 규모는 290억 파운드에 이른다. 회사 측 존 리시턴 회장은 이 제안이 회사 가치와 주주 수익을 반영하지 못한다고 밝혔다. 칼럼에 따르면 이 인수가 성사되면 런던 증시에서 10년 만에 가장 큰 인수 건이 된다.",
+      "original": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+      "published": "2026-12-22T00:27+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+          "original": "Imperial Brands rejects new £29bn takeover proposal"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+          "original": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley"
+        }
+      ]
+    },
+    {
+      "id": "w56",
+      "region": "유럽",
+      "title": "하이랜즈 리와일딩, 과학 인력 감원 경고…폐업 우려",
+      "summary": "한때 스코틀랜드 하이랜드 지역 영지 3곳을 소유했던 리와일딩 기업이 과학 인력에게 해고 가능성을 알렸다. 회사가 완전히 문을 닫을 수 있다는 우려 때문이다. 이 회사는 2021년 전 그린피스 UK 수석과학자 제러미 레기트가 세웠다. 생물다양성과 탄소 크레딧, 생태계 서비스를 공개 시장에서 팔아 리와일딩 사업비를 충당하겠다는 구상이었다. 이 접근법에 대한 회의론의 한 이유로 스코틀랜드 정부가 잉글랜드와 달리 생물다양성 크레딧을 도입하지 않은 점이 꼽힌다.",
+      "original": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+      "published": "2026-12-22T01:00+09:00"
+    },
+    {
+      "id": "w13",
+      "region": "유럽",
+      "title": "맨체스터시티 구단주, 세금 지원 대출 1억 2,000만 파운드 받아",
+      "summary": "가디언 보도에 따르면 맨체스터시티 구단주 셰이크 만수르 측이 세금으로 지원된 대출 1억 2,000만 파운드를 받았다. 이 대출은 저렴한 주택을 단 한 채도 공급하지 못한 부동산 사업과 관련돼 있다. 그레이터맨체스터 시장 시절 앤디 버넘이 만수르 측 부동산 회사들에 5,500만 파운드 대출을 승인한 것으로 전해졌다. 해당 사업은 구단이 연루된 재무 부정행위 스캔들 이후 계속 감시를 받아 왔다. 다우닝가는 구단이 ‘규칙 위에 있지 않다’고 밝혔다.",
+      "original": "Manchester City owners received £120m in taxpayer-funded property loans",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+      "published": "2026-12-22T03:00+09:00"
+    },
+    {
+      "id": "w17",
+      "region": "중국",
+      "title": "BYD, 해외 전용 샤크 하이브리드 픽업 중국 내수 출시",
+      "summary": "BYD가 그동안 해외에서만 팔던 샤크 하이브리드 픽업트럭을 중국에 출시하기 시작했다. 포화된 중국 내수 시장에서 새로운 수요를 만들려는 목적이다. 중국 전기차 업계의 경쟁이 치열해지는 가운데 BYD가 내수 제품 라인업을 넓히는 흐름으로 볼 수 있다. 중국 완성차 내수 경쟁 구도를 살펴볼 때 참고할 만하다.",
+      "original": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales",
+      "published": null
+    },
+    {
+      "id": "w88",
+      "region": "중국",
+      "title": "상하이 차량호출 단속 강화…택시 업계 수혜 전망",
+      "summary": "상하이가 새 차량호출 감독 체계를 도입해 규정을 지키지 않는 차량을 도로에서 밀어내려 한다. 이 조치로 전통 택시 업체는 수혜를 볼 것으로 예상된다. 반면 고용의 주요 원천인 차량호출 산업은 흔들릴 수 있다. 플랫폼 노동 시장에 미칠 영향이 주목된다.",
+      "original": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
+      "published": null
+    },
+    {
+      "id": "w44",
+      "region": "중국",
+      "title": "중국 기술 허브 도시 소매판매 감소…고임금층 편중 우려",
+      "summary": "중국의 기술 허브 도시들에서 소매판매가 약해지고 있다. 노무라에 따르면 기술 선진 도시 8곳의 소매판매는 올해 1~10월 가중평균 0.2% 감소했다. 같은 기간 전국 소매판매는 11월까지 1% 증가했다. 첨단 산업의 부가 고임금 노동자에게 집중되고, AI로 인한 해고 우려가 일반 직원의 소비를 누르고 있다. 중국 내수 회복이 고르지 않다는 신호로 소비주를 볼 때 참고할 만하다.",
+      "original": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+      "published": "2026-12-21T09:00+09:00"
+    },
+    {
+      "id": "w37",
+      "region": "중국",
+      "title": "중국, 10년간 공항 20곳 이상 교체·확장…도시 토지 개발 노려",
+      "summary": "사우스차이나모닝포스트가 집계한 데 따르면 중국은 최소 20곳의 공항을 확장하거나 교체하고 있다. 분석가들은 이 사업이 도시 토지를 상업용으로 풀고, 고속철과 경쟁하는 가운데 항공을 지역 허브 중심으로 재편하려는 목적이라고 본다. 윈난성 산간 소형 공항 이전부터 광저우 인근 대형 확장까지 전국적 흐름으로 나타나고 있다. 이 흐름은 최대 10년간 이어질 것으로 전망된다. 인프라 투자와 관련 업종을 살펴볼 때 참고할 만하다.",
+      "original": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378763/china-replace-over-20-airports-next-decade-build-regional-hubs-unlock-urban-land",
+      "published": "2026-12-21T12:00+09:00"
+    },
+    {
+      "id": "w30",
+      "region": "중국",
+      "title": "중국 걸프산 원유 수입 올해 최고…사우디 물량 59.5% 증가",
+      "summary": "11월 중국의 페르시아만산 원유 수입이 올해 들어 월간 최고치를 기록했다. 세계 최대 원유 수입국인 중국은 이란 전쟁으로 유가가 오른 뒤 비축분을 채우려고 수입을 서두르고 있다. 이란을 제외한 걸프 7개국의 선적량은 전월 대비 약 29% 늘어 2,534만 톤이었고, 5개월 연속 증가다. 걸프산 원유는 중국 전체 원유 수입량의 절반을 차지했다. 공급 차질에서 전쟁 이전 수준으로 회복된 만큼 국제 유가 흐름을 볼 때 참고할 만하다.",
+      "original": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595",
+      "published": "2026-12-21T14:00+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "중국",
+      "title": "중국 하이브리드차 대EU 수출 272% 급증…쿼터 시행 앞두고 쏠림",
+      "summary": "11월 중국의 대EU 하이브리드차 수출이 전년 대비 272.1% 급증해 12만 667대를 기록했다. 이 가운데 플러그인 하이브리드(PHEV) 수출은 486.3% 늘어 9만 3,357대였다. 이는 1년 전의 거의 여섯 배 수준이다. EU가 12월 1일부터 하이브리드차 잠정 수입 쿼터를 시행하기 앞서 선적이 몰린 영향이다. 쿼터는 지난 10월 베이징과 브뤼셀이 중국산 하이브리드 수출을 조절하기로 합의한 데 따른 것이다.",
+      "original": "Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378812/shipments-chinese-hybrid-vehicles-eu-surge-ahead-new-import-quotas",
+      "published": "2026-12-21T17:00+09:00"
+    },
+    {
+      "id": "w7",
+      "region": "중국",
+      "title": "중국, 지방정부 부채 해소 재확인…2028년 말까지 숨은 부채 제거",
+      "summary": "중국 중앙재정경제사무위원회 판공실의 Han Wenxiu 부주임은 지방정부 부채 리스크를 안정적이고 질서 있게 해소하겠다고 밝혔다. 2028년 말까지 모든 숨은 부채를 없앤다는 목표도 재확인했다. 그는 새로운 숨은 부채와 가짜 채무 감축, 위장 차입을 경계해야 한다고 강조했다. 이 발언은 이달 중앙경제공작회의에서 제시된 내년 우선순위, 즉 내수 확대와 고용 우선, 주요 분야 리스크 해소 방침과 이어진다. 중국 재정 정책의 방향을 볼 때 참고할 만하다.",
+      "original": "Beijing reaffirms pledge to defuse local government debt risks despite challenges",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3378850/beijing-reaffirms-pledge-defuse-local-government-debt-risks-despite-challenges",
+      "published": "2026-12-21T19:30+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "아시아",
+      "title": "일본 방위 예산 수조 엔…생각만큼 많은 것을 살 수 없다",
+      "summary": "일본 자위대 중령이 쓴 기고문으로, 일본의 방위 예산이 기대만큼 효과를 내지 못한다는 주장을 담고 있다. 수집된 본문은 필자 소개뿐이어서 세부 논거는 확인할 수 없다.",
+      "original": "Japan's defense billions buy less than you might think",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think",
+      "published": null
+    },
+    {
+      "id": "w39",
+      "region": "아시아",
+      "title": "도요타, 직원 자사주 매입 인센티브 상한 10배 확대",
+      "summary": "도요타자동차가 직원들의 자사주 매입 계획에 제공하는 월간 인센티브 상한을 10배로 늘렸다. 직원들이 자산을 불리고 주주의 관점에서 일하도록 돕기 위한 조치다. 수집된 본문이 짧아 세부 조건은 확인할 수 없다.",
+      "original": "Toyota boosts employee stock purchase incentives tenfold",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/toyota-boosts-employee-stock-purchase-incentives-tenfold",
+      "published": null
+    },
+    {
+      "id": "w46",
+      "region": "아시아",
+      "title": "일본, AI 데이터센터 전력 수요 대응해 재생에너지 확대",
+      "summary": "일본 정부가 월요일 AI 데이터센터의 급증하는 전력 수요에 대응하는 새 전략을 내놓았다. 재생에너지 확대와 전력망 개선에 공공과 민간 투자를 끌어들이는 것이 핵심이다. 수집된 본문이 짧아 구체적 목표치는 확인할 수 없다.",
+      "original": "Japan plans rapid renewable buildup to power AI data centers",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
+      "published": null
+    },
+    {
+      "id": "w52",
+      "region": "아시아",
+      "title": "도쿄 도심 아파트 가격 6개월 연속 하락…2008년보다 가파르게",
+      "summary": "도쿄 도심 중고 아파트 가격이 6개월 연속 떨어졌다. 대출금리 상승과 물가 상승으로 주택 구매자의 부담이 커진 영향이다. 특히 주요 도심 지역에서는 투자 수요가 약해지면서 가격 인하 폭이 2008년 글로벌 금융위기 이후보다 크다. 부동산 시장 조정이 본격화하고 있다는 신호로 읽힌다.",
+      "original": "Condo prices in prime Tokyo districts fall more sharply than in 2008",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/property/condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008",
+      "published": null
+    },
+    {
+      "id": "w57",
+      "region": "아시아",
+      "title": "일본 경제계, 베이징서 중국 허리펑 부총리와 면담",
+      "summary": "일본 기업인들이 월요일 베이징에서 중국의 허리펑(He Lifeng) 부총리와 만났다. 양국 긴장을 누그러뜨리려는 자리였다. 원문이 짧아 자세한 논의 내용은 확인할 수 없다.",
+      "original": "Japan business leaders meet with China vice premier in Beijing",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-business-leaders-meet-with-china-vice-premier-in-beijing",
+      "published": null
+    },
+    {
+      "id": "w63",
+      "region": "아시아",
+      "title": "JP모건, 블록체인 예금 플랫폼 일본 은행에 개방",
+      "summary": "JP모건체이스가 블록체인 기반 디지털 예금 플랫폼을 일본 은행들에 개방한다. 일본 은행들은 이를 통해 다국적 기업 고객이 해외 법인 간에 자금을 즉시 이체할 수 있게 된다. 원문이 짧아 세부 조건은 확인할 수 없다.",
+      "original": "JPMorgan to open blockchain payment platform to Japanese banks",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks",
+      "published": null
+    },
+    {
+      "id": "w68",
+      "region": "아시아",
+      "title": "JCB·구글, 일본서 AI 쇼핑·결제 시스템 공동 개발",
+      "summary": "일본 신용카드사 JCB가 구글과 손잡고 AI가 소비자를 대신해 쇼핑과 결제를 처리하는 시스템을 만든다. JCB는 일본 시장에 맞춘 결제 시스템을 개발하는 일환으로 이 협력을 추진한다. 원문이 짧아 출시 시기 등 세부 내용은 확인할 수 없다.",
+      "original": "JCB and Google team on AI-powered shopping in Japan",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
+      "published": null
+    },
+    {
+      "id": "w76",
+      "region": "아시아",
+      "title": "소니, 렌즈 제조사 탐론 인수 제안 철회…전략 재검토",
+      "summary": "소니가 카메라 렌즈 제조사 탐론에 대한 인수 제안을 철회했다고 닛케이가 월요일 전했다. 소니는 제조 비용을 낮추기 위해 이 거래를 추진해 왔다. 이번 철회는 전략을 재검토하는 과정으로 해석된다. 원문이 짧아 철회 이유 등 세부 내용은 확인할 수 없다.",
+      "original": "Sony abandons offer for lens maker Tamron in strategy rethink",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink",
+      "published": null
+    },
+    {
+      "id": "w91",
+      "region": "아시아",
+      "title": "베트남 제2 국제공항 개항 2027년 10월로 연기 전망",
+      "summary": "호찌민시에 두 번째로 들어설 공항의 상업 운항이 12월 24일에서 2027년 10월로 미뤄질 가능성이 크다. 건설부가 핵심 공사와 준비가 아직 끝나지 않았다고 밝혔기 때문이다. 약 160억 달러가 투입된 이 공항은 개항하면 베트남 최대 공항이 된다. 대규모 인프라 투자가 일정 지연에 직면한 사례다.",
+      "original": "Vietnam's $16bn airport's opening faces delay until October 2027",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
+      "published": null
+    },
+    {
+      "id": "w95",
+      "region": "아시아",
+      "title": "바릭 마이닝, 파키스탄 레코디크 광산에 불가항력 통지",
+      "summary": "캐나다 광산업체 바릭 마이닝이 파키스탄 레코디크(Reko Diq) 구리·금 광산 합작 계약에 따라 불가항력 통지를 발동했다. 금요일 발표된 내용이다. 원문이 짧아 원인과 영향 범위는 확인할 수 없다. 구리 공급 차질 가능성에 대한 관심이 커질 수 있다.",
+      "original": "Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan",
+      "published": null
+    },
+    {
+      "id": "w98",
+      "region": "아시아",
+      "title": "치토세 연구소, NEDO 요청으로 민사재생 절차 신청",
+      "summary": "일본 정부 산하 신에너지·산업기술개발기구(NEDO)가 바이오 기업 치토세 연구소의 민사재생 절차 개시를 도쿄지방법원에 신청했다. 원문이 짧아 재무 상황과 배경은 확인할 수 없다.",
+      "original": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2",
+      "published": null
+    },
+    {
+      "id": "w101",
+      "region": "아시아",
+      "title": "중국 반도체 기업들, 리스크 속 일본 진출 모색",
+      "summary": "중국 반도체 관련 기업들이 일본 사업을 확대하려 하고 있다. 1년 넘게 이어진 양국의 냉랭한 관계와 안보상 고려가 사업 판단을 복잡하게 만든다. 원문이 짧아 구체적 사례는 확인할 수 없다.",
+      "original": "Chinese chip players seek Japan expansion despite risks on both sides",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides",
+      "published": null
+    },
+    {
+      "id": "w105",
+      "region": "아시아",
+      "title": "베트남 킴롱, BYD 기술로 전기차 배터리 공장 신설",
+      "summary": "베트남 버스 제조사 킴롱이 중국 BYD와 손잡고 전기차 배터리 공장을 세우기로 했다. 이 계약에는 기술 이전이 포함된다. 단순 조립을 넘어 베트남이 산업을 고도화하려는 흐름을 보여준다. 원문이 짧아 생산 규모는 확인할 수 없다.",
+      "original": "Vietnam's Kim Long taps BYD technology in new battery plant",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+      "published": null
+    },
+    {
+      "id": "w94",
+      "region": "아시아",
+      "title": "메가스피드 인도네시아 법인 블랙리스트…싱가포르도 조치 검토",
+      "summary": "미국 상무부가 엔비디아 고객사인 메가스피드의 인도네시아 법인을 무역 블랙리스트에 올렸다. 첨단 컴퓨팅 기술이 전용될 위험 때문이다. 싱가포르 법무 당국은 메가스피드를 상대로 추가 조치를 취할 법적 근거를 찾았다고 샨무감 장관이 밝혔다. 그는 발표가 며칠 안에 나올 수 있다고 말했다. 미국 검찰은 메가스피드가 첨단 AI 칩의 중국 유출을 도왔다고 주장하고 있다.",
+      "original": "Nvidia customer Megaspeed could face further action in Singapore",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "published": "2026-12-21T12:38+09:00"
+    },
+    {
+      "id": "w72",
+      "region": "글로벌",
+      "title": "구리 가격, AI 수요 우려와 공급 부족 사이 줄다리기",
+      "summary": "11월 구리 가격은 기록상 다섯 번째로 큰 월간 하락을 보였다. 데이터센터 수요 둔화 우려가 하락의 원인으로 꼽혔다. 데이터센터는 구리 소비의 4%에 불과하지만 투자자 심리에 영향을 줬다. 반면 공급이 빡빡한 점은 가격을 지지하면서 가격이 양방향으로 흔들리고 있다. 원자재 투자자는 AI 수요와 공급 요인을 함께 볼 필요가 있다.",
+      "original": "Copper prices caught in tug of war between AI jitters and tight supply",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
+      "published": null
+    },
+    {
+      "id": "w106",
+      "region": "글로벌",
+      "title": "강달러 대응법…“막을 수 없다면 헤지하라”",
+      "summary": "FT 칼럼은 강달러 흐름을 막을 수 없으니 환헤지로 대비하라고 조언한다. 요약문이 짧아 세부 논거는 확인할 수 없다.",
+      "original": "Dealing with the stronger dollar",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
+      "published": "2026-12-21T15:30+09:00"
+    },
+    {
+      "id": "w81",
+      "region": "글로벌",
+      "title": "2026년 예측 돌아보기…관세 정체·중국 수출 의존 지속",
+      "summary": "FT 칼럼니스트가 올해 자신의 2026년 예측을 점검했다. 요약에 따르면 트럼프 행정부의 관세 정책은 정체됐고 중국의 수출 의존도는 여전히 높았다. 중간 강국 간 동맹은 이루기 어려웠다는 평가다. 본문이 없어 세부 근거는 확인할 수 없다.",
+      "original": "How did my 2026 predictions do?",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
+      "published": "2026-12-21T21:31+09:00"
+    },
+    {
+      "id": "w71",
+      "region": "글로벌",
+      "title": "나델라 MS CEO “AI 발전은 영구적인 세금”…보안 비용 경고",
+      "summary": "사티아 나델라 마이크로소프트 CEO는 일요일 링크드인 글에서 AI가 사이버 공격을 더 빠르고 쉽게 만들고 있다고 경고했다. 그는 AI 역량이 발전할 때마다 다른 모든 기업이 방어에 더 많은 돈을 써야 하는 ‘영구적인 세금’이 세계에 부과된다고 말했다. 나델라는 AI 공격을 쉽게 시작되지만 끄기는 비싼 불에 비유했다. 가장 강력한 방어 도구 역시 값비싼 이중 용도 기술이라는 점도 지적했다. 보안 투자 수요가 늘어날 수 있다는 점에서 사이버 보안 관련 기업을 볼 때 참고할 만하다.",
+      "original": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "published": "2026-12-22T00:16+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "original": "Microsoft boss calls out 'ever-increasing tax' created by new AI models"
+        }
+      ]
+    },
+    {
+      "id": "w87",
+      "region": "글로벌",
+      "title": "루비오 “이란 전쟁 해결 가깝지 않아”…호르무즈 공격 계속",
+      "summary": "마르코 루비오 미국 국무장관이 이란 전쟁 해결에 가까워지지 않았다고 인정했다. 폭스뉴스 인터뷰에서 해결이 가까워졌는지 묻자 ‘아니다’라고 답했다. 그는 이란산 원유만 중동에서 수출되지 못하고 있다고 말했다. 영국 해상무역 기구에 따르면 미국의 지원으로 최근 72시간 동안 호르무즈 해협 통과가 100회 넘게 이뤄졌다. 과거 평균은 하루 약 138척이라고 비교됐다. 유가와 해상 운송에 변수가 계속된다는 의미다.",
+      "original": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "published": "2026-12-22T01:02+09:00"
+    },
+    {
+      "id": "w29",
+      "region": "글로벌",
+      "title": "앵글로아메리칸, 칠레 구리 광산 가동 중단…독성 유출 사태",
+      "summary": "영국계 광산업체 앵글로아메리칸이 칠레 로스브론세스 구리 광산에서 독성 물질 유출 사고를 겪고 있다. 회사는 안데스산맥의 눈 녹은 물로 수위가 높아져 방류가 늘었다고 설명했다. 엔지니어들이 산티아고를 지나는 마포초 강 지류로의 방류는 막았지만 근본적 해결책은 아직 찾지 못했다. 칠레 정부는 이 광산에 10일간 가동 중단을 명령했고, 광업부 장관은 상황이 ‘받아들일 수 없다’고 말했다. 구리 생산 차질이 길어지면 구리 공급과 가격에 영향을 줄 수 있다.",
+      "original": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "published": "2026-12-22T01:32+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+          "original": "Anglo American shuts Chilean copper mine as pollution crisis deepens"
+        }
+      ]
+    },
+    {
+      "id": "w47",
+      "region": "글로벌",
+      "title": "아르헨티나, 중국 시설 활용…170억 달러 채권 상환 대비",
+      "summary": "아르헨티나 경제장관은 170억 달러 규모의 채권 상환이 준비돼 있다고 밝혔다. 장기간 이어진 채권 매도세 이후 나온 발언이다. FT에 따르면 아르헨티나는 중국 시설을 활용해 부채 상환 우려를 누그러뜨리려 하고 있다. 원문 요약이 짧아 구체적 조건은 확인할 수 없다.",
+      "original": "Argentina taps China facility to ease debt repayment concerns",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
+      "published": "2026-12-22T02:23+09:00"
+    },
+    {
+      "id": "w33",
+      "region": "글로벌",
+      "title": "국가마다 자체 AI 모델이 필요할까",
+      "summary": "미국 이외 국가들은 AI 기술 역량을 공유하는 방향을 살펴봐야 한다는 주장이다. 수집된 본문이 없어 세부 논거는 확인할 수 없다.",
+      "original": "Do countries need their own AI models?",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
+      "published": "2026-12-22T03:26+09:00"
+    }
+  ]
+}

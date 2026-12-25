@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:52+09:00",
+  "items": [
+    {
+      "id": "w23",
+      "region": "미국",
+      "title": "미 10년물 국채금리 5% 넘어…2022년 이후 최대 연간 상승 전망",
+      "summary": "미국 국채 금리는 크리스마스이브를 앞둔 목요일 보합권에서 움직였다. 기준물인 10년물 국채금리는 5.032%로, 장중 한때 5.044%까지 올라 연초 이후 0.89%포인트 상승했다. 이 속도라면 연간 상승폭이 2022년 이후 가장 클 전망이다. 30년물 금리는 5.436%, 2년물은 4.86%를 기록했다. 투자자들은 수요일 발표된 연준이 선호하는 물가지표인 11월 개인소비지출(PCE) 물가가 예상보다 높게 나온 점을 두고 물가 수준과 경기 상황을 따지고 있다. 채권시장은 이날 오후 2시(ET)에 조기 마감했다.",
+      "original": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "published": "2026-12-25T03:05+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "미국",
+      "title": "트럼프, 중국 겨냥 AI칩 수출통제 법안 서명 방침",
+      "summary": "도널드 트럼프 대통령이 의회를 통과한 AI칩과 반도체 장비 수출 규제 법안에 서명하겠다고 밝혔다. 트럼프는 NBC 전화 인터뷰에서 '많은 문제를 일으킬 수 있는 법안이지만 서명하겠다'며 거부권을 행사하지 않겠다고 말했다. 법안은 중국의 첨단 반도체 접근을 죄는 내용으로, 수출 허가 조건 강화, 칩 위치 추적 의무, 반도체 장비 통제 강화 등을 담고 있다. 엔비디아 CEO 젠슨 황과 관련된 스캔들이 계기가 돼 의회에서 만장일치로 통과됐다. 이에 대해 중국 상무부는 법안이 타국 주권을 심각하게 침해하고 국제 경제·무역 질서를 훼손한다며 단호한 대응 조치를 취하겠다고 반발했다. 한국 반도체 기업의 대중 수출 환경에도 영향을 줄 수 있어 주목된다.",
+      "original": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "published": "2026-12-25T09:33+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "original": "China warns of global economic chaos over US chip law"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+          "original": "China warns of global supply chain chaos if Trump implements chip export control bill"
+        },
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+          "original": "US chip controls would cause ‘massive shocks’ to supply chains, warns China"
+        }
+      ]
+    },
+    {
+      "id": "w35",
+      "region": "유럽",
+      "title": "영국 조세법원, 2026년 기묘한 세금 분쟁 정리",
+      "summary": "영국 조세법원은 올해 바비큐 소스와 치아교정기 등 독특한 쟁점의 세금 분쟁을 다뤄야 했다. 이 기사는 2026년의 기이한 과세 사건들을 정리했다.",
+      "original": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00+09:00"
+    },
+    {
+      "id": "w14",
+      "region": "유럽",
+      "title": "영국 세금 체납액 273억 파운드…코로나 정점 대비 절반 가까이 감소",
+      "summary": "영국 국세청(HMRC)에 대한 올가을 체납액이 273억 파운드에 달한다. 법인세, 부가가치세(VAT), 원천징수세(PAYE) 체납이 포함된 수치다. 2020년 7~9월 코로나19 대유행기 정점인 513억 파운드에서 거의 절반으로 줄었지만, 여전히 많은 기업이 세금을 낼 자금을 마련하기 어려운 상황을 보여준다. 세무자문회사 BTG가 정보공개 청구로 입수한 자료에 따르면 체납액은 지난 회계연도 징수액 9,388억 파운드의 2.9%에 해당한다.",
+      "original": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "published": "2026-12-25T17:00+09:00"
+    },
+    {
+      "id": "w21",
+      "region": "유럽",
+      "title": "이탈리아 '출국세' 방안 완화…부유층 이탈 막을 수 있을까",
+      "summary": "조르자 멜로니 총리는 2027년 선거를 앞두고 고액 자산가에 대한 과세를 추진 중이다. 이탈리아는 해외 소득에 낮은 정액세를 적용하며 오랫동안 부유층을 유치해 왔다. 올해는 세법상 거주지를 해외로 옮기는 고액 자산가에게 미실현 자본이익의 26%를 과세하는 '출국세' 방안이 논의됐다. 대상은 자산 80만 유로 이상인 사람이다. 그러나 해외 거주 부유층과 자산관리업계의 반발로 방안은 완화됐다.",
+      "original": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "published": "2026-12-25T17:00+09:00"
+    },
+    {
+      "id": "w9",
+      "region": "유럽",
+      "title": "영국 주택시장 양극화 지속…북부 상승, 런던 '조용한 붕괴' 우려",
+      "summary": "영국 주택시장의 '두 개의 극' 양상이 2027년에도 이어질 것으로 전망된다. 잉글랜드 북부와 스코틀랜드 집값은 계속 오를 것으로 예상되지만, 런던에서는 '조용한 주택 붕괴'에 대한 경고가 나온다. 올해 이란 전쟁으로 물가와 금리가 급등하면서 시장의 상승 힘이 꺾였다. 영국 중앙은행은 11월 기준금리를 4%로 올렸고 추가 인상도 예상된다. 평균 주택담보대출 금리는 1월 4.9%에서 2·5년 고정금리 기준 6%에 가까워졌고, 5월 이후 매달 6만 건 미만의 신규 대출이 승인되고 있다.",
+      "original": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "published": "2026-12-25T22:00+09:00"
+    },
+    {
+      "id": "w29",
+      "region": "중국",
+      "title": "중국 랴오닝성, 1,350km 수로 계획…핑루 운하 뒤잇나",
+      "summary": "핑루 운하 개통에 이어 중국 랴오닝성이 옛 내륙 수로를 되살리는 1,350km 규모의 운하 계획을 추진하고 있다. 계획에는 9개 항구가 포함되며, 성도 선양과 철강 거점 안산, 곡창지대 랴오양 등을 바다와 직접 잇게 된다. 지방 당국은 이를 동북 지역 '러스트벨트'를 되살릴 핵심 사업으로 보고 있다. 동북 지역은 저렴한 수로 운송이 부족해 교통망의 고질적 병목으로 꼽혀 왔다. 수로 운임은 고속도로 운임의 약 10%, 철도 운임의 약 30% 수준이다.",
+      "original": "China’s rust-belt province proposes 1,350km waterway project following Pinglu Canal",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379279/chinas-rust-belt-province-proposes-1350km-waterway-project-following-pinglu-canal",
+      "published": "2026-12-25T10:00+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "중국",
+      "title": "중국 경제 코로나 상처 아직…기술 부문 과의존 경고",
+      "summary": "스웨덴 경제학자 에릭 베르글로프는 중국이 기술 부문에 지나치게 의존하는 것을 경계해야 한다고 SCMP와의 인터뷰에서 밝혔다. 그는 중국 경제가 코로나19 팬데믹이 남긴 상처에서 아직 회복되지 못했다고 진단했다. 특히 가계에 더 많은 투자 선택지를 주어야 한다고 강조했다. 그는 스톡홀름 경제대학 산하 거버넌스·공공정책 연구소 소장이며, 베이징의 아시아인프라투자은행(AIIB) 초대 수석 이코노미스트를 2020년 9월부터 2026년 6월까지 지냈다.",
+      "original": "China’s tech ‘reliance’ will not fix pandemic wounds as households seek options: economist",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist",
+      "published": "2026-12-25T17:00+09:00"
+    },
+    {
+      "id": "w15",
+      "region": "중국",
+      "title": "중국 인민일보 '경제 겨울론'은 독감 바이러스…성장 방어 나서",
+      "summary": "중국 공산당 기관지 인민일보는 목요일 평론에서 '경제 겨울(economic winter)' 담론을 반박했다. 평론은 이 담론이 일부 서방 매체와 중국 소셜미디어 논객들 사이에서 퍼지며 어려움을 과장하고 불안을 부추긴다고 비판했다. 인민일보는 이를 '일부러 만들어진 독감 바이러스'에 비유하며, 중국의 성장 전망에 대한 신뢰를 떨어뜨리려는 의도라고 주장했다. 중국이 어려운 한 해를 마무리하는 시점에 나온 반박이어서, 중국 경기 인식을 둘러싼 논쟁이 이어질 수 있다.",
+      "original": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
+      "published": "2026-12-25T19:00+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "중국",
+      "title": "중국 연말 연휴 해외여행, 유럽·남미행 예약 늘어",
+      "summary": "중국 여행객들이 연말 연휴에 유럽, 남미, 오세아니아 등 장거리 여행 예약을 늘리고 있다. 1월 1~3일 연휴 해외 항공편 예약은 화요일까지 36만 건을 넘어 전년보다 약 15% 늘었다(항공 데이터 업체 Umetrip 집계). 내수 소비가 부진한 가운데 소비자들이 여전히 지출하려는 분야로 해석된다. 다만 가까운 아시아 여행지가 여전히 가장 인기 있는 선택지다. 중국 항공사들은 수요 둔화, 고속철 경쟁, 지정학적 긴장에 따른 연료비 상승에 직면해 있어 연휴 수요가 중요하다.",
+      "original": "Going the distance: Chinese tourists embrace long-haul trips during festive season",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season",
+      "published": "2026-12-25T22:00+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "아시아",
+      "title": "일본, 2027회계연도 예산안 151조 엔 승인…지출 사상 최대 확대",
+      "summary": "일본 내각이 금요일 2027회계연도 예산 초안을 승인했다. 규모는 151조 6,600억 엔(약 9,370억 달러)으로, 각 부처가 요구한 총액보다 8조 6,000억 엔 많다. 기록적인 지출 확대가 담겼으며, 여러 해에 걸친 예산 틀이 향후 재정을 경직시킬 위험이 있다는 지적이 나온다.",
+      "original": "Japan greenlights draft budget with record spending hikes",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+      "published": null
+    },
+    {
+      "id": "w11",
+      "region": "아시아",
+      "title": "일본, LNG 운반선 국내 건조 재개에 6,000억 엔 투입 목표",
+      "summary": "일본 정부는 2037회계연도까지 공공·민간 투자를 합쳐 6,000억 엔(약 37억 달러)을 투입해 국내 액화천연가스(LNG) 운반선 건조를 다시 시작하겠다는 목표를 세웠다. 이 계획은 금요일 내각이 승인한 성장전략 방침에 담겼다. LNG 운반선 시장의 경쟁 구도에도 변화를 줄 수 있다.",
+      "original": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
+      "published": null
+    },
+    {
+      "id": "w30",
+      "region": "아시아",
+      "title": "마쓰다, 중국발 항만 혼잡 피해 동남아 해상 노선 모색",
+      "summary": "마쓰다가 히로시마에 자동차 부품 해상 운송 허브를 새로 열고 동남아시아와 직접 연결되는 항로를 확보하려 한다. 중국의 수출 호황으로 항만이 붐비면서 생긴 해상 운송 차질을 피하기 위한 대응이다.",
+      "original": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
+      "published": null
+    },
+    {
+      "id": "w34",
+      "region": "아시아",
+      "title": "일본 자동차업계 상반기 중국 투자 순유출 사상 최대",
+      "summary": "일본 자동차 산업이 올해 1~6월 중국 투자 회수액이 투자액보다 478억 엔(약 2억 9,500만 달러) 더 많아, 역대 최대 순유출을 기록했다. 중국 판매가 줄면서 현지 확장이 멈췄고, 업계는 구조조정 압박을 받고 있다.",
+      "original": "Japan automakers log record China investment deficit as sales drop",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+      "published": null
+    },
+    {
+      "id": "w37",
+      "region": "아시아",
+      "title": "타이항공, 첫 여성 CEO에 항공사업부 책임자 임명",
+      "summary": "타이항공이 금요일 항공사업부 책임자인 Varangkana Luerojvong을 새 최고경영자(CEO)로 임명했다. 회사에서 30년 가까이 일해 온 베테랑으로, 타이항공 최초의 여성 CEO다. 그는 항공업계에 닥친 역풍을 헤쳐 나가는 임무를 맡게 됐다.",
+      "original": "Thai Airways appoints company veteran as first female CEO",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
+      "published": null
+    },
+    {
+      "id": "w52",
+      "region": "아시아",
+      "title": "몰디브 대통령, 휴면 상태 남아시아 경제 블록 부활 추진",
+      "summary": "몰디브 대통령은 10년 넘게 사실상 휴면 상태인 남아시아 지역 경제·정치 협의체의 부활을 추진하고 있다. 협의체가 멈춘 원인은 인도와 파키스탄의 긴장이다. 그는 두 나라 사이의 부활 협상에서 중재자 역할을 자처하고 있다.",
+      "original": "Maldives president pushes to revive South Asian economic bloc",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc",
+      "published": null
+    },
+    {
+      "id": "w50",
+      "region": "아시아",
+      "title": "베트남, 하노이 상장 종목 약 300개 호찌민거래소로 이전",
+      "summary": "하노이증권거래소(HNX)에 상장된 종목 약 300개가 12월 28일 호찌민증권거래소(HOSE)에서 거래를 시작한다. 하노이 증시에서 21년 동안 이어진 상장 종목 거래가 막을 내리게 된다. 베트남이 분절된 주식시장을 통합하려는 노력의 이정표다.",
+      "original": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+      "published": null
+    },
+    {
+      "id": "w54",
+      "region": "아시아",
+      "title": "ANA, 지방 항공사 인수로 국내선 수익성 개선 추진",
+      "summary": "ANA홀딩스가 국내선 수익성을 높이기 위해 일본 지방 항공사 인수 등 조치를 가속하고 있다. 시바타 고지 사장은 닛케이 아시아와의 인터뷰에서 최근 지방 항공사 인수를 언급했다.",
+      "original": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout",
+      "published": null
+    },
+    {
+      "id": "w16",
+      "region": "글로벌",
+      "title": "구리 가격 1년 최저에도 3,320억 달러 투자 공백 우려",
+      "summary": "구리 가격이 12월 중순 1년 만의 최저치로 떨어졌지만, 2050년까지 공급 부족을 메우려면 3,320억 달러의 신규 광산 투자가 필요하다는 분석이 나왔다. 가격 하락은 강달러, 중국 수요 약화, AI 설비 투자 속도에 대한 의구심이 겹친 결과다. 그럼에도 BHP와 룬딘 마이닝은 11월 급락 이후 아르헨티나 비쿠냐 프로젝트 1단계 87억 달러 투자를 승인했다. 브라질 메리디안 마이닝도 카바칼 광산 건설 준비에 3,090만 달러를 투입하기로 했다. 런던금속거래소(LME) 3개월물 구리 가격은 톤당 약 1만 1,500달러 수준으로 밀렸다. 광산 개발에는 10년 넘게 걸리기 때문에, 현재의 가격 약세가 장기 공급 차질로 이어질 수 있다는 점이 구리 관련 업종의 변수다.",
+      "original": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "published": "2026-12-25T11:26+09:00"
+    },
+    {
+      "id": "w38",
+      "region": "글로벌",
+      "title": "에너지 수입국, 올해 연료비 6,800억 달러 추가 부담",
+      "summary": "에너지 수입국들이 2026년 연료 구입에 6,800억 달러를 추가로 지출했다. 이란 전쟁과 우크라이나의 러시아 석유 인프라 공격이 비용을 끌어올렸다.",
+      "original": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00+09:00"
+    },
+    {
+      "id": "w43",
+      "region": "글로벌",
+      "title": "빅토리녹스, 미국 관세 30% 여파에 버섯·3D프린팅 분야로 전환",
+      "summary": "스위스 칼 제조사 빅토리녹스가 미국의 수입 관세 타격을 받으며 사업 방향을 바꾸고 있다. 스위스산 칼에 거의 30%에 달하는 미국 수입 관세가 부과되면서 경영난을 겪고 있다. 회사는 버섯 관련 분야와 3D 프린팅 분야로 제품 방향을 전환하고 있다.",
+      "original": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00+09:00"
+    },
+    {
+      "id": "w46",
+      "region": "글로벌",
+      "title": "걸프 분쟁이 바꾼 항공 노선도…항공사 비용 수십억 달러 증가",
+      "summary": "걸프 지역 분쟁으로 공역이 폐쇄되고 항공편 우회가 이어지면서 세계 항공사들의 노선 지도가 바뀌었다. 항공사들은 추가 비행 거리가 수백만 마일 늘었고, 비용도 수십억 달러 증가했다.",
+      "original": "How the Gulf conflict reshaped the global airline map",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00+09:00"
+    },
+    {
+      "id": "w25",
+      "region": "글로벌",
+      "title": "AI 지원 해킹 공세에 금융권 집중 타격…'해킹의 민주화'",
+      "summary": "AI로 강화된 사이버 공격이 기업을 상대로 급증하면서 금융기관이 특히 강한 공격을 받고 있다. 은행은 보유한 자금이 많아 공격 대상으로 집중된다는 분석이다. 기사는 해킹 기술이 누구나 쓸 수 있게 되는 '해킹의 민주화' 흐름을 짚었다.",
+      "original": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+      "published": "2026-12-25T14:00+09:00"
+    },
+    {
+      "id": "w18",
+      "region": "글로벌",
+      "title": "아마존, AI 쇼핑 비서에 문 열어…광고 수익 위협 우려",
+      "summary": "아마존은 AI 에이전트 Instinct와 손잡고 AI 비서가 아마존 상품을 추천하도록 했다. 메타와 오픈AI와도 제휴 방안을 논의하고 있다. 이는 아마존의 광고 수익을 위협할 수 있는 움직임으로 평가된다.",
+      "original": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "published": "2026-12-25T20:00+09:00"
+    }
+  ]
+}

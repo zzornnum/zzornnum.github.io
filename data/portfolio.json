@@ -602,6 +602,13 @@
       "market": "KOSPI",
       "addedAt": "2026-12-26T07:46:00.114Z",
       "notes": []
+    },
+    {
+      "code": "003230",
+      "name": "삼양식품",
+      "market": "KOSPI",
+      "addedAt": "2026-12-26T07:46:48.924Z",
+      "notes": []
     }
   ]
 }

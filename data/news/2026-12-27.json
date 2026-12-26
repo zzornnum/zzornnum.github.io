@@ -11,23 +11,27 @@
       "headlines": [
         {
           "title": "58곳 중 10곳만 통과…삼성바이오에피스·대웅·종근당 등 '혁신형 제약기업' 새로 합류",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-24",
+          "url": "https://n.news.naver.com/mnews/article/014/0005624449"
         },
         {
           "title": "혁신형 인증 따낸 제약사들…약가 인하 부담 얼마나 덜까",
           "source": "아시아경제",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "url": "https://n.news.naver.com/mnews/article/277/0005860828"
         },
         {
           "title": "후발의약품 경쟁 치열한 리바로…차별화 전략 염변경도 시동",
           "source": "메디칼타임즈",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tVlVZSGlUak5JS3REZzVhUDdIZDRuZzJ6dzQtN1FpNC1Sc00wWE5qRXJQNldEYmdmSTg5N3YzTndwd2dQQnpfTjk2VklyQlpGM1hNUVNGNVh6N1NYRWJ1aHotUThxVUE?oc=5"
         },
         {
           "title": "JW중외제약, '페인엔젤' 대용량 라인업 확대…30C 출시",
           "source": "뉴스",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "urlChecked": true
         }
       ]
     },
@@ -39,13 +43,15 @@
       "headlines": [
         {
           "title": "하락장서 13.2%p 버틴 '자사주 방패'…내년 1분기 소각 공시 앞둔 상장사 '기대감↑'",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "프라임경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54YWNFcVNQeVZGWU9jaU1xRjhUR2xHa19IZ3pyTWgwTWRKTW11a2hucmdYcUNBUWNyUnM1YXp4TDVsVm9xY3hzUGhkVm00bXUwMHRrMURwZExQLTk2Qi1fOWpsaw?oc=5"
         },
         {
           "title": "모험자본 의무는 두 배, 규제는 미정…내년 '자본 배분' 고민 깊어진 증권사들",
-          "source": "뉴스",
-          "date": "2026-12-22"
+          "source": "인베스트조선",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd1lQTDhuRTFsRHg3Y2dkcXJPOU1YV3ZIRkRPSEQtRkROcTd4Ry0tYlktNGxLWVJnbWM5Tm1YZHQ2Q0ZDaGttMWdUX1RqTnBzNjlESEFveGt5ZGVpWkFmd1FnMlY0MjlfUFloa2w5dmZLZUJwRkZhN2RFU3RqQUhGR1dSRQ?oc=5"
         }
       ]
     },
@@ -57,13 +63,15 @@
       "headlines": [
         {
           "title": "수은, 한화오션 공적자금 회수 시동… 1.3조 영구채 분할 요청",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "서울경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsU3Y2OFh2c2ZSLXhVcHJ0dWRJVXl5UkhLWmg0akhtV0doS0w0MU5zR2wxdDVpcERuSk9pY09mVkMtRGNpcWJLS25RQlBKbUwzUkFz0gFTQVVfeXFMUGxTdjY4WHZzZlIteFVwcnR1ZElVeXlSSEtaaDRqSG1XR2hLTDQxTnNHbDF0NWlwRG5KT2ljT2ZWQy1EY2lxYktLblFCUEptTDNSQXM?oc=5"
         },
         {
           "title": "KB·한화·삼성·유진증권, '토큰 증권' 사업 맞손",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "뉴스핌",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRHlaTFJucDFiRXJ0MUhKUndBTzBaSG5ZQWFhWUFyVENvTU94X1ZqUkV5VzF0NmlKNFZSR1FZYWo1TGdNSlZxX0E2VUI3c1ZNbksxcklXUnpnV3Br?oc=5"
         }
       ]
     },
@@ -75,18 +83,21 @@
       "headlines": [
         {
           "title": "아바코, 주당 500원 현금배당 추진",
-          "source": "뉴스",
-          "date": "2026-12-16"
+          "source": "한스경제",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rQV9WYkVGRTRieHphdVVtdm1NTlF6bUtpd2Jqcm1LOG44dlQ5OWloSlpHRnhKWnJ2elhSc3l5YXRrT1FBWHFQc0V3OGpvRV9XQV9SSUdVZkVVVF9kV1Y1eUNXMFJYaFFCb3M00gFvQVVfeXFMTU1xdGhzbFZUN1o1eFQwTG96SVg3bzduMEFDQ2ZFZ1dad0w3NDFzZUZpWE95dVIxQWxKZ2YtRzlMUmM1ckUyd3duWThpQnk5M1lUSEt5cVhvejZQNmhVRW9XdmxTdG91WEU2VnFHSXo0?oc=5"
         },
         {
           "title": "(주)아바코 변경상장(주식소각)",
           "source": "공시",
-          "date": "2026-12-18"
+          "date": "2026-12-18",
+          "urlChecked": true
         },
         {
           "title": "아바코, 국내외 MLCC 장비 수주 '지속'…\"글로벌 설비투자 확대 수혜 기대\"",
           "source": "뉴스",
-          "date": "2026-12-14"
+          "date": "2026-12-14",
+          "urlChecked": true
         }
       ]
     },
@@ -98,23 +109,27 @@
       "headlines": [
         {
           "title": "GS건설 안산 아파트 공사장서 60대 노동자 사망…항타기 부품에 맞아",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "헤럴드경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80VVI0d2dRWUE4RzIzaGtlNllBMU5IU2k1dVBwOC1OajBFUUVoNzNfam5uMVE3bjNoQ2pldkxIaDA4VUpRQ0dSUTVyN1RjZF9QdXg1am53?oc=5"
         },
         {
           "title": "제네시스PE, GS건설 전·현직 대표 등 6명 배임 혐의 고발",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "메디컬투데이",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kczd1aGVIMzVDaGM5NkRtbGVyZExVY3JKU0d3bUtOZjFER2RqVExZTjRWVmZWdXZBTGxtMTVEa2o5bGZTeDVseVZaRUdzRFE4aEdfQ2Y2eVVzR3VqOGlNNFJRUlRWaXJONHJvTA?oc=5"
         },
         {
           "title": "석유 최고가 동결…정유사 손실보전 누적 2조 [종합]",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00WjJJbDljZTNFaVRlcjQ0NW51WEZsRy1EbDBHa0FKQ1NGMkZjcXRRWENmZ1pVNlN5eGIxdmdISGZqbGdibXVBZks5R01zSjFzNWhxaWhoSFhtQQ?oc=5"
         },
         {
           "title": "[30대 기업 결산] [GS] 상장 5개사 밸류업 성적표…고배당·거버넌스 쇄신에도 '저PBR 늪'",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "톱데일리",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DLTJxUlJwcjBtb1FjN0NXd1RTdm91djh2YkJVbWo1ZkJtSl9sN0xObWl2TDBwaXAtWVpscm13S2M1eUpYdW1wUGhXeUstV0NO?oc=5"
         }
       ]
     },
@@ -127,12 +142,14 @@
         {
           "title": "(주)에프엔에스테크 주주명부폐쇄기간 또는 기준일 설정",
           "source": "공시",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]에프엔에스테크, '3Q26 Review: 소재/부품 기업으로의 성공적인 전환 중' 목표가 19,500원 - 현대차증권",
           "source": "뉴스",
-          "date": "2026-11-13"
+          "date": "2026-11-13",
+          "urlChecked": true
         }
       ]
     },
@@ -145,12 +162,14 @@
         {
           "title": "원바이오젠, 주당 150원 현금배당 결정",
           "source": "뉴스",
-          "date": "2026-12-15"
+          "date": "2026-12-15",
+          "urlChecked": true
         },
         {
           "title": "원바이오젠, 할랄 인증 획득…글로벌 수출 시장 다변화 추진",
-          "source": "뉴스",
-          "date": "2026-11-25"
+          "source": "메디컬투데이",
+          "date": "2026-11-25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ea2M3S1Q0cUlHWTN1ZEFUUTJpREY0RDBIQzZEdEtkMEpjSmJHaWd5VjR1ZnJHWVRKWkp6TTdEZzlvVUxmSEI2eFU0cktUeXllaTVCYnlhem9la05tSXNvOHVCNDc3UU1Gb01HOA?oc=5"
         }
       ]
     },
@@ -162,13 +181,15 @@
       "headlines": [
         {
           "title": "LPG 부과금 면제 2월까지…국제가격 상승에 공급사 '고심'",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-24",
+          "url": "https://n.news.naver.com/mnews/article/014/0005624079"
         },
         {
           "title": "하나證 \"E1, 중동발 적자 리스크 해소 국면…변동성 축소\"",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "이투데이",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVjdudzJSVUJFNUFIT3pEc1RGTjFxTVdLczNHU082UlZIakctdVlmRFNBRFZ0UXVYQTdfUHlvZlRYMWZpVkg0aks4RENBY292Z2ZJag?oc=5"
         }
       ]
     },
@@ -180,13 +201,15 @@
       "headlines": [
         {
           "title": "DN오토모티브 노사, 작업 환경 개선 및 사업 정상화 협력",
-          "source": "뉴스",
-          "date": "2026-12-22"
+          "source": "헤럴드경제",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hcGFTcG93NmZDLTVLV3M4UUlJa21abnE1V3BFU1hnVnRFWEFfZnhPbFhOTkwxck1oYkVTLXRUR1RId3lyWW90MmJ5Rk85X3dya1RMVFV3?oc=5"
         },
         {
           "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화",
-          "source": "뉴스",
-          "date": "2026-12-15"
+          "source": "인베스트조선",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5"
         }
       ]
     },
@@ -198,23 +221,27 @@
       "headlines": [
         {
           "title": "SK하이닉스, AI·반도체 기업에 27조 출자…'제2 키옥시아' 키운다",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "서울경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11UDlvV1BIOEdsRWl6MFhhQmdOWEUzc2hTeHhGQkE5WW1QRHZXTVRJOXllUUtWQk55QlRJbmY4d0FySWxYNF95cGwzemZxV3I0bVHSAVNBVV95cUxNRktRbjQ0bEV2ZmF4eG9rSFJrZThGOThpZVZ1R01fWVoyY3Z2M2FRdklITmpxVnpnVWN1cGJ2UVVJQk9oWnR3LXowa0RIVWE4RElaQQ?oc=5"
         },
         {
           "title": "수익성·규제·자금조달…코스피 흔든 글로벌 AI 투자 불확실성",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "이투데이",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STURjRUtwSExqOXg4WF85WVZiZWdvT3c3MjJiTlRNQld1dWRDbkJ3TWdsY2g2a3dxOVNpWlRXLXhXOWhNUk5hMmoyU24yS2tyR1FpWg?oc=5"
         },
         {
           "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "연합뉴스",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5"
         },
         {
           "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "지디넷코리아",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBab0RGbktZUi1hdi1razBndUNoLTNMOTQxSEMzclEtVXhyX3BEMHJKejFiT1NoT1BYRzZfSkFzMFBKcFIycHpBU3BHVHZsSVJOeW5oV1RB?oc=5"
         }
       ]
     },
@@ -226,13 +253,15 @@
       "headlines": [
         {
           "title": "서한 수주공시 - 대구 대명동 1226-6번지 일원 주상복합 신축공사 1,838.2억원 (매출액대비 28.49 %)",
-          "source": "DART 공시",
-          "date": "2026-12-24"
+          "source": "ThinkPool",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOZDFRN0J1UXRQcXcyTFBTQUR3cnFxd3hCM3JfWkhjbDNlOTBNN3hkcGZGNTg3cTlPeE41TEx1bUJVQ3c1Zkw1T18tR213R01fSTR0dA?oc=5"
         },
         {
           "title": "[장중수급포착] 서한, 외국인 5일 연속 순매수행진... 주가 +1.25%",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "뉴스핌",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05NkpUNFR1QTJlN05zcFBkX1pnRldBNzRtOE5GalZzQ05saXVBLVdXTFVjZTgxNUluRWhTbE0zdGZLQzBKYWxwb3dzNnlxOWdsYlFQYlk3NUVYcGJk?oc=5"
         }
       ]
     },
@@ -244,13 +273,15 @@
       "headlines": [
         {
           "title": "휴온스랩, 인간 히알루로니다제 '하이디자임주' 식약처 품목허가",
-          "source": "뉴스",
-          "date": "2026-12-17"
+          "source": "헤럴드경제",
+          "date": "2026-12-17",
+          "url": "https://n.news.naver.com/mnews/article/016/0002738578"
         },
         {
           "title": "휴온스그룹 상장사 3곳, ESG 평가 나란히 A등급",
-          "source": "뉴스",
-          "date": "2026-12-21"
+          "source": "시대신문",
+          "date": "2026-12-21",
+          "url": "https://n.news.naver.com/mnews/article/417/0001168588"
         }
       ]
     },
@@ -262,13 +293,15 @@
       "headlines": [
         {
           "title": "[주말머니]실적 바닥 찍고 신사업 날개…주목받는 자동차 중소형주",
-          "source": "뉴스",
-          "date": "2026-12-20"
+          "source": "아시아경제",
+          "date": "2026-12-20",
+          "url": "https://n.news.naver.com/mnews/article/277/0005858753"
         },
         {
           "title": "세방전지, 子 세방리튬배터리 북미 ESS 4분기 양산 순항",
-          "source": "뉴스",
-          "date": "2026-12-08"
+          "source": "파이낸스스코프",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmwtM2pFTUdMS0I3aG1pbnNiZDd0eWZVZEdpbXh6elJfTVc3NTZMRy1HYW55eGEyenhMd3Z2bTFJVU4zVXlXM1NHVWRVcFFPV251SmN5QUVYVVRkeG5oWloyX3NrTGh6Ync?oc=5"
         }
       ]
     },
@@ -280,13 +313,15 @@
       "headlines": [
         {
           "title": "[리포트 브리핑]한솔아이원스, '2027년 캐파 증설 본격화' - 유안타증권",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "뉴스핌",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Db0JUS2ZiNEdicGlfWEVIaTVROVdDakNkUEhHQWV2QU1Nd3c0NGVTMXc0UU5uRXlQS2dCbmJnb0ZzS0s1X25iVF84MmZpV1ZpaWp1SHY0ZzQyVU44?oc=5"
         },
         {
           "title": "한솔아이원스(주) 대표이사변경",
           "source": "공시",
-          "date": "2026-12-16"
+          "date": "2026-12-16",
+          "urlChecked": true
         }
       ]
     },
@@ -298,13 +333,15 @@
       "headlines": [
         {
           "title": "와이엠씨, 주당 285원 이상 결산배당 계획",
-          "source": "뉴스",
-          "date": "2026-12-22"
+          "source": "이데일리",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFZ0ZzY2amlwellkOUZjcjQyRWpnSkEyR0tFWTZQNVBHTkxBOUE0T2VUbWplamU1SVRHcGF5WUJGNTF2Nmc2SklTc3Nmay1TY2t3SFBRMl8tZTFNQ2tlTlF2MzVlVGRGaE5Na1h4M2pjQkV0ek9lbHJITC1hY1RxNQ?oc=5"
         },
         {
           "title": "와이엠씨, 자사주 115만주 소각…올해 발행주식 5.91% 줄였다",
-          "source": "뉴스",
-          "date": "2026-12-04"
+          "source": "edaily.co.kr",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXN3U3dEU3F3UkRXNkN5Uy0zLXFhMUpqd1BEeTB0dndmR19ua0xFdVpQTHRRQ0tGN1B3ZHp4YWpVdExyblFNS3hCTDdtZkVlSFhTamdIcV9MYjBlNUNybEM4U2dMUTU4OVBnX1JmcG1SVGlFMV8zRXg4Wll0QzhNVA?oc=5"
         }
       ]
     },
@@ -316,23 +353,27 @@
       "headlines": [
         {
           "title": "DL이앤씨, 555억원 규모 자사주 취득 신탁계약 해지 결정",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "데이터투자",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DUHppVUcyUEMxaGp6QUY4OG5DZEZIZk05TEd4c21JQUZWNjFlY05mSWFLdXc5NjRRUkNrcWM0bVBHRlNFN0pYeHlBUzNMV05lMG04TUZpV2VPYWozaENZazV6c1FiaEtCYjZJOHg3a0FaYlE?oc=5"
         },
         {
           "title": "DL이앤씨노조, 28일 이해욱 회장 고소장 제출 예정",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "연합인포맥스",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qNGJrMW5kNHpxYlpfYVc2c2lRaGVFRTJTV2tzMUZvSGlBeVdBUVQ0LXNtTHhydnRLZ2FYbDVaVExMdDBxb00wZG5OTzhEb1NvU0FLeWhhb2pMbW9tcUtsQXNkUUtOa3o2V1lWQXNEamg?oc=5"
         },
         {
           "title": "'심야 소집 논란' 이해욱 DL 회장, 공식 사과…이사회 결정 수용키로",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "서울경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WMnFhaDEyYjBUMHlJOUpoYWZwOVdBal9VdW9CSVBlQjhnb1lMUEpPcEpNSFlYdTJsQlVyS3dDLU9TSXBiUEk4b1U0M1k0dy1fZ0HSAVNBVV95cUxPMXVNNWVKX1QybkNLTk1HOHNoclRVeG9DVWxPcHVLdkRXX2o1bWM4R0RibnpJUFlsYmZwNTZUdTV6SkxfTFJQVWZQRjBlUlF2X19OZw?oc=5"
         },
         {
           "title": "DL이앤씨, 플랜트사업본부 조직개편 마무리…\"사업 정상화 속도\"",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "매일경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94em1zYmtwTVprb2RIaXd2Rm5HV2pmSzNHUE5GUV9ReVpYU3Z3a3ZRUTZhcjZMWEd0YVlTTGdaYlVUNV9JZ1A2aDJiRFFHVUVIUzdGN3k0MHo?oc=5"
         }
       ]
     },
@@ -344,18 +385,21 @@
       "headlines": [
         {
           "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "한국경제",
+          "date": "2026-12-24",
+          "url": "https://n.news.naver.com/mnews/article/015/0005369541"
         },
         {
           "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "한국경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTXc5T3cxOWVybEppTUFxdjIzWnJqeHZUUzhjUGhyZjRkREhrU1dpeG4xQVV3RnNxMkQ5U2wwWXB3anBja3FYeDJmd0ZaNWVQUkotZm5KS3B2UQ?oc=5"
         },
         {
           "title": "삼성, 中에 빗장 건 美 로봇시장 선점…'반도체 무인팹' 구축도 날개",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "서울경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MbE1tdllYZFlXc2ZJZnVXRVk2SG1CQW9qQ2ZrMWxfaUZaa0VFZW1pSkVHN1hYTWYxOHhJVDZHdDJnMjAtaDBPdk02NkFQeFEtN2c?oc=5"
         }
       ]
     },
@@ -368,12 +412,14 @@
         {
           "title": "[장중수급포착] 바텍, 외국인 5일 연속 순매수행진... 주가 +1.13%",
           "source": "뉴스",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]바텍, '3Q26P Review: 7분기 연속 매출 성장세 지속' 목표가 24,000원 - 유진투자증권",
           "source": "뉴스",
-          "date": "2026-11-12"
+          "date": "2026-11-12",
+          "urlChecked": true
         }
       ]
     },
@@ -386,17 +432,20 @@
         {
           "title": "동아제약, 자회사 비티젠(주), 305.34억원 규모 공급계약(위탁생산계약) 체결",
           "source": "DART 공시",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "urlChecked": true
         },
         {
           "title": "'자생력 키운' 비티젠, 올해 949억 수주…외부 물량 82% 육박",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "팜이데일리",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zT2Vnci11SzR4dWh1TjlhcURyNW9Zd2drWnBNd0RGNjdHWXZRMTFRV3FMYzFHeDFEc0FFdjc4MmhQTmJwRlQzVF9IcWlwVEh0V2Y2azQxOGRqMC1pdWRIelBBZ2g5eEVvZFRLT21R?oc=5"
         },
         {
           "title": "30% 커진 기미약 시장, 제약사 새 격전지로…동아·태극 양강 깨지나",
           "source": "뉴스",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "urlChecked": true
         }
       ]
     },
@@ -408,13 +457,15 @@
       "headlines": [
         {
           "title": "삼양식품, 중국 자싱공장 준공...연간 11억 개 생산 체제 구축",
-          "source": "뉴스",
-          "date": "2026-12-23"
+          "source": "지디넷코리아",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZcE1SRTMwTVZkZ2poMndLTWIzbEM0UkM2dG9ndVowVHlkbU8xR1BhRG91NUY1ai1TU3ZvVjYyWXpObkJBNVoyeFVJMFJ6ajROZHZYNkhR?oc=5"
         },
         {
           "title": "中에 공장 지은 삼양식품, 국내 공장 숨통 트이나",
-          "source": "뉴스",
-          "date": "2026-12-24"
+          "source": "프라임경제",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lVWVXNzgzNmhhQmZFRTBuYVA3YzVaM19WUDVMVUt3OUVfUkd2RFpKbUJ0Q19wRjR0NzFKWkEtalpncEhTSlYzXzdRZWdvYjBBdXFLemdMQ0xkbEVrYTktb2RpOVhQeXIxbTc3Ng?oc=5"
         }
       ]
     },
@@ -427,12 +478,14 @@
         {
           "title": "지오엘리먼트(311320) 상승폭 확대 +15.51%",
           "source": "뉴스",
-          "date": "2026-12-17"
+          "date": "2026-12-17",
+          "urlChecked": true
         },
         {
           "title": "(주)지오엘리먼트 수시공시의무관련사항(공정공시)(2026년(제22기) 사업연도 현금 배당 계획)",
           "source": "공시",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "urlChecked": true
         }
       ]
     }

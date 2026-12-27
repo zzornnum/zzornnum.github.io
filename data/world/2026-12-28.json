@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:54+09:00",
+  "items": [
+    {
+      "id": "w35",
+      "region": "미국",
+      "title": "트럼프 규제 완화에도 ‘차기 주지사’ 꿈꾸는 검찰총장들이 규제 주도",
+      "summary": "트럼프 행정부는 기업 규제를 대폭 줄이겠다고 약속했지만, 실제로는 규제 권한을 분산하는 방향으로 움직였다고 FT는 분석했다. 이 공백을 주 검찰총장(AG)들이 메우면서 ‘야심 찬’ 집단으로 불리는 이들의 존재감이 커지고 있다. 연방 차원의 규제 후퇴가 주 단위 규제 강화로 이어질 수 있어, 기업들은 지역별 규제 위험을 살펴볼 필요가 있다.",
+      "original": "As Trump’s watchdogs step back, ambitious AGs step up",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w40",
+      "region": "미국",
+      "title": "월가 가치주, 성장주 대비 수십 년 만에 가장 큰 격차로 앞서",
+      "summary": "경기 하락기 방어 수단으로 여겨지던 가치주가 AI 랠리가 되돌려지면서 성장주를 크게 앞질렀다. FT는 가치주와 성장주의 수익률 격차가 수십 년 만에 가장 크다고 전했다. AI 관련 성장주가 주도해 온 상승장이 꺾이면서 투자자들이 안정적인 기업으로 자금을 옮기고 있다는 분석이다. 투자 스타일이 성장에서 가치로 기울고 있다는 신호로, 국내 증시에서도 업종 간 쏠림을 살펴볼 만하다.",
+      "original": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w45",
+      "region": "미국",
+      "title": "‘산타 랠리’ 올해도 올까…4년 연속 건너뛸 수 있다는 우려",
+      "summary": "월가에서 연말에 주가가 오르는 ‘산타 랠리’는 수십 년간 익숙한 현상으로 여겨져 왔다. 마켓워치는 올해도 산타가 투자자에게 수익을 안겨줄지에 대한 의문을 제기했다. 올해 산타 랠리가 나타나지 않으면 4년 연속 실종이 된다는 점이 연말 최대 걱정으로 꼽힌다.",
+      "original": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "published": "2026-12-27T23:00+09:00"
+    },
+    {
+      "id": "w36",
+      "region": "미국",
+      "title": "과거 통계로 본 2027년 주식 상승 확률 74.1%",
+      "summary": "마켓워치 칼럼은 과거 데이터를 근거로 주식시장이 2027년에도 오를 확률이 74.1%라고 제시했다. 필자는 투자자들이 흔히 빠지는 ‘도박사의 오류’를 경계하며, 이 확률이 실제로 어떻게 작동하는지 설명한다.",
+      "original": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "published": "2026-12-28T00:25+09:00"
+    },
+    {
+      "id": "w31",
+      "region": "미국",
+      "title": "AI 에이전트가 은행 계좌를 비울 수 있나…NSA 경고",
+      "summary": "미국 국가안보국(NSA)은 AI가 스스로 성능을 개선하는 능력이 현재의 보안 방어 체계를 압도할 수 있다고 경고했다. 마켓워치는 이런 위험 속에서 통제를 벗어난 AI 에이전트가 개인의 은행 계좌와 평생 저축을 비울 수 있는지 묻는 독자 사연을 소개했다. 금융 사기와 해킹 위험이 AI 발전과 함께 커지고 있다는 점을 보여준다.",
+      "original": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-28T00:30+09:00"
+    },
+    {
+      "id": "w8",
+      "region": "미국",
+      "title": "변동성 30 넘어도 주식을 산다…‘바닥은 아직’ 경고 속 매수 이유",
+      "summary": "마켓워치 칼럼은 변동성 지수(VIX)가 30을 넘는 공포 국면에서도 주식을 사는 이유를 설명한다. 필자는 경고 신호가 추가 하락을 가리키더라도 시장이 아직 바닥을 찍지 않았다고 보면서도 매수를 이어가겠다고 밝혔다. 공포 지수가 치솟는 국면의 투자 심리를 보여주는 의견 기사다.",
+      "original": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "published": "2026-12-28T03:29+09:00"
+    },
+    {
+      "id": "w2",
+      "region": "미국",
+      "title": "트럼프, AI 칩 수출 제한 법안에 서명 않기로…중국 반발",
+      "summary": "트럼프 미국 대통령은 AI 칩 수출에 더 엄격한 제한을 두는 법안에 서명하지 않겠다고 밝혔다. 그는 이 법이 “필요하지 않다”며 미·중 관계에 “심각한 피해”를 줄 것이라고 주장했지만, 서명 없이 법안이 진행되도록 두겠다고 했다. 이는 이번 주 초 지난 12월 의회를 통과한 법안에 서명하겠다고 했던 입장에서 바뀐 것이다. 이 법은 ‘수출통제 현대화법(Export Controls Modernization Act)’으로 의회에서 만장일치로 통과됐으며, 국가 안보와 미국 기술 산업 보호가 명분이다. 중국은 이 법을 “심각하게 부당하다”고 비판하고 국제 공급망에 “대규모 혼란”을 가져올 수 있다며 대응 조치를 취하겠다고 밝혔다. 반도체 수출 규제가 강화되면 국내 반도체 장비·소재 업종에도 영향이 미칠 수 있다.",
+      "original": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:34+09:00"
+    },
+    {
+      "id": "w44",
+      "region": "유럽",
+      "title": "새 ECB 총재, 공공부채·물가 과제로 ‘험난한 출발’",
+      "summary": "FT가 경제학자들을 대상으로 조사한 결과, 2월 취임하는 파블로 에르난데스 데 코스 신임 유럽중앙은행(ECB) 총재는 공공부채와 물가 상승률 문제로 시련을 맞을 것으로 전망됐다. 응답자들은 특히 잠재적인 국가 부채 위기를 가장 큰 과제로 꼽았다. 유로존 국채 금리 흐름도 이런 과제에 따라 영향을 받을 수 있어 주목된다.",
+      "original": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w48",
+      "region": "유럽",
+      "title": "이탈리아 은행 재편 계획 역풍…인수합병 광풍 불러",
+      "summary": "이탈리아 정부가 국가 대표 은행을 만들려던 계획이 뜻밖에 대형 인수합병(M&A) 열풍을 불렀다고 FT가 보도했다. 정부는 새로운 국가 대표 은행을 세우려 했지만, 결과적으로 은행권의 거래 경쟁이 과열됐다. 은행권 재편이 예상과 다르게 흘러가면서 관련 금융사의 재편 변수가 커질 수 있다.",
+      "original": "‘Rome did not want this’: how Italy’s banking plan backfired",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w55",
+      "region": "유럽",
+      "title": "NHS 연금, 의료 인력 이탈을 막는 비밀 무기 될까",
+      "summary": "FT는 영국 국민보건서비스(NHS)의 관대한 확정급여형 연금이 의료 인력 유출을 막는 수단이 될 수 있다고 짚었다. 직원들이 이 연금의 가치를 잘 모르는 탓에 이직을 고민할 수 있다는 지적이다. 공공 부문 연금에 대한 인식을 높이는 것이 인력 유지에 도움이 될 수 있다는 관점이다.",
+      "original": "Could the NHS pension be its secret weapon to retain staff?",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e40c20cb-d90e-4afa-b65b-59095921dbea?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w65",
+      "region": "유럽",
+      "title": "EU, 프런티어 AI 경쟁을 미·중에 넘기지 않겠다",
+      "summary": "EU는 최첨단(프런티어) AI 경쟁을 미국과 중국에 내주지 않겠다는 입장을 고수하고 있다. 일부에서는 응용 분야에만 초점을 맞추면 클라우드 컴퓨팅 등 다른 기술에서 겪은 경험을 되풀이할 수 있다고 경고한다. EU가 AI 산업 정책의 방향을 어디에 둘지를 두고 벌어지는 논쟁을 보여준다.",
+      "original": "EU refuses to surrender frontier AI race to US and China",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w58",
+      "region": "유럽",
+      "title": "EU, 돼지 분만틀 단계적 폐지 추진…닭 케이지 금지도 제안",
+      "summary": "EU는 어미 돼지를 좁은 분만틀에 가두는 관행을 단계적으로 없애는 법을 추진한다. 올리버 바르헬리(Olivér Várhelyi) 동물복지 담당 집행위원은 2027년 2분기에 돼지 복지 법안 초안을 내놓을 예정이다. 집행위원회는 분만틀에서 펜(pen) 방식으로 전환한다는 계획을 밝혔다. 같은 달 집행위는 산란계 케이지 금지와 부화 직후 수컷 병아리를 죽이는 관행 중단 제안도 함께 내놓았다. EU에서는 약 1억5000만 마리의 산란계가 케이지에서 살고 있고, 매년 2억5000만 마리의 수컷 병아리가 죽임을 당한다. 축산 설비 전환 부담이 커질 수 있어 사료·축산 관련 업종의 비용 변수로 볼 수 있다.",
+      "original": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "published": "2026-12-27T16:00+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "유럽",
+      "title": "유로스타, 버진과 정면 경쟁…런던 차량기지도 나눠 쓴다",
+      "summary": "유로스타는 수십 년간 독점해 온 영국–유럽 고속열차 시장에서 경쟁사 버진(Virgin)과 맞서게 됐다. 회사는 런던 동부 차량기지를 버진과 공유해야 하는 처지가 됐고, 새로운 노선을 계획하며 경쟁에 대응하고 있다. 차량기지 책임자는 대부분의 열차 정비를 ‘포뮬러 원 피트 스톱’처럼 밤 12시 30분에 들어와 새벽 5시 30분에 나가는 방식으로 처리한다고 설명했다. 2010년 프랑스 국철 계열 운영사가 독일 지멘스를 차량 공급사로 고르면서 변화가 시작됐고, 앞으로 차종은 더 다양해질 전망이다. 철도 인프라 공유와 신규 경쟁자 등장으로 유럽 여객철도 시장의 경쟁 구도가 바뀔 수 있다.",
+      "original": "Fast track: Eurostar gears up for new future with rival Virgin",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "published": "2026-12-27T17:00+09:00"
+    },
+    {
+      "id": "w42",
+      "region": "유럽",
+      "title": "영국 LP 판매 올해 최대 10% 증가…CD 추월 임박",
+      "summary": "영국 음반 시장에서 바이닐(LP) 판매가 올해 약 20년 연속 성장세를 이어가고 있다. 최종 집계는 새해에 발표되지만 판매량은 약 830만 장으로 작년보다 최대 10% 늘어난 것으로 추정된다. 음악 산업의 매출은 2억5000만 파운드 이상으로 예상된다. LP는 내년에 실물 음반 중 판매량 1위가 되어 CD를 넘어설 수 있다. 같은 기간 19년 연속 성장은 1956~1975년 이후 처음이다.",
+      "original": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "published": "2026-12-27T17:00+09:00"
+    },
+    {
+      "id": "w27",
+      "region": "유럽",
+      "title": "영국 무과실 퇴거 폐지 앞두고 집주인 소송 급증…런던 80% 늘어",
+      "summary": "영국에서 집주인이 사유 없이 세입자를 내보낼 수 있던 ‘무과실 퇴거’가 5월 폐지됐지만, 이미 통지한 집주인은 7월 31일까지 법원에 소송을 낼 수 있었다. 법무부 자료에 따르면 잉글랜드와 웨일스의 7~9월 신속 점유 청구는 1만2156건으로 작년 같은 기간보다 68% 늘었다. 런던은 4833건으로 전체의 약 40%를 차지했고, 작년보다 80% 증가했다. 규제가 바뀌기 전에 집주인들이 서둘러 움직인 셈이다. 임대차 규제 변화가 주택 임대 시장의 흐름을 바꿀 수 있어 관련 업종에서 지켜볼 필요가 있다.",
+      "original": "Record rush to court before no-fault evictions ended",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T17:03+09:00"
+    },
+    {
+      "id": "w38",
+      "region": "유럽",
+      "title": "영국 건설업 고령화 위기…2035년까지 110만 명 필요",
+      "summary": "영국 건설 근로자의 30% 이상이 50세 이상이고, 많은 이들이 향후 10년 안에 은퇴할 것으로 나타났다. 데이터에 따르면 2035년까지 약 110만 명의 신규 인력이 필요하다. 그러나 은퇴하는 기술자들을 견습생이 필요한 속도만큼 대체하지 못하고 있다. 21세 근로자는 16세부터 현장에서 일하며 선배들에게 기술을 배웠다고 말했다. 건설 인력은 AI로 쉽게 대체되지 않는다는 점도 강조됐다. 인력 부족은 주택·인프라 공사 속도에 영향을 줄 수 있어 건설 업종의 공기와 원가 변수로 볼 수 있다.",
+      "original": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+      "published": "2026-12-27T21:00+09:00"
+    },
+    {
+      "id": "w50",
+      "region": "유럽",
+      "title": "영국 경제, 비관론 뒤집고 선방…다섯 가지 긍정 요인",
+      "summary": "영국 경제는 2026년 트럼프의 이란 전쟁과 널뛰는 채권시장 등 글로벌 악재에 시달렸지만 예상보다 잘 버텼다는 평가다. 레이철 리브스 재무장관의 첫 예산에서 나온 공공투자 확대와 AI 투자 붐이 성장을 떠받치며, 영국은 G7에서 두 번째로 빠른 성장세를 보였다. IMF, OECD, 영국 금융가(시티)의 은행들이 올해와 내년 성장 전망을 조용히 상향하고 있다. 서비스업 중심 구조가 AI 도입의 수혜를 빠르게 얻을 수 있다는 분석도 나온다. 필자는 조심스럽게 낙관하는 입장이다.",
+      "original": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "published": "2026-12-27T21:00+09:00"
+    },
+    {
+      "id": "w46",
+      "region": "유럽",
+      "title": "앤디 버넘 총리, 동결 러시아 자산 우크라이나 지원 추진 강화",
+      "summary": "앤디 버넘 영국 총리는 유럽 지도자들과 함께 우크라이나가 동결된 러시아 자산에 접근할 방법을 찾는 데 더 힘쓰겠다고 밝혔다. 그는 이 자산이 우크라이나 전쟁에 “게임체인저”가 될 수 있다며, 전쟁을 내년 크리스마스까지 끝내는 데 도움이 될 수 있다고 주장했다. 총리는 2230억 파운드 규모의 동결 주권 자산을 언급했으며, 2022년 EU에 묶인 자산은 최대 1790억 파운드였다. 그러나 자산 대부분을 보관하는 브뤼셀 증권예탁기관 유로클리어(Euroclear)의 법적 위험 때문에 전쟁 자금으로 쓰려던 법적 시도는 실패했다. 한편 크리스마스 휴전이 끝난 뒤 러시아가 키이우 공습을 재개했다.",
+      "original": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "published": "2026-12-27T21:44+09:00"
+    },
+    {
+      "id": "w10",
+      "region": "유럽",
+      "title": "영국 박싱데이 쇼핑객 10% 가까이 감소…번화가는 13% 줄어",
+      "summary": "영국에서 박싱데이에 매장을 찾은 사람이 작년보다 10% 가까이 줄었다. 소매 유동인구 집계 업체 MRI 소프트웨어에 따르면 박싱데이 방문객은 작년보다 9.4% 감소했다. 가계 예산이 여전히 빠듯한 데다 궂은 날씨가 오후 외출을 막으면서, 정오까지는 작년과 비슷하다가 하루 전체로는 큰 폭으로 줄었다. 유형별로는 번화가가 13%, 리테일 파크가 9% 감소했다. 연말 소비가 위축되고 있다는 신호로, 영국 내수 소매 업종의 실적 부담으로 이어질 수 있다.",
+      "original": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "published": "2026-12-27T22:21+09:00"
+    },
+    {
+      "id": "w3",
+      "region": "유럽",
+      "title": "보다폰, 사이버 공격으로 일부 고객 정보 노출…2만5000명 미만",
+      "summary": "영국 통신사 보다폰은 12월 22일 발생한 사이버 공격으로 고객 기록 시스템의 “일부”가 침해됐다고 밝혔다. 노출된 고객 정보는 “제한적”이며, 영향을 받은 고객은 2만5000명 미만이라고 설명했다. 회사는 해당 시스템을 즉시 가동 중단하고 영향을 받은 고객에게 개별 연락해 보호 방법을 안내했다. 통신 서비스는 영향을 받지 않았다고 덧붙였다. 보다폰은 영국 최대 이동통신망을 운영하며 고객이 약 3000만 명인 FTSE 100 기업이다. 연휴 기간 영국 주요 기업을 겨냥한 사이버 공격이 늘고 있어, 기업들의 보안 투자 부담이 커질 수 있다는 신호로 볼 수 있다.",
+      "original": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "published": "2026-12-28T00:18+09:00"
+    },
+    {
+      "id": "w22",
+      "region": "유럽",
+      "title": "파리 백화점 BHV, 170년 만에 문 닫아…본점·교외점 폐점",
+      "summary": "파리의 대표 백화점 BHV 마레 본점이 1856년 문을 연 뒤 170년 만인 일요일 저녁 영구 폐점한다. 같은 날 교외 지점 BHV 파를리2(Parly 2)도 문을 닫는다. 회사는 11월 기업회생 절차에 들어갔지만 인수 제안들이 필요한 조건을 충족하지 못했다. 이 백화점은 펜부터 주방용품까지 폭넓은 상품을 팔아왔으며, 오랜 고객은 “백화점이 연기처럼 사라지고 있다”며 프랑스의 한 부분이 사라진다고 아쉬움을 나타냈다. 지방 매장은 별도 회사인 SGM이 운영해 계속 영업한다. 전통 백화점이 구조조정 끝에 문을 닫는 사례로, 오프라인 유통 점포의 재편 흐름을 보여준다.",
+      "original": "Historic Paris BHV department store closes after 170 years",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T01:09+09:00"
+    },
+    {
+      "id": "w33",
+      "region": "유럽",
+      "title": "‘단백질 열풍’ 스낵 시장…펩시코, 도리토스 프로틴 출시",
+      "summary": "펩시코는 올해 영국에서 단백질을 강화한 ‘도리토스 프로틴(Doritos Protein)’을 내놓으며 간식의 건강 이미지 변신을 꾀하고 있다. 새 맛인 ‘스위트 칠리 치폴레’와 ‘지글지글 스테이크’는 48g 봉지당 단백질 10g을 담아, 일반 제품의 3g보다 많다. 렌틸콩 가루, 염화칼륨, 말산, 훈제 말토덱스트린 등 다양한 원료가 쓰였다. 일부 전문가는 많은 소비자에게 필요하지 않은 영양을 채우기 위해 큰 웃돈을 치르는 것이라고 우려한다. 건강 기능을 내세운 식품·스낵 제품이 시장을 넓히려는 흐름을 보여준다.",
+      "original": "How snacks are attempting a healthy makeover with a protein injection",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+      "published": "2026-12-28T01:20+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "중국",
+      "title": "딥시크·문샤오, 엔비디아 의존 줄이려 화웨이 칩 도입",
+      "summary": "중국 AI 기업 딥시크(DeepSeek)와 문샤오AI(Moonshot AI) 등이 화웨이 반도체를 활용해 협업을 강화하며 AI 개발 속도를 높이고 있다. 미국이 중국의 엔비디아 첨단 칩 접근을 제한하는 상황에 맞선 움직임이다. 이 기업들은 화웨이 칩으로 개발을 가속하며 엔비디아 칩에 대한 의존도를 낮추려 하고 있다. 중국 내 자체 반도체 생태계가 커지는 흐름을 보여준다. 국내 반도체 업계에는 중국 내 엔비디아 수요 구조가 바뀔 수 있다는 점에서 참고할 만하다.",
+      "original": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "published": null
+    },
+    {
+      "id": "w11",
+      "region": "중국",
+      "title": "中 운용사, AI로 만든 투자 드라마…개미 투자자 실수 풍자",
+      "summary": "중국 대형 펀드 운용사 ChinaAMC가 후원한 AI 생성 30부작 마이크로드라마가 이달 초 바이트댄스 계열 플랫폼 훙궈(Hongguo)에 공개됐다. 시장 유행만 쫓는 떠돌이 검객, 작은 악재에도 바로 파는 자칭 무술 고수, 나침반과 주식 차트로 점을 치면서 정작 자신이 투자한 펀드는 살피지 않는 점쟁이형 투자 구루 등 중국 개인투자자를 풍자한 인물들이 나온다. 드라마는 상승장 추격과 잦은 매매 같은 흔한 투자 실수를 무협 세계의 싸움과 경쟁으로 옮겨 보여준다. 자산운용사가 투자자 교육과 마케팅을 콘텐츠로 확장하는 흐름을 보여주는 사례다.",
+      "original": "China’s asset managers are making investment-themed AI microdramas. Are they any good?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379360/chinas-asset-managers-are-making-investment-themed-ai-microdramas-are-they-any-good",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "중국",
+      "title": "中 모방 차량 논란…BYD, 랜드로버 디펜더 디자인권 무효 소송",
+      "summary": "중국 자동차 업체들이 서구 브랜드를 닮은 차량으로 시장 점유율뿐 아니라 지식재산권 측면에서도 압박을 받고 있다. BYD는 이달 초 런던 고등법원에 재규어랜드로버(JLR) 디펜더의 디자인권을 무효로 해 달라는 소송을 제기했다. 체리(Chery)의 Jaecoo 7은 레인지로버 이보크를 닮은 디자인으로 영국 신차 판매 차트 정상에 올랐다. 미국과 EU는 중국산 전기차에 관세를 물려 자국 브랜드를 보호하고 있으며, 반경쟁 행위 의혹에 대한 규제 조사도 이어지고 있다. 이런 분쟁은 중국차의 해외 확장이 가격 경쟁을 넘어 디자인·특허 분쟁으로 번지고 있음을 보여준다. 국내 자동차 업계도 해외 시장에서 디자인·특허 리스크를 점검할 필요가 있을 수 있다.",
+      "original": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "published": "2026-12-27T15:00+09:00"
+    },
+    {
+      "id": "w4",
+      "region": "중국",
+      "title": "중국 청년 ‘파이어족’ 꿈, 주식 변동성에 흔들",
+      "summary": "27세 리사 쉐(Lisa Xue)는 뚜렷한 대안 없이 회사를 그만두고, 가족의 도움으로 약 100만 위안(약 14만9000달러)을 마련해 전업 투자자가 됐다. 그는 작년에 연 20%의 수익률을 냈지만, 올해 시장 변동성 탓에 그 이익이 모두 사라졌다고 말했다. 그럼에도 그는 시장에 계속 남겠다는 입장이다. 취업 시장이 어려워 직장에서 막힌 많은 중국 청년들이 주식시장을 통해 경제적 자유를 이루려 하고 있다는 흐름을 보여주는 사례다. 개인 투자자들의 높은 변동성 노출이 두드러진다는 점에서 중국 증시 관련 투자 리스크를 참고할 만하다.",
+      "original": "Can FIRE work in China? Why young investors are struggling to find financial freedom",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379351/can-fire-work-china-why-young-investors-are-struggling-find-financial-freedom",
+      "published": "2026-12-27T22:00+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "아시아",
+      "title": "2027년 아시아 증시, 강달러·금리·AI 우려가 변수",
+      "summary": "닛케이아시아는 2026년이 미국·이스라엘과 이란 간 장기 전쟁, 그리고 AI 시스템의 성장 가능성과 지속성을 둘러싼 낙관과 우려가 맞선 한 해였다고 짚었다. 2027년에도 시장이 이런 위험 요인을 계속 반영하는 흐름이 이어질 수 있다고 전망했다. 제목은 강달러, 금리 상승, AI 우려가 2027년 아시아 시장을 좌우할 것으로 제시했다.",
+      "original": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
+      "published": null
+    },
+    {
+      "id": "w29",
+      "region": "아시아",
+      "title": "일본 SMFG, 인도 예스은행 인수 추진…81억 달러 규모",
+      "summary": "일본 미쓰이스미토모파이낸셜그룹(SMFG)이 인도 민간은행 예스은행(Yes Bank) 인수 계획을 사실상 확정했다고 닛케이가 취재로 확인했다. 기존 투자분을 포함해 1조3000억 엔(81억 달러) 이상을 쓰는 것으로 알려졌다. SMFG는 일요일 인수 계획을 공식적으로 굳혔다. 이번 거래는 일본 금융사가 인도 은행에 대규모로 진출하는 사례로, 해외 자본의 인도 금융시장 진출 흐름을 보여준다. 국내 금융사에도 해외 은행 인수의 비교 사례가 될 수 있다.",
+      "original": "Japan's SMFG set to acquire India's Yes Bank",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+      "published": null
+    },
+    {
+      "id": "w39",
+      "region": "아시아",
+      "title": "일본차, 해외 생산 수입 차종 2배로…2026년 사상 최대 26종",
+      "summary": "일본 자동차 업체들이 해외에서 생산한 차량의 국내 수입을 크게 늘리고 있다. 2026년 국내 판매 차종 수는 전년 대비 두 배로 늘어 사상 최대인 26종으로 예상된다. 국내 시장이 줄어드는 상황에서 투자 부담을 억제하면서도 라인업을 보강하려는 전략이다.",
+      "original": "Japan automakers double lineup of foreign-built cars sold at home",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+      "published": null
+    },
+    {
+      "id": "w67",
+      "region": "아시아",
+      "title": "일본 인프라 ‘시한폭탄’…재정 압박·인력난에 노후 시설 정비 난항",
+      "summary": "일본은 지출 압박과 인력 부족 때문에 노후화한 인프라 네트워크를 유지하기가 점점 어려워지고 있다고 FT가 짚었다. 오래된 시설을 제때 손보지 못하면 ‘시한폭탄’이 될 수 있다는 경고다. 인프라 유지·보수 수요가 커지면서 건설·엔지니어링 업종에 관심이 쏠릴 수 있다.",
+      "original": "Japan’s infrastructure ‘time bombs’",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+      "published": "2026-12-27T11:00+09:00"
+    },
+    {
+      "id": "w69",
+      "region": "아시아",
+      "title": "가와사키중공업 회장 “공장 단순 작업에 휴머노이드는 잊어라”",
+      "summary": "가와사키중공업의 회장은 공장의 반복적인 일상 작업에 휴머노이드 로봇을 기대하는 것은 잊어야 한다고 말했다. 로봇이 제조 현장을 뒤흔들 수 있을지는 확실하지 않다는 입장이다. 휴머노이드 로봇 열기에 대한 신중론으로, 로봇 산업의 기대와 실제 도입 속도의 간극을 짚는다.",
+      "original": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "published": "2026-12-27T11:00+09:00"
+    },
+    {
+      "id": "w52",
+      "region": "글로벌",
+      "title": "우크라이나 120억 달러 규모 사기 콜센터 산업",
+      "summary": "FT는 우크라이나의 사기 콜센터 산업이 120억 달러 규모에 이른다고 전했다. 한 청년은 일반 회사와 다름없는 사무 환경의 ‘사무실’에 들어갔지만, 알고 보니 범죄 조직이었다는 사례가 소개됐다.",
+      "original": "Inside Ukraine’s $12bn scam call centre industry",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w57",
+      "region": "글로벌",
+      "title": "사모펀드 퍼미라의 CDP 거래, 투자자들 우려 확산",
+      "summary": "사모펀드 퍼미라(Permira)와 기업 기후 데이터 그룹 CDP의 계약을 두고 투자자들 사이에 우려가 커지고 있다. 비판자들은 이 계약이 수익 중심의 사업 구조를 도입해 기후 정보의 흐름에 영향을 줄 것이라고 지적했다. 이 거래가 기후 정보의 흐름을 바꿀 수 있다는 논쟁이 이어지고 있다.",
+      "original": "Private equity deal with corporate climate data group causes investor disquiet",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w59",
+      "region": "글로벌",
+      "title": "가자 주민들, 파괴된 집 대출 상환 계속…은행은 공제",
+      "summary": "팔레스타인 은행들이 이미 사라졌거나 존재하지 않는 자산에 대해서도 대출 상환금을 공제하고 있다고 FT가 전했다. 가자 주민들은 전쟁으로 파괴된 집의 대출을 계속 갚아야 하는 처지다. 자산이 사라진 뒤에도 상환 부담이 남아 있다는 점에서 금융 회복이 쉽지 않다는 것을 보여준다.",
+      "original": "Gazans repay loans for destroyed homes",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w61",
+      "region": "글로벌",
+      "title": "식량 공급망 ‘발칸화’ 우려…미·중 무역 블록 부상",
+      "summary": "상위 트레이더인 올람 아그리(Olam Agri)의 수장은 새로운 미국과 중국의 무역 블록이 글로벌 식량 시장을 재편하면서 식량 공급이 ‘발칸화(Balkanisation)’하고 있다고 경고했다. 식량 교역이 정치 블록 중심으로 나뉘는 흐름이 강해지고 있다는 것이다. 이런 재편은 농산물 가격과 식품 기업의 조달 전략에 영향을 줄 수 있다.",
+      "original": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w64",
+      "region": "글로벌",
+      "title": "호르무즈 해협 공격으로 ‘재앙적’ 기름 유출…해저 오염",
+      "summary": "호르무즈 해협에서 이어진 공격으로 기름이 대량 유출되며 해저가 오염되는 ‘재앙적’ 피해가 발생했다고 FT가 보도했다. 해저 오염은 먹이사슬을 위협하고 상업용 어류 자원까지 흔들 수 있다. 해상 물류 차질이 길어지면 원유 공급과 에너지 가격, 수산업에 부담이 될 수 있다.",
+      "original": "Hormuz attacks cause ‘catastrophic’ oil spills",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+      "published": "2026-12-27T14:00+09:00"
+    },
+    {
+      "id": "w56",
+      "region": "글로벌",
+      "title": "호주 경제 2026년 먹구름…2027년 금리 완화 기대",
+      "summary": "가디언은 2026년 호주 경제가 침체 우려 속에 힘든 한 해였다고 짚으며, 2027년도 불확실할 것으로 봤다. 고물가가 고실업으로 바뀌는 상충 관계가 나타날 수 있는데, 이는 금리 인하라는 완화 효과로 이어질 수 있다는 분석이다. 주택 가격은 하락했지만 높은 대출 금리 때문에 주택 구매 여력은 거의 나아지지 않았다고 기사는 전했다. 호주 경제는 가장 위험한 시기를 지나고 있지만 기술적 침체(두 분기 연속 역성장)는 피할 것으로 보인다는 전망이다. 호주 금리와 부동산 흐름은 관련 자산 투자의 변수가 될 수 있다.",
+      "original": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "published": "2026-12-27T23:00+09:00"
+    }
+  ]
+}

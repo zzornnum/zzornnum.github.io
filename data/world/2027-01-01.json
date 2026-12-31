@@ -1,0 +1,588 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:55+09:00",
+  "items": [
+    {
+      "id": "w67",
+      "region": "미국",
+      "title": "AI 내장 운영체제에 도전하는 미 스타트업 코라 시스템즈",
+      "summary": "미국 AI 스타트업 Kora Systems는 AI를 핵심에 내장한 컴퓨터 운영체제(OS)를 만들고 있다. 헤비 AI 사용자들이 윈도우와 macOS에 대한 대안을 원할 것이라고 보고 있다. 기존 PC 운영체제 시장의 판도를 바꾸겠다는 도전이다.",
+      "original": "Kora Systems bets on AI-native OS for programmers, content creators",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
+      "published": null
+    },
+    {
+      "id": "w74",
+      "region": "미국",
+      "title": "구글, 제미나이 해킹을 ‘중대 사안’으로 공시",
+      "summary": "알파벳은 크리스마스 연휴 기간 발생한 해킹을 SEC에 8-K 양식으로 공시했다. 해커는 직원 자격 증명을 악용해 제미나이(Gemini) AI 모델 두 가지의 코드를 빼냈다. 이 공시 조항은 투자자에게 중대하다고 판단된 사이버 사고에 적용된다. 그러나 구글은 이번 사고가 사업에 어떤 피해를 줄 수 있는지 밝히지 않았다.",
+      "original": "Google says the Gemini hack was material. It hasn’t said why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "2026-12-31T03:24+09:00"
+    },
+    {
+      "id": "w24",
+      "region": "미국",
+      "title": "트럼프, 중국산 자동차 판매 금지법 서명",
+      "summary": "도널드 트럼프 대통령이 중국산 자동차의 미국 내 판매를 최소 2042년까지 금지하는 법안에 서명했다. 백악관은 국가안보와 일자리 우려가 배경이라고 밝혔다. 이 법은 중국산 차량의 제조, 판매, 수입과 중국·러시아·이란·북한과 연결된 부품·소프트웨어를 대상으로 하며, 상무부가 금지 기간을 무기한 연장할 수 있다. 법안은 지난 12월 17일 여야 의원들의 지지를 받아 통과됐다. 이미 높은 관세로 중국산 차가 미국 시장에서 사실상 차단된 상태여서 실질적 영향은 제한적이라는 평가도 나온다. 중국 정부는 강하게 반발했다.",
+      "original": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T16:20+09:00",
+      "also": [
+        {
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "original": "Why has the US banned Chinese cars?"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "original": "Trump signs bill banning Chinese car sales in US until at least 2042"
+        }
+      ]
+    },
+    {
+      "id": "w77",
+      "region": "미국",
+      "title": "구글, AI 경쟁 속 아동 동의 절차를 ‘걸림돌’로 취급",
+      "summary": "가디언은 구글이 AI 경쟁에서 뒤처진 Gemini를 끌어올리려고 아동 사용자 확보를 서두른 과정을 보도했다. 2024년 말 구글 경영진은 교육용 앱을 쓰는 수천만 명의 아동과 학생을 Gemini 성장의 기반으로 삼으려 했다고 한다. 내부 문건에 따르면 13세 미만용 Gemini 출시를 앞당겼고, 일부 경우 직원들의 안전 기능 추가 요청을 거절했다. 출시 전략의 핵심은 아이들과 Gemini 사이의 장벽을 낮추는 것이었으며, 부모와 교사가 처음에 동의할 권한을 빼앗았다고 보도했다.",
+      "original": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "published": "2026-12-31T21:00+09:00"
+    },
+    {
+      "id": "w58",
+      "region": "미국",
+      "title": "2027년 에너지 투자 전망: 주목할 4가지 테마",
+      "summary": "CNBC의 에너지 뉴스레터 ‘Power Insider’는 2026년 마지막 호에서 2027년 에너지 투자 전망을 정리했다. 태양광·풍력·원자력·배터리 저장 관련 주식이 애널리스트 목표 주가의 중간값보다 얼마나 낮게 거래되는지 점검했다. 이들 주식이 2027년에 투자자를 다시 끌어들일 수 있을지가 질문이다.",
+      "original": "Energy investing outlook for 2027: Four themes to watch",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "published": "2027-01-01T02:02+09:00"
+    },
+    {
+      "id": "w30",
+      "region": "미국",
+      "title": "채권시장, 주식과 경제에 ‘5%’ 경고 신호",
+      "summary": "마켓워치는 2027년을 앞두고 채권시장이 주식과 경제에 대한 경고 신호를 보내고 있다고 전했다. 기사 제목은 채권시장이 ‘5%’ 경고를 보낸다고 짚었다. 한 이코노미스트는 ‘어느 시점엔 무언가 깨질 것’이라며, 그때 채권시장이 강세로 돌아설 것이라고 말했다.",
+      "original": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "published": "2027-01-01T03:43+09:00"
+    },
+    {
+      "id": "w23",
+      "region": "미국",
+      "title": "모기지 금리 7% 위…2027년도 주택 구매는 고전",
+      "summary": "2026년은 주택시장의 반전이 될 것으로 기대됐지만 모기지 금리가 7% 위에 머물며 구매자들에게 힘든 한 해였다. 2027년도 크게 나아지지 않을 수 있다는 전망이 나온다. 금리 부담이 이어지면 주택 거래가 살아나기 어렵다는 분석도 뒤따른다.",
+      "original": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "2027-01-01T04:21+09:00"
+    },
+    {
+      "id": "w9",
+      "region": "미국",
+      "title": "엔비디아, 2022년 이후 최악의 해",
+      "summary": "엔비디아 주가가 2026년 2022년 이후 최악의 한 해를 보냈다. 경쟁 심화 우려와 국가안보 관련 논란이 주가를 짓눌렀다. 그러나 최근 회사의 움직임이 흐름을 바꿀 수 있다는 분석이 나오면서 애널리스트들은 2027년 반등에 베팅하고 있다. AI 반도체의 핵심 기업이라 국내 반도체 업종 투자 심리에도 영향을 줄 수 있다.",
+      "original": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "published": "2027-01-01T05:35+09:00"
+    },
+    {
+      "id": "w66",
+      "region": "미국",
+      "title": "미 10년물 국채금리 5.2%…2001년 이후 첫 연간 5% 돌파",
+      "summary": "미 10년물 국채 금리가 2026년 마지막 거래일에 0.14%포인트 넘게 뛰어 5.20%로 마감했다. 유가 급등과 이란 공습 검토 보도가 겹친 영향이다. 연말 종가가 5.1%를 넘은 것은 2000년 이후 처음이고, 연간 종가 기준 5%를 넘은 것은 2001년 이후 처음이다. 주택담보대출과 신용카드 금리의 기준이 되는 금리다. 2년물 국채 금리도 4.983%로 올랐는데, 연준의 12월 회의록이 2027년 추가 금리 인상 기대를 확인해 준 것도 부담으로 작용했다.",
+      "original": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "published": "2027-01-01T06:09+09:00"
+    },
+    {
+      "id": "w34",
+      "region": "미국",
+      "title": "FAA, AI 기업 에어 스페이스 인텔리전스 지분 옵션 확보",
+      "summary": "미국 연방항공청(FAA)이 항공 AI 기업 Air Space Intelligence와 계약을 맺고 최대 10% 지분을 살 수 있는 옵션을 확보했다. FAA는 납세자에게 초기 비용이 들지 않으며 지분을 살 의무도 없다고 밝혔다. 이 회사의 SMART 기술은 항공 교통 운영을 개선하는 것이 목적이다. 지분 가치가 얼마나 될지는 명확하지 않다. 정부가 민간 AI 기술에 투자하며 항공 인프라를 현대화하려는 움직임이다.",
+      "original": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published": "2027-01-01T06:18+09:00"
+    },
+    {
+      "id": "w20",
+      "region": "미국",
+      "title": "트럼프, 캐나다산 승용차 관세 35%로 인상",
+      "summary": "트럼프 대통령이 캐나다산 승용차에 대한 관세를 현행 25%에서 35%로 올리는 포고문에 서명했다. 백악관은 캐나다가 미국 자동차 산업의 국가안보를 해치는 조치를 취했기 때문이라고 설명했다. 다만 트럼프 대통령이 앞서 예고한 캐나다 자동차·부품 수입품에 대한 50% 관세보다는 낮은 수준이다. 새 관세는 연방 관보 고시 후 1주일 이내에 시행될 예정이지만 정확한 시점은 아직 불확실하다. 파이낸셜타임스도 이번 조치가 공급망에 새로운 압박을 더할 것이라고 짚었다.",
+      "original": "Trump hikes Canada auto tariffs to 35%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "2027-01-01T07:06+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+          "original": "Trump to hit Canadian cars and parts with 35% tariff"
+        }
+      ]
+    },
+    {
+      "id": "w69",
+      "region": "유럽",
+      "title": "NHS가 민간 구급차를 쓰는 이유와 비용",
+      "summary": "영국 NHS(국민보건서비스)는 응급 호출이 늘어나며 자체 역량만으로 대응하기 어려워 민간 구급차 업체에 의존하고 있다. 잉글랜드 구급 서비스 11곳 중 6곳이 2025~26년에 민간 업체를 활용했다. 민간 구급업체는 2024~25년에 응급 호출 525,025건에 응답했는데, 이는 2021~22년의 389,730건보다 35% 많다. 정부 측은 민간 업체가 수요가 몰릴 때 보조 역할을 맡는다고 설명했다.",
+      "original": "Why does the NHS use private ambulances and how much does it pay for them?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
+      "published": "2026-12-31T02:43+09:00"
+    },
+    {
+      "id": "w81",
+      "region": "유럽",
+      "title": "영국 근로자 약 600만 명, 부당해고 보호 강화",
+      "summary": "영국에서 약 600만 명의 근로자가 부당해고에 대한 보호를 강화받는다. 부당해고 청구 자격이 2년에서 6개월로 줄어들며, 이 변화는 근로자의 5분의 1에 적용된다. 노동당 정부 고용권리법(Employment Rights Act)의 핵심 축이다. 다만 경영계와 보수당은 실업률 상승과 기업 비용 증가를 우려하며 반대하고 있다. 중동 전쟁 여파로 기업 부담이 이미 커진 상황이어서 논란이 이어질 것으로 보인다.",
+      "original": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "published": "2026-12-31T09:01+09:00"
+    },
+    {
+      "id": "w40",
+      "region": "유럽",
+      "title": "AI 사이버 공격에 현금 재조명…프랑스·ECB 비축 권고",
+      "summary": "프랑스 총리 Sebastien Lecornu는 AI를 활용한 사이버 공격이 ‘전례 없는’ 규모와 강도로 확산하고 있다고 경고했다. 유럽중앙은행(ECB)과 여러 정부는 디지털 서비스 장애 우려가 커지자 시민들에게 현금을 손에 쥐고 있으라고 권고했다. 프랑스는 공격이 감지되면 일부 디지털 서비스를 즉시 중단하고 취약점을 고칠 때까지 유지할 방침이다. 디지털 결제 중심의 흐름이 다시 점검받게 됐다는 분석이 나온다.",
+      "original": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w76",
+      "region": "유럽",
+      "title": "2026년 영국 증시 최대 수혜·피해 종목",
+      "summary": "FT는 2026년 영국 주식시장에서 가장 많이 오른 종목과 가장 많이 떨어진 종목을 정리했다. AI 기업에 장비와 부품을 공급하는 ‘곡괭이와 삽(picks and shovels)’ 기업들이 특히 빛났다. 영국 증시의 석유·가스 대형주도 강세를 보였다.",
+      "original": "UK stocks’ biggest winners and losers of 2026",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w73",
+      "region": "유럽",
+      "title": "‘악성 특허 싸움’에 저렴한 약 출시 지연",
+      "summary": "제네릭(복제약) 제조사들은 제약사들이 특허와 법적 소송으로 저렴한 약의 시장 진입을 늦추고 있다고 주장했다. 이로 인해 NHS가 수억 파운드를 더 쓰고 있을 수 있다는 것이다. 대형 특허가 곧 만료되는 상황에서 제네릭 출시는 큰 절감 효과를 낼 수 있다. 예로 머크(MSD)의 키트루다(Keytruda) 특허는 2028년부터 만료되기 시작한다. 제네릭 업계 단체 Medicines UK는 NHS가 법적 대응에 더 적극 나서야 한다고 촉구했다.",
+      "original": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+      "published": "2026-12-31T16:00+09:00"
+    },
+    {
+      "id": "w31",
+      "region": "유럽",
+      "title": "베트365 창업주 보수 2억 7,600만 파운드, 이익은 절반 감소",
+      "summary": "온라인 도박업체 Bet365의 최고 경영자 Denise Coates가 2억 7,600만 파운드 규모의 급여·배당 패키지를 받았다. 사상 최대 매출을 바탕으로 한 보수다. 그러나 연간 순이익은 1억 7,390만 파운드로 전년의 3억 4,870만 파운드에서 약 50% 줄었다. 도박 규제 강화가 이익을 압박한 것으로 전해졌다. 최고 임원의 급여는 2026년 3월 결산 연도에 1억 700만 파운드를 넘었고, 3억 3,800만 파운드 규모 배당의 절반 이상도 받을 권리가 있다. 보수와 이익의 엇갈린 흐름이 논란이 될 수 있다.",
+      "original": "Bet365 boss gets £276m payout but profits fall",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T17:11+09:00"
+    },
+    {
+      "id": "w46",
+      "region": "유럽",
+      "title": "캔 칵테일 판매 28% 급증…증류주는 감소",
+      "summary": "영국에서 캔 칵테일과 프리믹스 음료 판매가 2026년 28% 급증해 약 9억 파운드에 달했다. 업계지 The Grocer에 따르면 올해 가장 큰 소비 트렌드 중 하나다. 반면 보드카·진·럼 등 증류주 판매는 줄고 있다. 직접 칵테일을 만드는 수고를 덜어 주는 제품이 인기를 얻고 있다는 것이 업계의 설명이다. 주류 소비 패턴의 변화가 뚜렷해지고 있다.",
+      "original": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+      "published": "2026-12-31T18:00+09:00"
+    },
+    {
+      "id": "w52",
+      "region": "유럽",
+      "title": "‘매수자가 없다’…영국 주택시장에 갇힌 집주인들",
+      "summary": "영국 주택시장이 정체되면서 집을 팔지 못하는 주택 소유자들의 사례가 늘고 있다. 이란 전쟁 여파로 금리가 오르면서 매도자들의 재정 부담이 커졌다는 것이 배경이다. 보도에 나온 50대 프로젝트 매니저 제인(Jane)은 2025년부터 본머스의 주택을 팔려고 했지만 매수자가 없어 월 2,000파운드를 쓰고 있다고 말했다. 임차인을 내보내는 데 법원 절차로 5개월이 걸린 사례도 있었다. 금리 상승이 부동산 거래를 얼어붙게 했다는 분석이다.",
+      "original": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+      "published": "2026-12-31T18:00+09:00"
+    },
+    {
+      "id": "w17",
+      "region": "유럽",
+      "title": "영국 에너지 요금, 봄에 1% 하락에 그칠 전망",
+      "summary": "에너지 컨설팅사 Cornwall Insight는 영국 가구의 가스·전기 요금이 내년 4월 떨어지지만 하락폭은 1%, 18파운드에 그칠 것으로 예측했다. 이 경우 전형적인 가구의 연간 요금은 2,148파운드 수준이다. 1월 1일 요금 상한제 인상으로 요금이 26% 급등한 뒤라 에너지 비용은 2023년 이후 최고 수준에 가깝게 유지된다. 이란 전쟁이 석유와 에너지 공급을 크게 흔든 것이 요금 상승의 배경으로 꼽혔다. 정부는 잉글랜드 다수 가구에 100파운드를 지원하고 전기요금 부가가치세를 7월까지 면제했다.",
+      "original": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T18:21+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+          "original": "Energy bills forecast to drop by just 1% in spring after big rise in January"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "region": "유럽",
+      "title": "FTSE 100, 2026년 10.3% 상승…6년 연속 연간 상승 타이",
+      "summary": "영국 증시 FTSE 100 지수가 2026년 10.3% 올라 10,954포인트로 마감했다. 전쟁과 금리 상승, AI 투자 불확실성 속에서도 연간 상승을 6년 연속 이어가며 최장 기록과 타이를 이뤘다. 연초 처음으로 10,000포인트를 돌파했고 12월에는 11,000포인트의 사상 최고치를 찍었다. 이란 전쟁 초기인 3월의 급락을 딛고 회복한 것이다. Saxo의 전략가 Neil Wilson은 AI 인프라 투자, 기업 구조조정, 보험·에너지 기업의 호실적, 기업 인수합병 물결이 증시를 끌어올렸다고 분석했다.",
+      "original": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "published": "2027-01-01T00:45+09:00"
+    },
+    {
+      "id": "w11",
+      "region": "유럽",
+      "title": "영국 수백만 가구, 에너지 요금 ‘견디기 힘든’ 인상",
+      "summary": "영국의 가스·전기 요금 상한제가 1월 1일부터 26% 인상되면서 약 2,200만 가구의 요금이 오른다. 기본 요금제를 쓰는 일반 가구의 연간 요금은 평균 2,166파운드로, 440파운드 넘게 늘어난다. 정부가 지원한 100파운드 에너지 지원금은 이 인상분으로 사실상 상쇄된다. 에너지 장관은 에너지 시장을 더 고치고 공공 통제를 되살려 유럽 수준으로 가격을 맞추겠다고 밝혔다. 영국의 에너지 비용은 주요 선진국 중 최고 수준이라 물가와 소비에 부담이 될 수 있다.",
+      "original": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "published": "2027-01-01T00:46+09:00"
+    },
+    {
+      "id": "w32",
+      "region": "유럽",
+      "title": "번햄의 ‘모든 우편번호 성장’ 목표 실패 우려",
+      "summary": "싱크탱크 Demos는 영국 공공금융기관들이 런던에 투자를 몰아주는 한 번햄(Burnham)의 ‘모든 우편번호 지역 성장’ 목표는 실패할 것이라고 경고했다. 영국 사업은행(BBB)과 National Wealth Fund(NWF)는 1인당 투자액을 런던에 서부 미들랜즈의 4배가량 쏟고 있다. BBB의 경제적 기여도는 런던에서 1인당 약 380파운드로 영국 평균(약 125파운드)의 3배에 달했다. 연구진은 이 격차가 독일이나 프랑스보다 훨씬 크다고 밝혔다. 지역 균형 성장은 공공 투자 방식이 바뀌지 않으면 어렵다는 지적이다.",
+      "original": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "published": "2027-01-01T00:51+09:00"
+    },
+    {
+      "id": "w47",
+      "region": "중국",
+      "title": "2026년 중국 경제 결산…15차 5개년 계획과 미·중 변수",
+      "summary": "SCMP는 2026년 중국 경제를 되짚으며 새 5개년 계획과 잦았던 시진핑·트럼프 정상회담 등 주요 변화를 정리했다. 3월 전국인민대표대회에서 승인된 15차 5개년 계획은 반도체와 인공지능의 기술 자립, 공급망 통제력 확보, 재생에너지 확대, 식량 안보를 핵심 방향으로 제시했다. 세금과 무역 문제는 2027년에도 중국 경제의 주요 과제로 남을 전망이다. 중국의 기술 자립 드라이브는 한국의 반도체·AI 업종에도 경쟁 환경의 변화로 이어질 수 있다.",
+      "original": "Taxes, trade and Trump: everything you need to know about China’s economy in 2026",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories",
+      "published": "2026-12-31T10:00+09:00"
+    },
+    {
+      "id": "w1",
+      "region": "중국",
+      "title": "중국 12월 제조업 PMI 49.5…3개월 연속 위축",
+      "summary": "중국 국가통계국이 발표한 12월 공식 제조업 구매관리자지수(PMI)는 49.5로, 11월의 49.4보다 소폭 올랐지만 3개월 연속 기준선인 50을 밑돌았다. 로이터 여론조사에서 경제학자들이 예상한 수치와 같다. 대기업 PMI는 50.8로 확장 국면이었지만 중소기업이 각각 48.1, 47로 위축세를 보여 이를 상쇄했다. 신규 주문 지수는 감소를 나타냈다. 비제조업 PMI는 50으로 11월의 49.7에서 올라 두 달 연속 위축을 끊었다.",
+      "original": "China's factory activity contracts for a third straight month",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "published": "2026-12-31T11:42+09:00"
+    },
+    {
+      "id": "w26",
+      "region": "중국",
+      "title": "중국 경제·무역 정책, 2027년 투자자 무시 못 해",
+      "summary": "뱅크오브아메리카(BofA)의 글로벌 펀드매니저 서베이에서 중국 경제가 투자자들이 꼽은 최대 ‘꼬리 위험’으로 떠올랐다. 이 질문에서 중국이 1위에 오른 것은 2016년 상반기 위안화 충격 이후 처음이다. 설문에는 약 400명의 기관·뮤추얼·헤지펀드 매니저가 참여한다. 과거 10년간 가장 많이 꼽힌 위험은 인플레이션과 연준의 정책 실수였다. 중국의 경제·무역 정책이 2027년 글로벌 투자 심리를 좌우할 변수가 될 수 있다.",
+      "original": "China’s economic and trade policies make it hard to ignore in 2027",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379895/chinas-economic-and-trade-policies-make-it-hard-ignore-2027",
+      "published": "2026-12-31T17:30+09:00"
+    },
+    {
+      "id": "w19",
+      "region": "중국",
+      "title": "중국, 첫 포괄적 금융법 통과…4월 시행",
+      "summary": "중국 전국인민대표대회 상무위원회가 중국 최초의 포괄적 금융법을 통과시켰다. 개정된 은행업감독법과 중국인민은행법 개정안도 함께 처리됐으며, 세 법은 4월 1일부터 시행된다. 그동안 중국 금융 분야는 은행·증권·보험 등 분야별 법으로 따로 규율돼 왔는데, 이번 법으로 단일한 법적 틀이 마련됐다. 신화통신은 금융 법 체계가 중요한 이정표에 도달했다고 평가했다. 글로벌 금융 강국을 목표로 법적 기반을 다지는 조치로, 금융 규제 환경의 변화에 주목할 필요가 있다.",
+      "original": "China passes first overarching financial law to underpin powerhouse ambitions",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions",
+      "published": "2026-12-31T18:01+09:00"
+    },
+    {
+      "id": "w12",
+      "region": "중국",
+      "title": "중국, 국유기업 기술 자립 법안 막바지",
+      "summary": "중국이 국유기업의 기술 자립 역할을 키우는 법안을 입법 마지막 단계로 밀어붙이고 있다. 초안은 전국인민대표대회(NPC) 상무위원회에서 3차 심의를 받고 있으며, 해외 국유 자산에 대한 감독은 강화된다. 미·중 경쟁이 격화되는 가운데 국가 주도의 기술 자립을 법제화하려는 움직임이다. 법안이 3월 열리는 연례 전인대 회의로 넘어가 추가 심의를 받을 가능성도 제기됐다.",
+      "original": "China nears new law tapping state firms for tech self-reliance push amid US rivalry",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/policy/article/3379959/china-nears-new-law-tapping-state-firms-tech-self-reliance-push-amid-us-rivalry",
+      "published": "2026-12-31T23:00+09:00"
+    },
+    {
+      "id": "w5",
+      "region": "중국",
+      "title": "미국 구리 관세에 중국 ‘즉각적 압박’",
+      "summary": "미국이 2027년 1월 1일부터 정제 구리 수입에 15% 관세를 부과하고, 1년 뒤에는 30%로 올리기로 했다. 발표 직후 런던과 상하이의 구리 가격은 한때 9% 넘게 뛰었고, 뉴욕 코멕스 선물은 한때 18%까지 급등했다. 세계 최대 정제 구리 소비국인 중국은 가격 변동성 확대에 직면할 것이라고 분석가들은 말했다. 이에 따라 중국이 국내 정제 능력을 늘리려는 움직임이 나올 수 있다. 이번 조치는 2025년 8월부터 적용된 반제품 구리 50% 관세에 이은 추가 조치다.",
+      "original": "Why the US’ new copper tariffs are causing an ‘immediate squeeze’ in China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379977/why-us-new-copper-tariffs-are-causing-immediate-squeeze-china",
+      "published": "2027-01-01T00:00+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+          "original": "Copper surges after Trump imposes new tariff"
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "region": "아시아",
+      "title": "일본 대형은행, AI 위협에 고객 데이터 보관 축소",
+      "summary": "일본 3대 메가뱅크가 AI로 인한 사이버 위협이 커지면서 고객 개인정보 보관 방식을 전면 개편할 계획이다. 고객 정보를 최소한만 보유하는 정책으로 전환한다는 것이 니케이가 입수한 내용이다. 개인정보 처리 방식의 변화는 은행의 보안 비용과 데이터 운영 체계에 영향을 줄 수 있다.",
+      "original": "Japan's top banks rethink customer data retention as AI threats grow",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow",
+      "published": null
+    },
+    {
+      "id": "w35",
+      "region": "아시아",
+      "title": "엔화, 2026년 말 40년 만의 최저…달러당 160엔 넘어",
+      "summary": "엔화가 2026년을 달러 대비 하락으로 마감했다. 2년 만의 연간 하락이다. 엔화는 40년 만에 처음으로 달러당 160엔보다 약한 수준까지 밀렸다. 일본 경제의 구조적 압박과 강한 달러가 원인으로 꼽혔다. 엔 약세에 거는 베팅은 다소 줄었지만, 엔화가 주요 통화 중 가장 약한 것은 아니라는 점도 함께 지적됐다.",
+      "original": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+      "published": null
+    },
+    {
+      "id": "w49",
+      "region": "아시아",
+      "title": "일본 수력발전 증설 본격화…J-Power·도쿄전력 주도",
+      "summary": "일본 최대 전력회사들이 수십 곳의 수력발전소 발전 용량을 늘릴 계획이다. J-Power와 도쿄전력(TEPCO)이 주도한다. 정부가 재생에너지를 확대해 전체 전력 공급을 늘리려는 정책의 일환이다. 수력발전 투자가 관련 기업의 실적에 반영될 수 있다.",
+      "original": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco",
+      "published": null
+    },
+    {
+      "id": "w59",
+      "region": "아시아",
+      "title": "스바루, 일본 내 임프레자 단종…SUV 전환",
+      "summary": "스바루가 일본에서 해치백 임프레자의 생산을 2027년 여름 무렵 중단한다고 밝혔다. 재고가 소진되면 판매도 끝낸다. 35년 역사의 모델을 접고 SUV 중심으로 전환하는 것이다. 일본 내수 라인업 재편의 신호로 볼 수 있다.",
+      "original": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
+      "published": null
+    },
+    {
+      "id": "w71",
+      "region": "아시아",
+      "title": "일본 교육 게임사 키즈스타, 동남아 공략 확대",
+      "summary": "일본 교육용 게임 개발사 키즈스타(Kids Star)가 동남아시아로 사업을 넓히고 있다. 일본의 저출산으로 국내 고객층이 줄어들면서 해외 성장에 눈을 돌린 것이다. 앱을 통해 더 많은 어린이에게 다가가는 것이 목표다.",
+      "original": "Japan job experience game app developer seeks growth in Southeast Asia",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
+      "published": null
+    },
+    {
+      "id": "w75",
+      "region": "아시아",
+      "title": "중국·파키스탄, 전략 협력은 강화 경제는 주춤",
+      "summary": "파키스탄과 중국은 2026년 지정학·국방 협력을 강화했다. 그러나 경제 관계는 부진했다. 중국의 투자 둔화와 파키스탄의 대중 무역적자 확대가 경제 협력에 그늘을 드리웠다.",
+      "original": "Pakistan-China economic links falter as strategic ties flourish in 2026",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
+      "published": null
+    },
+    {
+      "id": "w79",
+      "region": "아시아",
+      "title": "인도네시아, 광산에 60% 부담금…수출 통제 강화",
+      "summary": "인도네시아 정부가 광산 기업에 60%의 부담금(levy)을 부과하는 규정을 발표했다. 며칠 뒤 주요 상품 수출에 대한 국가 통제가 강화되는 것을 앞두고 나온 조치다. 광산업계에 충격을 주고 있다. 광산 기업의 수익성에 직접적인 부담이 될 수 있다.",
+      "original": "Indonesia imposes new mining levies and export controls: 5 things to know",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
+      "published": null
+    },
+    {
+      "id": "w82",
+      "region": "아시아",
+      "title": "AI 자금 수요, 일본의 예금 자산에 쏠려",
+      "summary": "AI 붐으로 막대한 자금 수요가 생기면서 대형 클라우드 기업들이 미국 밖에서도 자금을 찾고 있다. 이에 따라 일본의 방대한 예금 자산에 주목하는 분위기다. 일본의 예금이 AI 투자 자금으로 얼마나 흘러갈지가 관건이다.",
+      "original": "AI's massive funding needs test Japan's penchant for bank deposits",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits",
+      "published": null
+    },
+    {
+      "id": "w70",
+      "region": "아시아",
+      "title": "스리랑카, 관광용 에어택시 세계 첫 허가 준비",
+      "summary": "스리랑카 항공당국이 중국 이항(Ehang)에 항공운영증명(AOC)을 발급했다. 중국 밖에서 처음 나온 허가다. 스리랑카는 관광용 자율비행 에어택시를 처음으로 허용하는 나라가 될 전망이다. 6대가량이 6월 말까지 시기리야 관광지 일대에서 운항을 시작할 예정이다. 중국 기업의 저고도 항공 시장 진출을 보여 주는 사례로 볼 수 있다.",
+      "original": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "published": "2026-12-31T08:13+09:00"
+    },
+    {
+      "id": "w78",
+      "region": "아시아",
+      "title": "금값 2013년 이후 최악 하락…인도 금 대출 흔들",
+      "summary": "금값이 2013년 이후 최악의 연간 하락을 향하면서 인도의 금 담보 대출 시장이 흔들리고 있다. 인도의 금 대출 잔액은 9월 말 기준 21조 루피(2,240억 달러)에 달한다. 베인캐피털, 블랙스톤, MUFG는 이 시장을 노리고 인도 비은행 대출업체에 투자했다. 담보 가치가 떨어지면서 일부 대출업체들은 자금 압박을 받기 시작했다. 금 대출은 인도 소매 대출에서 주택담보대출 다음으로 큰 부문이라 파장이 클 수 있다.",
+      "original": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "published": "2026-12-31T09:24+09:00"
+    },
+    {
+      "id": "w45",
+      "region": "아시아",
+      "title": "호주 울워스, 사이버 공격 손실 10억 호주달러",
+      "summary": "호주 최대 유통업체 울워스(Woolworths)가 이번 달 사이버 공격으로 10억 호주달러(6억 4,700만 달러, 5억 900만 파운드) 규모의 손실이 발생했다고 밝혔다. 12월 초 1,400만 명의 고객 정보가 담긴 데이터베이스가 뚫렸다고 발표했고, 이후 온라인 운영을 중단했다. 손실은 12월 8~30일 사이에 발생했으며, 크리스마스 직전 주에 수요가 몰리면서 피해가 가장 컸다. 손실의 약 8억 6,000만 호주달러는 호주 식료품 판매와 관련이 있다. 파이낸셜타임스는 이 해킹으로 크리스마스 매출이 6억 5,000만 달러 타격을 입었다고 전했다.",
+      "original": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T10:52+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+          "original": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks"
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "region": "글로벌",
+      "title": "플라스틱 협약, 원료 생산 규제 빠질 수도",
+      "summary": "유엔 플라스틱 오염 협약 초안에서 플라스틱 원료 생산에 대한 전면적 제한이 빠질 수 있다는 보도다. 산유국들의 지지를 얻기 위한 것으로 전해졌다. 원료 생산 규제가 빠지면 석유화학 업계의 부담이 상대적으로 줄어들 수 있다.",
+      "original": "Global plastic waste treaty could exclude manufacturing curbs",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
+      "published": null
+    },
+    {
+      "id": "w41",
+      "region": "글로벌",
+      "title": "올해 가상자산 해킹 피해 사상 최대",
+      "summary": "2026년 가상자산 해킹 피해가 전년보다 3배 이상 늘어 사상 최대를 기록했다. 디파이 분석업체 DefiLlama는 피해액을 90.6억 달러로 집계했으며, 전년의 27.2억 달러에서 크게 늘었다. 블록체인 분석업체 Chainalysis는 1월부터 12월 초까지 도난액이 100억 달러를 넘었다고 추산했고, 2025년 전체는 43.4억 달러였다. 거래소 등 서비스 공격 피해가 약 90억 달러로 대부분을 차지했으며 바이낸스의 피해가 가장 컸다. 건당 평균 피해액은 크게 줄었지만 대형 해킹 사건의 영향이 컸다.",
+      "original": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "published": "2026-12-31T12:26+09:00"
+    },
+    {
+      "id": "w80",
+      "region": "글로벌",
+      "title": "기후 기술의 ‘이단아’에게 기회를 줘야 할 때",
+      "summary": "FT 칼럼은 공상과학 같은 기후 기술이 탈탄소를 대체할 수는 없지만 시간을 벌어 줄 수 있다고 주장했다. 기후 대응의 핵심은 여전히 탈탄소라는 전제를 깔았다. 파격적인 기술도 검토할 가치가 있다는 관점이다.",
+      "original": "It’s time to give maverick climate technologies a chance",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w85",
+      "region": "글로벌",
+      "title": "세계에서 가장 복잡한 브라질 세제, 단순화는 2027년부터",
+      "summary": "브라질의 복잡한 소비세 체계를 단순화하는 개편이 2027년부터 본격 시행될 예정이다. 기존 소비세 체계는 매우 복잡하다는 평가를 받아 왔다. 제목처럼 단순화는 아직 먼 이야기라는 뜻이다.",
+      "original": "The world’s most complex tax system is going to get simpler. Just not yet",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w88",
+      "region": "글로벌",
+      "title": "헤지펀드, AI 급락장에 고전…2022년 이후 최악",
+      "summary": "헤지펀드 운용사들이 AI 관련 주식의 급락으로 고전하며 2022년 기술주 매도 이후 최악의 한 해를 보낼 전망이다. 운용역들이 지칠 대로 지쳤다는 평가가 나온다. AI 테마의 급락이 헤지펀드 수익률을 짓누른 셈이다.",
+      "original": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w93",
+      "region": "글로벌",
+      "title": "데이터센터 개발사, 지역 주민 지지 얻으려 보상 공세",
+      "summary": "데이터센터 개발사들이 지역 주민의 지지를 얻으려고 돈을 쓰고 있다. 가구에 현금을 주거나 주민을 직원으로 고용해 옹호자로 만드는 방식도 등장했다. 데이터센터 확대에 따른 지역 반발을 무마하려는 움직임이다.",
+      "original": "Data centre developers pay up to win support from locals",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+      "published": "2026-12-31T14:00+09:00"
+    },
+    {
+      "id": "w68",
+      "region": "글로벌",
+      "title": "올해의 단어 ‘매파(hawkish)’…금리 전망 급변",
+      "summary": "FT는 2026년을 상징하는 단어로 ‘매파적(hawkish)’을 꼽았다. 미국을 비롯해 여러 나라에서 금리 인상 전망이 크게 높아졌다는 뜻이다. 금리 전망의 변화가 올해 시장 전반의 흐름을 좌우했다는 평가다.",
+      "original": "Year in a word: hawkish",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
+      "published": "2026-12-31T14:30+09:00"
+    },
+    {
+      "id": "w48",
+      "region": "글로벌",
+      "title": "제약주, 2027년 시험대…저렴한 비만약과 특허 만료",
+      "summary": "대형 제약주는 주가 밸류에이션이 10년 래 최고치 근처에 있는 상태로 2027년을 맞는다. 수십억 달러 규모의 매출이 특허 만료로 위협받고 있다. 비만치료제 시장에서는 저렴한 대체 약물이 등장하며 웨고비(Wegovy)와 젭바운드(Zepbound) 같은 브랜드의 점유율이 시험대에 올랐다. 항암제 분야는 새로운 세대 치료제가 더 많은 종양 유형에서 효과를 낼지가 관건이다. 미국 대형 제약사는 예상 2027년 실적의 약 16배, 유럽은 13배에 거래되며 역사적 평균(12배, 11배)을 웃돈다.",
+      "original": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published": "2026-12-31T15:00+09:00"
+    },
+    {
+      "id": "w43",
+      "region": "글로벌",
+      "title": "2026년 투자에서 얻은 ‘당연하지만 잊기 쉬운’ 교훈 10가지",
+      "summary": "2026년 투자에서 얻은 교훈 10가지를 정리한 FT 칼럼이다. 결과를 놓고 보면 뻔한 이야기지만 다시 새겨볼 만한 메모라는 점을 강조했다.",
+      "original": "My top 10 investing ‘duhs’ of 2026",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+      "published": "2026-12-31T22:00+09:00"
+    },
+    {
+      "id": "w50",
+      "region": "글로벌",
+      "title": "말·고무·엔지니어로 본 중국 공급망의 역사",
+      "summary": "FT 기고는 몽골, 영국 제국, 소련이 중국을 상대로 수출을 무기로 삼으려 했던 역사를 되짚었다. 그 시도들은 성공 정도가 제각각이었다. 공급망 무기화의 역사가 오늘날의 미·중 경쟁에도 시사점을 준다는 관점이다.",
+      "original": "What horses, rubber and engineers taught China about supply chains",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+      "published": "2026-12-31T22:00+09:00"
+    },
+    {
+      "id": "w36",
+      "region": "글로벌",
+      "title": "Groq, 엔비디아 200억 달러 라이선스 거래 소송 기각 신청",
+      "summary": "AI 반도체 스타트업 Groq가 엔비디아와 맺은 200억 달러 규모의 라이선스 거래를 둘러싼 소송의 기각을 법원에 요청했다. Groq는 이번 거래가 전통적 인수합병(M&A) 법이 적용되지 않는 ‘인재 영입(acqui-hire)’ 성격이라고 주장했다. 회사 측은 이 거래가 큰 이득이었다는 입장이다.",
+      "original": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "published": "2027-01-01T02:32+09:00"
+    },
+    {
+      "id": "w6",
+      "region": "글로벌",
+      "title": "국제유가 연간 상승폭 5년 만에 최대",
+      "summary": "뉴욕타임스가 트럼프 대통령이 이란에 대한 대규모 추가 공습을 검토 중이라고 보도하면서 국제유가가 급등했다. 트럼프 대통령은 마러라고 리조트에서 안보 참모들과 회동한 것으로 전해졌다. 브렌트유 선물은 7% 오른 배럴당 90.33달러에, 서부텍사스산원유(WTI)는 5.9% 오른 80.87달러에 마감했다. 올해 브렌트유는 48%, WTI는 41% 올라 WTI는 2021년 이후 최대 연간 상승을 기록했다. 유가는 2026년 고점(100달러 이상)에서는 내렸지만, 호르무즈 해협 선박 공격으로 역사상 최대 규모의 공급 차질이 빚어진 영향이 컸다.",
+      "original": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2027-01-01T05:07+09:00",
+      "also": [
+        {
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+          "original": "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "original": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran"
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "region": "글로벌",
+      "title": "미국 증시, 2022년 이후 최악의 해…상승폭 미미",
+      "summary": "미국 증시는 2026년 2022년 이후 최악의 한 해를 기록했고 막판 상승폭은 미미했다. 금리 상승과 AI 투자에 대한 우려가 강한 랠리에 급브레이크를 걸었다. 연말 증시 흐름이 내년 투자 심리에 영향을 줄 수 있다.",
+      "original": "US stocks post slim gains in worst year since 2022",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "published": "2027-01-01T06:03+09:00"
+    }
+  ]
+}

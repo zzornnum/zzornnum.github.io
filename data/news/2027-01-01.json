@@ -11,18 +11,21 @@
       "headlines": [
         {
           "title": "JW중외제약, 2주에 한 번 맞는 비만약 국내 임상 3상 식약처 승인",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "매일경제",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yQTBrSWtYM3hFaEQ0NXRHdG1JRXpsY3NmRlNCanNWbm1qWDFCWmNoRE5RYnFTV1dtY1hJSngyZmNtQnlYYnRKN0hINkRKUQ?oc=5"
         },
         {
           "title": "[BioS]JW중외, '격주투여 GLP-1' 비만 3상 \"식약처 IND 승인\"",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "바이오스펙테이터",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4SzRrTC1uRFNlVF9KX0hhQVdVa1lMSTZWRzhwUnkxaUZ2YU5ENDlWNlVOb0gwdHllLW9XaGlvMkVnR2IyREw1SEl1a1RrYV9zNk9BeDVDQQ?oc=5"
         },
         {
           "title": "[제약+] JW중외제약, ‘보팡글루타이드’ 비만 국내 3상 IND 승인 外",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "Naver Blog",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalZxWDA4OWtEMDhoN3dWVFNxTzlsbVNwTzlhb010TXVMRlh3dUdGaVNZYjQ5ZHNSUmNuZU0wYnVRLV94V09IU181M05wQ2FPTnAyb2laNGdCU1daQWVXSXVoNnhvdU9mSXRvSnU3THpva21acmZvMEdEa0FUX19sc1NMZG9CMFp3TE9RYVRaMA?oc=5"
         }
       ]
     },
@@ -34,18 +37,21 @@
       "headlines": [
         {
           "title": "한투증권 \"보험사 적립 부담 완화 최대 수혜주는 메리츠금융\"",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "연합뉴스",
+          "date": "2026-12-29",
+          "url": "https://n.news.naver.com/mnews/article/001/0016524627"
         },
         {
           "title": "[모닝 리포트] \"해약환급금준비금 규제 완화…최대 수혜주는 메리츠금융\"",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "뉴스핌",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ma1ZaRkdKbG84aVd5cUZ1Q1VMTGs3RUUweUVvNFpvV1J2LTh1SWRKNVUxZjRvci1YdlNIWndLdWY3UU5ybDFpZWM0X053d2gyN2dUTjVZMmc5enI2?oc=5"
         },
         {
           "title": "[장중수급포착] 메리츠금융지주, 기관 13일 연속 순매수행진... 주가 +2.09%",
           "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         }
       ]
     },
@@ -58,7 +64,8 @@
         {
           "title": "한화머시너리앤서비스홀딩스 주식회사 (정정)타법인주식및출자증권처분결정(자회사의 주요경영사항)",
           "source": "DART 공시",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         }
       ]
     },
@@ -71,7 +78,8 @@
         {
           "title": "에프엔에스테크(주) (정정)유형자산 양도 결정",
           "source": "DART 공시",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         }
       ]
     },
@@ -83,13 +91,15 @@
       "headlines": [
         {
           "title": "E1, 1월 국내 LPG 공급가격 동결…\"소비자 부담 고려\"",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "뉴스핌",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zb1VucjV5azRCLW42bm11cHdkVFRRX1k4clhzTllwZ0t0eHhUcktkbGdKZ3JGRFg4bHVfY29VQ25OTzdXNlFocm5QbmVoQVl0eEtNVnJsMElGaDJY?oc=5"
         },
         {
           "title": "LPG 부과금 면제 2월까지…국제가격 상승에 공급사 '고심'",
-          "source": "KIS 뉴스",
-          "date": "2026-12-24"
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-24",
+          "url": "https://n.news.naver.com/mnews/article/014/0005624079"
         }
       ]
     },
@@ -101,13 +111,15 @@
       "headlines": [
         {
           "title": "SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "지디넷코리아",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwakRndVhYMFdKR00zSWtHQlJJclAxd18xcjVGN2otYlVmanEteHkybmd2OEw5NXBVdDhMZlg0ekdzc2N5X05RelNiNkVha1VIU3ZUVzhB?oc=5"
         },
         {
           "title": "30일, 기관 거래소에서 삼성전자(-2.76%), SK하이닉스(-2.85%) 등 순매도",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "한국경제",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1laG00RzZLLTE1eTd0a0FtY0toR0R5MGVWY1k0a3d4NGlFeHpFM1RndXpBc2I2TGNOYUdIZ1lyWVBTbS1BZk9iT3BDZ0xXbXNJVWxIbjFERkQzZw?oc=5"
         }
       ]
     },
@@ -120,7 +132,8 @@
         {
           "title": "(주)서한 (정정)단일판매ㆍ공급계약체결",
           "source": "DART 공시",
-          "date": "2026-12-29"
+          "date": "2026-12-29",
+          "urlChecked": true
         }
       ]
     },
@@ -132,13 +145,15 @@
       "headlines": [
         {
           "title": "리투오로 외형 키운 휴메딕스…‘오젬픽 페이스’로 수익성 잡는다 [Why 바이오]",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "서울경제",
+          "date": "2026-12-30",
+          "url": "https://n.news.naver.com/mnews/article/011/0004697887"
         },
         {
           "title": "휴메딕스 (200670):마케팅 전략은 긍정적이지만 마진 개선 필요",
           "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         }
       ]
     },
@@ -151,12 +166,14 @@
         {
           "title": "한솔아이원스(주) 신주인수권증서 신규상장(한솔아이원스 10R)",
           "source": "DART 공시",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         },
         {
           "title": "[리포트 브리핑]한솔아이원스, '2027년 캐파 증설 본격화' - 유안타증권",
-          "source": "KIS 뉴스",
-          "date": "2026-12-24"
+          "source": "뉴스핌",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Db0JUS2ZiNEdicGlfWEVIaTVROVdDakNkUEhHQWV2QU1Nd3c0NGVTMXc0UU5uRXlQS2dCbmJnb0ZzS0s1X25iVF84MmZpV1ZpaWp1SHY0ZzQyVU44?oc=5"
         }
       ]
     },
@@ -168,13 +185,15 @@
       "headlines": [
         {
           "title": "[분석] 9조원 에쓰오일 샤힌프로젝트 비상…DL이앤씨 현장 이틀 멈춘다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "파이낸셜포스트",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR2kyaXJzWXYxUDN1SWZMN084T1hEUmxyM1JEb0tyYUhUZ2Q1Q2N0ZHBWeU4xcU5xUGhFcFZaUGhjaXZ1bHBuWWhULTdWNl9SWU5oQ1FtNEZxTWpNcHlGeGZVRnZFcHU0LUVhRjlRTk1sSGhn?oc=5"
         },
         {
           "title": "디엘이앤씨 주식회사 유형자산 취득결정(종속회사의 주요경영사항)",
           "source": "DART 공시",
-          "date": "2026-12-29"
+          "date": "2026-12-29",
+          "urlChecked": true
         }
       ]
     },
@@ -186,13 +205,15 @@
       "headlines": [
         {
           "title": "30일, 외국인 거래소에서 삼성전자(-2.76%), 삼성전기(-3.58%) 등 순매도",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "한국경제",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xTl9uS0gwZVdWd3NVTjlOMnpBV3gxZy1LZkl3NjVKYTZkNVF4RzJaSExRaUJVekJSeHJVR3V2Zk9BOWZxQWp6cEx2TUdYUDFCbTF4MV9MMDRVdw?oc=5"
         },
         {
           "title": "9000 찍고 4600선 밀려 ‘롤러코스피’…반도체 물린 개미 울었다",
-          "source": "KIS 뉴스",
-          "date": "2026-12-30"
+          "source": "서울경제",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02ZkxkYUNya1U1U3FMWjBrakZxSXVHaERYSzEyeEJFTUZtcVVob0ZmZFlOZUJEdjEyLVhlakhCa0FuVGN0ZnIyQ25FX1RzdEtoalHSAVNBVV95cUxQZkM0ZV9oYzRqbmRsU3p4QzMyWFlCa0FXNWxRT2tUMHVJM2QzSm9vZFZNbU9LazBYTm4zYldSX0w3YWZoYWlEZGJ1cjlrVFRMS0wxQQ?oc=5"
         }
       ]
     },
@@ -205,7 +226,8 @@
         {
           "title": "위드텍 수주공시 - AMC 설비 유지보수업무 위탁계약의 건 33.6억원 (매출액대비 5.81 %)",
           "source": "DART 공시",
-          "date": "2026-12-30"
+          "date": "2026-12-30",
+          "urlChecked": true
         }
       ]
     },
@@ -218,12 +240,14 @@
         {
           "title": "동아제약(주) 투자판단 관련 주요경영사항(슈가노바서방정 국내 품목허가 승인)(자회사의 주요경영사항)",
           "source": "DART 공시",
-          "date": "2026-12-29"
+          "date": "2026-12-29",
+          "urlChecked": true
         },
         {
           "title": "[분석] 동아에스티 '슈가노바서방정' 식약처 허가…당뇨 3제 출시 채비",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "파이낸셜포스트",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aYmRmRl9pTHRSaFRreHBfMFRITkdmUThic0dCcHRnYUdnUm1jMEVIRnB0eWlWRkU5S1FhUmpmXzh0Q0hvR1VKSTlhaDBRVmNrX2lGTXEteVdfeE1Ob3l5YmNyMUktSENsbU9icHVqWklhSTFQ?oc=5"
         }
       ]
     },
@@ -235,13 +259,15 @@
       "headlines": [
         {
           "title": "[단독] 삼양식품 'AI·로봇 공정'으로 제조 혁신...원가 '35%' 절감",
-          "source": "KIS 뉴스",
-          "date": "2026-12-29"
+          "source": "뉴스핌",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PTkRCVHFBSGNPZ1Jqb2kta0MyaVBvT0tVajUtamFLbU1oWDMxcGIwRXlyWDloTGduOGMzOWx3WmR3S3lpYzRZTHVFa0lUb3Bib3RXa25Lem02V2Q1?oc=5"
         },
         {
           "title": "“값 올려도 더 팔렸다”…‘종주국’ 日서 몸값 높이는 K라면",
-          "source": "KIS 뉴스",
-          "date": "2026-12-28"
+          "source": "이투데이",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQnVQUXVodVRMdmxpc045c3Y2dERGRy03TUg3RlRjbFhfaFg3Q3UweU1MLTVxbDNqN3MwSmZ3RGVVeElLMEJiRGtiNkkwcnplT3UzcA?oc=5"
         }
       ]
     }

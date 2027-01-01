@@ -1,0 +1,727 @@
+{
+ "date": "2027-01-02",
+ "fetchedAt": "2027-01-02T07:35+09:00",
+ "items": [
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "summary": "“After we married, we both started saving for retirement.”",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "published": "2027-01-02T05:30+09:00",
+   "id": "w1"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T19:43+09:00",
+   "id": "w2",
+   "body": "Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay despite extra government support. Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales. The rising costs, which come as temperatures dip , reflect the higher price of wholesale gas, caused primarily by the impact of the Iran war. The government will start making one-off £100 payments to more than 20 million households from Monday but charities say debt and illness could rise. \"With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them,\" said Matt Hartley, from National Debtline."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran…",
+   "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "published": "2027-01-02T00:00+09:00",
+   "id": "w3",
+   "body": "British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis influence where they go away. As the travel industry gears up for “Sunshine Saturday”, one of the busiest days of the year for booking trips, experts say Dubai has plummeted in popularity since the war began, while other Middle East resorts cut prices in an attempt lure more visitors. The comparison website TravelSupermarket said Dubai’s share of 2027 bookings is down 62% compared with the same time last year, despite prices being about 6% lower. Iranian missiles and drones have repeatedly targeted the United Arab Emirates , of which Dubai is part, since the war began last February. Egypt’s share of bookings has nearly doubled."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
+   "summary": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years. Retail and restaurant chains with origins in China now operate…",
+   "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
+   "published": "2027-01-01T22:00+09:00",
+   "id": "w4",
+   "body": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years. Retail and restaurant chains with origins in China now operate 1,165 outlets in the US, according to a report by independent research firm Twoshoe Labs. The report found that 90 China-origin chains had operations across 47 US states, as well as Washington and Puerto Rico. Roughly one-third of the brands had entered the market within the past two years. Lifestyle brand Miniso and Labubu creator Pop Mart had by far the largest US presence, operating a combined 516 outlets – about 44 per cent of the total, according to the report."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "China's BYD relies on foreign markets to notch 6th straight year of growth",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth",
+   "published": null,
+   "id": "w5",
+   "body": "GUANGZHOU -- BYD's global new-vehicle sales edged up to 4,605,774 units in 2026, the Chinese automaker said Friday, marking a sixth consecutive year of growth as an 80% surge in overseas sales offset sluggish demand in China."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "published": "2027-01-02T06:57+09:00",
+   "id": "w6"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "published": "2027-01-02T03:04+09:00",
+   "id": "w7"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T13:10+09:00",
+   "id": "w8",
+   "body": "Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\". President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries. Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week. Speaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\". But he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues. Experts say the levies could result in disruptions to North America's motor industry. It is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about…",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "published": "2027-01-01T22:00+09:00",
+   "id": "w9",
+   "body": "A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy . Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years. The company plans for four “micro” small modular reactors (SMRs) that would generate 20MW each – enough for 244,000 homes – although the project is intended to power a nearby paper mill and proposed datacentres ."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+   "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison…",
+   "url": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+   "published": "2027-01-01T19:00+09:00",
+   "id": "w10",
+   "body": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sander. Packed with office towers, the mall hosts a full line-up of high-end brands. On regular workdays, crowds pass through to grab food and coffee, but few people step inside those luxury stores. China’s luxury spending has fallen this year amid slower economic growth and a property downturn. Some brands have cut prices or shut stores and analysts do not expect a broad recovery in 2027, with some taking a cautiously optimistic view. “Chinese luxury consumption is undergoing a structural change."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "published": "2027-01-02T06:01+09:00",
+   "id": "w11",
+   "body": "The United Kingdom has temporarily withdrawn its embassy staff from Iran in response to the deteriorating security situation in the region, as President Donald Trump weighs major military strikes against the Islamic Republic. \"Due to the ongoing security situation, we have taken the precautionary measure to temporarily withdraw UK staff from Iran,\" the British Foreign Office said in a travel advisory on Friday. Trump told reporters Thursday that there was \"nothing imminent\" when asked during his New Year's Eve party at his Mar-a-Lago residence in Florida about the possibility of fresh strikes against Iran. U.S. and Israeli officials told The New York Times on Wednesday that Trump is considering a return to major combat operations though no final decision was made. The president is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios ."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers",
+   "published": null,
+   "id": "w12",
+   "body": "TOKYO -- Eleven Japanese companies, including Hitachi and Sony Group, will collaborate to train semiconductor design engineers as part of an initiative led by the Institute of Science Tokyo that combines industry, government and academia, Nikkei has learned."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "published": "2027-01-02T03:47+09:00",
+   "id": "w13"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2027-01-02T03:00+09:00",
+   "id": "w14"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy…",
+   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w15",
+   "body": "The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Many economists are predicting we will see a solid global economic expansion in 2027, although probably a slowdown compared with 2026. Ben May, the head of global macro at Oxford Economics , argues economies are now better positioned to weather shocks than in the 1970s and 1980s, citing the world economy’s recent resilience to successive crises."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "Made to order: Shanghai Disney teams up with another tourism college on talent training",
+   "summary": "An increasing number of Chinese colleges are offering tailor-made talent through “order-based” programmes in cooperation with employers to improve graduates’ employment prospects in a tough job market. In the latest example, a tourism college in eastern China’s Zhejiang province…",
+   "url": "https://www.scmp.com/economy/china-economy/article/3380056/made-order-shanghai-disney-teams-another-tourism-college-talent-training",
+   "published": "2027-01-01T18:00+09:00",
+   "id": "w16",
+   "body": "An increasing number of Chinese colleges are offering tailor-made talent through “order-based” programmes in cooperation with employers to improve graduates’ employment prospects in a tough job market. In the latest example, a tourism college in eastern China’s Zhejiang province has launched a programme in collaboration with Shanghai Disney Resort to offer customised talent to the tourism giant’s operation in the financial centre’s Pudong New Area. Under the programme, students from the Tourism College of Zhejiang would study courses jointly developed by Disney, serve internships at the resort, and have the opportunity to secure jobs there, the company said on Tuesday. The programme, the second of its type for the Shanghai resort, aimed to nurture the next generation of tourism talent by “bridging education and real-world career opportunities”, it said."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "published": "2027-01-01T14:01+09:00",
+   "id": "w17",
+   "body": "The strongest El Niño on record is set to continue until March and might last as long as May , with analysts forecasting wide-ranging effects on sectors including retail, shipping, automotive and food. \"The 2026/2027 El Niño has broken away from the rest of the pack. It is the strongest El Niño since the start of modern datasets in 1950,\" said the World Meteorological Organization's Secretary-General Celeste Saulo in a Dec. 3 release. \"We are running out of superlatives for this event,\" Saulo said. An El Niño climate event occurs when sea temperatures in the tropical eastern Pacific rise 0.5 degrees Celsius (0.9 degrees Fahrenheit) above the long-term average, and the WMO forecast they would rise to an average 3.6 degrees Celsius (6.5 degrees Fahrenheit) above normal between December and February."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "summary": "",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year",
+   "published": null,
+   "id": "w18",
+   "body": "TOKYO -- Increasing pressure on Japanese companies to improve profitability will help drive 5% to 10% annual growth in the country's private equity market over the coming decade, according to the co-head of Japan at CVC Capital Partners."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+   "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "published": "2027-01-02T00:45+09:00",
+   "id": "w19"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2027-01-02T02:45+09:00",
+   "id": "w20"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Energy bills are soaring - here are four things you can do",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T18:15+09:00",
+   "id": "w21",
+   "body": "Energy bills have soared by 26% under prices set by Ofgem's January price cap owing to higher wholesale prices caused by the Iran war. In an unusual move, Chancellor John Healey has been writing to millions of families to suggest a fixed-rate tariff could help them. Ofgem's latest price cap affects variable tariffs in England, Scotland and Wales until the end of March, but experts say it is possible to keep higher bills in check. Ofgem says about five million people still pay their bill when it arrives every three months, rather than receive a monthly bill often initially based on an estimate. Taking regular meter readings, or having a smart meter, while paying by monthly direct debit solves that problem. Paying by direct debit costs significantly less than by so-called standard credit - typically £138 cheaper a year."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+   "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Record numbers sought help with energy debt in 2026 Energy bills shock and savings tax changes: the key dates for British households Energy…",
+   "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+   "published": "2027-01-01T17:00+09:00",
+   "id": "w22",
+   "body": "Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are responses from some of those who got in touch via an online callout asking about preparations for the impending rise. Julia, 75, who lives alone, says she barely uses her central heating and keeps her thermostat at 15C, much lower than the recommended minimum of 18C . She is paying £114 a month for gas and electricity, and expects a rise of £60 a month. “I have closed off some of my rooms and am living in a small sitting room with a log burner,” said Julia, who lives in Northamptonshire."
+  },
+  {
+   "region": "중국",
+   "source": "SCMP",
+   "title": "What will the US ban on Chinese cars mean for the auto industry’s future?",
+   "summary": "US President Donald Trump has signed legislation banning the sale of Chinese cars until at least 2042, writing into law a blockade that effectively shuts China’s carmakers out of the American market. The bill, backed by Congress with bipartisan support, bans the import,…",
+   "url": "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future",
+   "published": "2027-01-01T12:00+09:00",
+   "id": "w23",
+   "body": "US President Donald Trump has signed legislation banning the sale of Chinese cars until at least 2042, writing into law a blockade that effectively shuts China’s carmakers out of the American market. The bill, backed by Congress with bipartisan support, bans the import, manufacture and sale of Chinese cars and related technologies, and could be extended by the Commerce Department indefinitely. While high tariffs and regulations were already preventing the sale of Chinese cars in the United States, the move hardens those barriers into federal law. “Legislation makes [the restrictions] harder to reverse,” said Xu Tianchen, senior economist at the Economist Intelligence Unit, noting that Chinese carmakers had already been pessimistic about American market access. The ban would now convince them that there was “no opportunity” in the US market, Xu added."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "published": "2027-01-01T17:05+09:00",
+   "id": "w24",
+   "body": "On Feb. 28, 2026, the United States and Israel launched \"major combat operations\" in Iran. \"We estimated it would take approximately four to six weeks to achieve our mission. And we're way ahead of schedule,\" President Donald Trump said less than a month later. But 10 months after the first strikes, the conflict, which has seen Tehran launch retaliatory strikes across the Middle East, sparked attacks on U.S. allies by Iranian proxies and led to a global energy shock , still hasn't reached a resolution. The U.S. and Iran reached an agreement in June to bring the war to an end, but the deal later collapsed . The war has evolved into a standoff, defined by sporadic strikes and Washington's \"Operation Economic Outcast .\" An Iranian official said on Dec. 17 that there were no serious ongoing negotiations. Days earlier, Trump had said he was not looking for a diplomatic agreement."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Walmart faces critical year in India with new Flipkart leadership",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/retail/walmart-faces-critical-year-in-india-with-new-flipkart-leadership",
+   "published": null,
+   "id": "w25",
+   "body": "BENGALURU -- Rohit Bhagat, the new CEO of the Walmart-owned Indian e-commerce company Flipkart, faces a crucial year as he seeks to revive the flagging fortunes of the business amid fierce competition from quick delivery companies and budget rivals."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Trump, Cuba and a recipe for global conflict",
+   "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+   "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+   "published": "2027-01-01T23:19+09:00",
+   "id": "w26"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "summary": "“This is a luxury problem, I know.”",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2027-01-02T02:22+09:00",
+   "id": "w27"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "It's now easier to end a subscription - here's how to do it",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T17:59+09:00",
+   "id": "w28",
+   "body": "But even the best of intentions can falter, and if your initial passion for reformer Pilates or meal prep boxes fades a few weeks in, you may wish to end your subscription. New rules coming into force this week aim to make it simpler for you to do just that, with the government hoping it will become \"as easy to leave a subscription as it is to join\". The government estimates UK consumers spend £2.1bn a year on subscriptions they don't actually want. It hopes the new rules will make it \"far less painful\" for people to get out of them, potentially saving them an average of £19 a month per unwanted subscription they can leave earlier. The changes form part of Andy Burnham's drive to give people \"breathing space\" from cost-of-living pressures, and come alongside plans to ban retailers from making misleading claims about discounts."
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
+   "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme…",
+   "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+   "published": "2027-01-01T20:00+09:00",
+   "id": "w29",
+   "body": "Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self-employment. The second scheme ran until 2025, when it was replaced by a franchise model, an employment tribunal heard. During that period, the firm’s founder, Charlie Mullins, reportedly made himself up to £145m by selling his stake to the US firm Neighborly."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Japan opens door to robotaxis, but can they save aging communities?",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities",
+   "published": null,
+   "id": "w30",
+   "body": "Japanese automakers and a major taxi operator prepare advanced autonomous driving services in Japan. YOKOHAMA, Japan -- Japan is gearing up for the introduction of a wave of robotaxi services next year as automakers including Nissan Motor conduct trials and a major taxi operator prepares to launch the country's first advanced autonomous service in Tokyo."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Farage and Badenoch back away from predictions of 2027 election",
+   "summary": "Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters",
+   "url": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1",
+   "published": "2027-01-01T22:48+09:00",
+   "id": "w31"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "published": "2027-01-02T02:15+09:00",
+   "id": "w32"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Why it's getting easier to end your subscriptions",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T15:41+09:00",
+   "id": "w33",
+   "body": ""
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+   "summary": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock market flotation, “unlawfully” collected…",
+   "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+   "published": "2027-01-01T18:00+09:00",
+   "id": "w34",
+   "body": "A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock market flotation, “unlawfully” collected direct debits from thousands of pet owners, legal filings set out. Independent Vetcare Limited (IVL), which is part owned by the Swiss conglomerate Nestlé and operates about 900 UK practices employing about 8,000 vets and veterinary nurses, is locked in a long-running dispute with Clifford and Jacqueline Lay, a husband and wife team who set up a payment processing startup acquired by the vet group in 2020. While Jacqueline still works at the payments company Easy Direct Debits (EDD), and the couple have received £6.5m for their business, the Lays allege they have not been fully paid for their startup and that Cliff was unfairly ousted from his role."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "published": "2027-01-01T02:03+09:00",
+   "id": "w35",
+   "body": "China's military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan, as Beijing expanded its options to strike, blockade or seize the island, the Pentagon said in an annual report released Tuesday. The 2026 China Military Power Report , which primarily covers 2025, says Beijing wants the People's Liberation Army to be able to prevail in a conflict over Taiwan even if Washington intervenes. By the PLA's centenary in August 2027, Beijing aims to be able to \"win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost,\" the Pentagon said. It also aims to develop \"enhanced nuclear and other deterrence means\" to offset U.S. advantages. A separate U.S. intelligence assessment in March said Chinese leaders had no plans at the time to invade Taiwan in 2027 and had set no fixed timetable for unification."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Asian chain restaurants in Germany see room for growth",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/business-trends/asian-chain-restaurants-in-germany-see-room-for-growth",
+   "published": null,
+   "id": "w36",
+   "body": "OLDENBURG, Germany -- Asian restaurants in Germany's midsize cities are typically small, family-owned businesses, offering dishes ranging from Cantonese sweet and sour pork to sushi in extensive menus."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+   "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+   "published": "2027-01-01T20:17+09:00",
+   "id": "w37"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "published": "2027-01-02T02:00+09:00",
+   "id": "w38"
+  },
+  {
+   "region": "유럽",
+   "source": "BBC",
+   "title": "Could you be entitled to a £100 energy payment?",
+   "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T15:18+09:00",
+   "id": "w39",
+   "body": ""
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+   "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+   "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+   "published": "2027-01-01T07:58+09:00",
+   "id": "w40",
+   "body": "President Donald Trump on Thursday picked Lee Zeldin to serve as acting U.S. ambassador to the United Nations, on top of his current role as administrator of the Environmental Protection Agency. Zeldin will start the new job \"effective immediately,\" Trump said in a Truth Social post . \"He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH!\" Trump wrote. Zeldin is a former New York congressman who served on the House Foreign Affairs Committee. He will succeed Michael Waltz , who is set to leave his UN post on Friday to become the next White House press secretary. In Congress, Zeldin built his reputation with his loyalty to Trump. He also established himself as a staunch supporter of Israel, serving as co-chair of the House Republican Israel Caucus."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Editor's Choice: My predictions for Asia in 2027",
+   "summary": "",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027",
+   "published": null,
+   "id": "w41",
+   "body": "Happy New Year from Tokyo! Tomorrow, Nikkei Asia will publish our New Year's feature, \"Your Predictions for Asia in 2027,\" based on predictions from you and our reporters. But before that, I'd like to share my humble predictions for some of the biggest stories to watch across Asia in the year ahead. First on my list is where the AI boom is headed in 2027. This year, developments in the AI industry will have profound implications not just for Asia, but for markets, economies, policymakers and businesses worldwide. The biggest question is whether artificial intelligence can finally demonstrate its benefits at scale. For companies around Asia and beyond, this will be the year when massive AI investments have to deliver tangible returns. Whether through dramatic productivity gains or the creation of new businesses and services, pressure to achieve such results will intensify."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+   "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+   "published": "2027-01-01T20:00+09:00",
+   "id": "w42"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "published": "2027-01-02T01:01+09:00",
+   "id": "w43"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third…",
+   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "published": "2027-01-01T15:00+09:00",
+   "id": "w44",
+   "body": "Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last year, according to industry figures, the clearest sign yet that the country’s decades-long decline in electricity use has begun to reverse. Analysis of official data by experts at Carbon Brief found rising demand was in large part because of the growing number of motorists choosing EVs over fossil fuel transport. The new EVs registered last year required an extra 2 terawatt-hours of power, or enough electricity to power 750,000 UK homes for the year. This was used to charge up about 600,000 new battery electric vehicles, a one-third increase from the year before, and about 300,000 new plug-in hybrids as well as 30,000 electric vans."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+   "summary": "",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
+   "published": null,
+   "id": "w45",
+   "body": "DAVAO CITY, Philippines -- On the streets of Davao City, anger over the impeachment conviction earlier this month of local heroine and now ex-Vice President Sara Duterte is rarely framed around constitutional process or unexplained wealth."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "China calls on AI developers to ‘control extreme risks’",
+   "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "published": "2027-01-01T18:18+09:00",
+   "id": "w46"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "published": "2027-01-02T01:00+09:00",
+   "id": "w47"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "published": "2027-01-01T15:00+09:00",
+   "id": "w48",
+   "body": "Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England , urged the government not to allow them to be built without first designing careful safeguards. As Andy Burnham’s government pushes ahead with ambitious plans to increase Britain’s artificial intelligence capabilities, companies have bid to build nearly 80GW of computing power in new datacentres – 40 times the current capacity. While only a relatively small amount of that is ever likely to be built, ministers are increasingly concerned about the political fallout, given the backlash that datacentres have generated in countries including the US."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "published": "2027-01-01T02:45+09:00",
+   "id": "w49",
+   "body": "Iran's Houthi allies have started deploying \"drifting naval mines\" at the oil chokepoint in the southern Red Sea, Saudi Arabia's military said Thursday. The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said Major General Turki al-Maliki, a spokesman for the coalition, in a statement. The deployment of mines along global trade routes is an act of \"maritime terrorism,\" al-Maliki said. \"These actions are attempts to undermine maritime security, freedom of navigation, and the safety of commercial ships, which poses a threat to the global economy and supply chains,\" the general said. The Saudis have relied on the Red Sea as a crucial alternative route for oil exports as Iran has attacked tankers in the Strait of Hormuz."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Chinese court declares Evergrande onshore unit bankrupt",
+   "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+   "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+   "published": "2027-01-01T17:16+09:00",
+   "id": "w50"
+  },
+  {
+   "region": "미국",
+   "source": "MarketWatch",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "published": "2027-01-02T00:45+09:00",
+   "id": "w51"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "My job at a factory in China in the 1980s was bad. But I had what many today would envy | Lijia Zhang",
+   "summary": "New technologies – from electric vehicles to solar panels – have helped China’s economy boom. The country’s workers deserve a greater share of that wealth In 1980, the year I turned 16, my mother handed me an inheritance I had never asked for: her job at a state-owned factory in…",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/china-factory-job-1980s-electric-vehicles-solar-panels",
+   "published": "2027-01-01T15:00+09:00",
+   "id": "w52",
+   "body": "I n 1980, the year I turned 16, my mother handed me an inheritance I had never asked for: her job at a state-owned factory in Nanjing that produced intercontinental missiles. She retired early so I could take her place. My mother had reason to think I was fortunate. A state enterprise job was known as an “iron rice bowl”: it came with cradle-to-grave welfare, including housing, medical care and a pension. Workers were accorded a grander title, too. We were the “masters of the nation”. On the factory floor, greasing machine parts, I felt like the master of very little. Yet I had something many workers today would envy: the certainty that my job would still be there when I grew old. Now China makes electric vehicles, batteries and solar panels sought after across the world. Western leaders speak of its technological prowess with a mixture of admiration and alarm."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+   "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
+   "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w53"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+   "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no…",
+   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+   "published": "2027-01-01T03:09+09:00",
+   "id": "w54",
+   "body": "BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. The telecoms giant said it was also continuing to invest in its iconic red phone boxes while reviewing its wider phone box estate through initiatives such as Adopt a Kiosk. Jon James, the chief executive of BT Business, said: “While the way we communicate has transformed, we know the role our phone boxes continue to play for local communities. We’re investing to upgrade and modernise our phone box estate across the UK, and free calls is the latest step, ensuring people can rely on them to provide vital connectivity when they need it most.” In 2026, BT cleaned and painted 1,000 red phone boxes."
+  },
+  {
+   "region": "아시아",
+   "source": "CNBC",
+   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "published": "2027-01-01T02:37+09:00",
+   "id": "w55",
+   "body": "National Economic Council Director Kevin Hassett said cyber risks have been reduced in the weeks since the NSA pushed companies to move their digital systems to post-quantum cryptography. His comments came hours after a fresh and unusual cybersecurity warning from the National Security Agency. \"There was like a SWAT team of people who came in to anticipate the bad ones and get in front of them right away,\" Hassett told CNBC's \"Squawk on the Street\" on Thursday. \"I think the risks now are lower than they were way back when when we saw that there was this initial impulse of a very terrible risk."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "At 60, a divided ASEAN is still Southeast Asia's best bet",
+   "summary": "",
+   "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
+   "published": null,
+   "id": "w56",
+   "body": "Thitinan Pongsudhirak is a professor of comparative and international politics at Chulalongkorn University's Faculty of Political Science and a non-resident associate with the Southeast Asia Centre at the London School of Economics."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Farage is down but he is not yet out",
+   "summary": "His prospects of becoming prime minister may have receded, but Reform’s leader can still dance on the British political stage",
+   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w57"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+   "summary": "Rotor Act establishes office to coordinate FAA and defense department, and requires use of aircraft location systems Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by investigators after a 2025 midair collision over…",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+   "published": "2027-01-01T02:24+09:00",
+   "id": "w58",
+   "body": "Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by investigators after a 2025 midair collision over the Potomac River. The Rotor Act establishes an office of coordination between the US Federal Aviation Administration and the Department of Defense to ensure aviation safety information is shared between agencies. It provides air traffic controllers with training, guidance and updated policies, along with clear avenues for reporting and access to information and standards. The act also requires all aircraft to operate with the ADS-B Out system, which broadcasts an aircraft’s location, and to be equipped with and operate ADS-B, a complementary system that shows pilots where nearby aircraft are flying, by 31 December 2031."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+   "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+   "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w59"
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "summary": "",
+   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
+   "published": null,
+   "id": "w60",
+   "body": "TOKYO -- As Prime Minister Sanae Takaichi seeks to win reelection as ruling Liberal Democratic Party president this year, she must clear three key hurdles to securing a long-term reign: inflation, local elections in April and scandals involving cabinet members."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Robotaxis to arrive in London in 2027",
+   "summary": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
+   "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w61"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the…",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "published": "2027-01-02T00:00+09:00",
+   "id": "w62",
+   "body": "If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more? These questions only get more urgent as AI continues to transform industries , present unprecedented cyberthreats , and lead top researchers to resign from leading AI labs over safety concerns."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
+   "summary": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
+   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w63"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+   "summary": "The year gets off to a punishing start with a 26% rise in the energy price cap, with higher taxes on unearned income due in April Confidently predicting the biggest factors in planning household finances for 2027 is difficult at a time when global events are hitting consumers in…",
+   "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+   "published": "2027-01-01T19:00+09:00",
+   "id": "w64",
+   "body": "Confidently predicting the biggest factors in planning household finances for 2027 is difficult at a time when global events are hitting consumers in the pocket. This time last year, the Iran war was not on the cards, yet for almost 12 months the effects of the conflict have cast a shadow over us all, making driving and heating our homes more expensive, and indirectly affecting interest rates. The hot summer helped push up some food prices, and had devastating financial implications for households hit by subsidence . However, there are some key dates that will definitely have implications as hard-pressed households count the pennies. 1st Rules around subscriptions change. First announced two years ago , then confirmed as one of prime minister Andy Burnham’s quick fixes , the new rules should make it as easy to cancel a subscription as it is to sign up."
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers",
+   "published": null,
+   "id": "w65",
+   "body": "TOKYO -- Cassette, CD and record players are making a gradual comeback in Japan, with some sales showing renewed strength from August to October as music fans young and old are drawn to the warm sound, background noise and hands-on experience of physical media."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w66"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+   "summary": "Historic St Mary’s church in Beverley, in need of repairs, has turned to local students to fill a skills shortage The tap and tink of chisel on limestone is a very old sound in the Yorkshire market town of Beverley, where for centuries skilled stonemasons worked on the enormous…",
+   "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+   "published": "2027-01-01T21:00+09:00",
+   "id": "w67",
+   "body": "T he tap and tink of chisel on limestone is a very old sound in the Yorkshire market town of Beverley, where for centuries skilled stonemasons worked on the enormous columns and intricate sculptures of two spectacular medieval churches. One is the town’s immense gothic minster; the other, the 12th-century church of St Mary’s, whose fine carvings and gorgeous ceilings have earned it praise as one of the most beautiful parish churches in the country. But historic treasures can be a burden as well as an asset. St Mary’s needs millions of pounds of repairs just to keep its crumbling stonework safe, but amid a critical national shortage of specialist artisans, masons are scarce and expensive. Meanwhile, youth unemployment in the East Riding of Yorkshire sits above the national average at 20%. Need – meet opportunity."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+   "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+   "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w68"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Newly renovated homes for sale in England – in pictures",
+   "summary": "From a country cottage with all its character preserved to a ground-floor London flat with a modern extension Continue reading...",
+   "url": "https://www.theguardian.com/money/gallery/2027/jan/01/newly-renovated-homes-for-2027-for-sale-in-england",
+   "published": "2027-01-01T16:00+09:00",
+   "id": "w69",
+   "body": ""
+  },
+  {
+   "region": "아시아",
+   "source": "Nikkei Asia",
+   "title": "Xi charts 'grand blueprint' in 2027 as China cancels New Year's Eve events",
+   "summary": "",
+   "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events",
+   "published": null,
+   "id": "w70",
+   "body": "SHANGHAI -- Chinese President Xi Jinping on Thursday called for unity ahead of a crucial Communist Party gathering in 2027, as the country scaled back year-end celebrations amid tightened security."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "UN tax chief pushes for global deal on digital services",
+   "summary": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+   "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w71"
+  },
+  {
+   "region": "유럽",
+   "source": "The Guardian",
+   "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise ‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills Energy bills jump: how to switch providers and is it worth it? A record…",
+   "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+   "published": "2027-01-01T16:00+09:00",
+   "id": "w72",
+   "body": "A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after Friday’s 26% rise in prices . More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11% higher than in 2024, the previous record year. With the energy price cap increasing and domestic gas prices going up to their highest ever level, already hard-pressed households will struggle to keep up with payments, the charity warned. It said it was preparing for the number of people seeking help because they cannot afford to top up their meter this winter to rise by almost a fifth, but its worst-case modelling suggests a rise of more than a third."
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "Scottish house prices forecast to rise faster than rest of UK in 2027",
+   "summary": "Sellers’ asking prices will rise 2% in Scotland this year compared with an average decline of 1% across Britain",
+   "url": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w73"
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "The world in business for 2027",
+   "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+   "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w74"
+  },
+  {
+   "region": "글로벌",
+   "source": "Financial Times",
+   "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
+   "summary": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+   "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:00+09:00",
+   "id": "w75"
+  }
+ ],
+ "errors": []
+}
